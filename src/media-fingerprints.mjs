@@ -22,7 +22,19 @@ export const RESERVED_AI_HASHES=Object.freeze({
   "7b26357e2e2fd93073fca284ba52043131bc5d24ad15d874ca95a0759f46aaa7": "scientific-campaign",
   "bb2197ec3236418cecfe7b57c6095ec8c16bdbdcd9d213deb18f3e34b8fb4576": "portfolio",
   "384d73e3fc8e0a6719492cd5377114cd30c0573c86fc0e28a42f58752a631e36": "corporate-film",
-  "ff05b60ea5ca647172b3bf5830fc972aaac8bb6bef851c44b502114822128163": "facility-hero"
+  "ff05b60ea5ca647172b3bf5830fc972aaac8bb6bef851c44b502114822128163": "facility-hero",
+  "0d1dcf677122556a4f9363db173fe827cb9361a2a998e7cef05cb95c3b871f4f": "home-quality-glassware",
+  "eeafc517607ad9818167a26d98b942d82f42d9f378b2a786f484658b771525b5": "home-quality-glassware",
+  "ce2e3d0fa821f84c597ce96b24be4decd6b98b97ce4ce0c7a776b40ee89086ef": "home-quality-glassware",
+  "347981ae67e899b92b7f1201b415825cb5a38f13f4f37064728882e3fb74af6a": "quality-assurance-field",
+  "8224ab0878a9986bcac93cfa42ac8ecd256ba3d49f1c3deda41a87eec3d0b3e4": "quality-assurance-field",
+  "66bda02712dd1dbe13143f86bee6eee2b843a3a1173ab7bfbd26d51b19265d6e": "quality-assurance-field",
+  "a4e68d29df303725dc8e42f336c8df14c21e5a8d56486423121366c72b42ca15": "quality-control-bench",
+  "0c5e2fec28dccb032825ad0bf6e9d348537b8bbb8780529f444bf8f951143607": "quality-control-bench",
+  "7ad6742e9a902efd4d74611180f16c44738ba8a9a02e0850cc761288fdc1c18c": "quality-control-bench",
+  "1212643c4817628a502a59baf75fd4bdb9832863f1b7573a41182fb14ceae687": "contact-scientific-field",
+  "03902bb7956c6ccb3bf36a35560e78d259232ffa91220a082c204c7ef0ec5032": "contact-scientific-field",
+  "62a231ae4c3b056479dea466ce5c96f4f17719aafdb06002441aa9492757915d": "contact-scientific-field",
 });
 export const RETIRED_STILL_HASHES=Object.freeze([
   "450a2271afca394346106a59d24efd62eb6cade9727ff6fba72759a2b066e397",

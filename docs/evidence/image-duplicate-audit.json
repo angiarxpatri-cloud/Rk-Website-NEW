@@ -1,0 +1,583 @@
+{
+  "files": 115,
+  "exactDuplicateGroups": 0,
+  "nearPairs": 115,
+  "exact": [],
+  "near": [
+    {
+      "distance": 3,
+      "a": "/images/ai-generated/contact/contact-scientific-field-480.webp",
+      "b": "/images/ai-generated/contact/contact-scientific-field-960.webp"
+    },
+    {
+      "distance": 3,
+      "a": "/images/ai-generated/contact/contact-scientific-field-480.webp",
+      "b": "/images/ai-generated/contact/contact-scientific-field.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/contact/contact-scientific-field-960.webp",
+      "b": "/images/ai-generated/contact/contact-scientific-field.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/hero/hero-pharma-3d-480.webp",
+      "b": "/images/ai-generated/hero/hero-pharma-3d-768.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/hero/hero-pharma-3d-480.webp",
+      "b": "/images/ai-generated/hero/hero-pharma-3d-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/hero/hero-pharma-3d-480.webp",
+      "b": "/images/ai-generated/hero/hero-pharma-3d.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/hero/hero-pharma-3d-768.webp",
+      "b": "/images/ai-generated/hero/hero-pharma-3d-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/hero/hero-pharma-3d-768.webp",
+      "b": "/images/ai-generated/hero/hero-pharma-3d.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/hero/hero-pharma-3d-960.webp",
+      "b": "/images/ai-generated/hero/hero-pharma-3d.webp"
+    },
+    {
+      "distance": 2,
+      "a": "/images/ai-generated/home/quality-analytical-precision-480.webp",
+      "b": "/images/ai-generated/home/quality-analytical-precision-960.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/images/ai-generated/home/quality-analytical-precision-480.webp",
+      "b": "/images/ai-generated/home/quality-analytical-precision.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/images/ai-generated/home/quality-analytical-precision-960.webp",
+      "b": "/images/ai-generated/home/quality-analytical-precision.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/images/ai-generated/media/media-science-480.webp",
+      "b": "/images/ai-generated/media/media-science-960.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/images/ai-generated/media/media-science-480.webp",
+      "b": "/images/ai-generated/media/media-science.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/media/media-science-960.webp",
+      "b": "/images/ai-generated/media/media-science.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/images/ai-generated/posters/corporate-film-poster-480.webp",
+      "b": "/images/ai-generated/posters/corporate-film-poster-768.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/images/ai-generated/posters/corporate-film-poster-480.webp",
+      "b": "/images/ai-generated/posters/corporate-film-poster-960.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/images/ai-generated/posters/corporate-film-poster-480.webp",
+      "b": "/images/ai-generated/posters/corporate-film-poster.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/posters/corporate-film-poster-768.webp",
+      "b": "/images/ai-generated/posters/corporate-film-poster-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/posters/corporate-film-poster-768.webp",
+      "b": "/images/ai-generated/posters/corporate-film-poster.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/posters/corporate-film-poster-960.webp",
+      "b": "/images/ai-generated/posters/corporate-film-poster.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/posters/homepage-video-cover-768.webp",
+      "b": "/images/ai-generated/posters/homepage-video-cover.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/products/human-pharmaceuticals-480.webp",
+      "b": "/images/ai-generated/products/human-pharmaceuticals-768.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/products/human-pharmaceuticals-480.webp",
+      "b": "/images/ai-generated/products/human-pharmaceuticals-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/products/human-pharmaceuticals-480.webp",
+      "b": "/images/ai-generated/products/human-pharmaceuticals.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/products/human-pharmaceuticals-768.webp",
+      "b": "/images/ai-generated/products/human-pharmaceuticals-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/products/human-pharmaceuticals-768.webp",
+      "b": "/images/ai-generated/products/human-pharmaceuticals.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/products/human-pharmaceuticals-960.webp",
+      "b": "/images/ai-generated/products/human-pharmaceuticals.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/quality/quality-assurance-field-480.webp",
+      "b": "/images/ai-generated/quality/quality-assurance-field-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/quality/quality-assurance-field-480.webp",
+      "b": "/images/ai-generated/quality/quality-assurance-field.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/quality/quality-assurance-field-960.webp",
+      "b": "/images/ai-generated/quality/quality-assurance-field.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/quality/quality-control-bench-480.webp",
+      "b": "/images/ai-generated/quality/quality-control-bench-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/quality/quality-control-bench-480.webp",
+      "b": "/images/ai-generated/quality/quality-control-bench.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/images/ai-generated/quality/quality-control-bench-960.webp",
+      "b": "/images/ai-generated/quality/quality-control-bench.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/export-study-480.webp",
+      "b": "/visuals/export-study-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/export-study-480.webp",
+      "b": "/visuals/export-study.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/export-study-960.webp",
+      "b": "/visuals/export-study.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/glass-detail-480.webp",
+      "b": "/visuals/glass-detail-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/glass-detail-480.webp",
+      "b": "/visuals/glass-detail.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/glass-detail-960.webp",
+      "b": "/visuals/glass-detail.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/visuals/lab-detail-480.webp",
+      "b": "/visuals/lab-detail-960.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/visuals/lab-detail-480.webp",
+      "b": "/visuals/lab-detail.webp"
+    },
+    {
+      "distance": 2,
+      "a": "/visuals/lab-detail-960.webp",
+      "b": "/visuals/lab-detail.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/laboratory-480.webp",
+      "b": "/visuals/laboratory-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/laboratory-480.webp",
+      "b": "/visuals/laboratory.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/laboratory-960.webp",
+      "b": "/visuals/laboratory.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/manufacturing-480.webp",
+      "b": "/visuals/manufacturing-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/manufacturing-480.webp",
+      "b": "/visuals/manufacturing.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/manufacturing-960.webp",
+      "b": "/visuals/manufacturing.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/visuals/molecular-study-480.webp",
+      "b": "/visuals/molecular-study-960.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/visuals/molecular-study-480.webp",
+      "b": "/visuals/molecular-study.webp"
+    },
+    {
+      "distance": 2,
+      "a": "/visuals/molecular-study-960.webp",
+      "b": "/visuals/molecular-study.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/optical-study-480.webp",
+      "b": "/visuals/optical-study-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/optical-study-480.webp",
+      "b": "/visuals/optical-study.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/optical-study-960.webp",
+      "b": "/visuals/optical-study.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/packaging-study-480.webp",
+      "b": "/visuals/packaging-study-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/packaging-study-480.webp",
+      "b": "/visuals/packaging-study.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/packaging-study-960.webp",
+      "b": "/visuals/packaging-study.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/partnership-study-480.webp",
+      "b": "/visuals/partnership-study-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/partnership-study-480.webp",
+      "b": "/visuals/partnership-study.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/partnership-study-960.webp",
+      "b": "/visuals/partnership-study.webp"
+    },
+    {
+      "distance": 3,
+      "a": "/visuals/portfolio-480.webp",
+      "b": "/visuals/portfolio-960.webp"
+    },
+    {
+      "distance": 3,
+      "a": "/visuals/portfolio-480.webp",
+      "b": "/visuals/portfolio.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/portfolio-960.webp",
+      "b": "/visuals/portfolio.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/visuals/precision-studio-480.webp",
+      "b": "/visuals/precision-studio-960.webp"
+    },
+    {
+      "distance": 2,
+      "a": "/visuals/precision-studio-480.webp",
+      "b": "/visuals/precision-studio.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/visuals/precision-studio-960.webp",
+      "b": "/visuals/precision-studio.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/sample-tray-480.webp",
+      "b": "/visuals/sample-tray-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/sample-tray-480.webp",
+      "b": "/visuals/sample-tray.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/sample-tray-960.webp",
+      "b": "/visuals/sample-tray.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/signature-vials-480.webp",
+      "b": "/visuals/signature-vials-960.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/visuals/signature-vials-480.webp",
+      "b": "/visuals/signature-vials.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/visuals/signature-vials-960.webp",
+      "b": "/visuals/signature-vials.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/studio-glass-480.webp",
+      "b": "/visuals/studio-glass-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/studio-glass-480.webp",
+      "b": "/visuals/studio-glass.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/studio-glass-960.webp",
+      "b": "/visuals/studio-glass.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/supply-campus-480.webp",
+      "b": "/visuals/supply-campus-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/supply-campus-480.webp",
+      "b": "/visuals/supply-campus.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/supply-campus-960.webp",
+      "b": "/visuals/supply-campus.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/visuals/supply-cleanroom-480.webp",
+      "b": "/visuals/supply-cleanroom-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/supply-cleanroom-480.webp",
+      "b": "/visuals/supply-cleanroom.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/visuals/supply-cleanroom-960.webp",
+      "b": "/visuals/supply-cleanroom.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/supply-composite-480.webp",
+      "b": "/visuals/supply-composite-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/supply-composite-480.webp",
+      "b": "/visuals/supply-composite.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/supply-composite-960.webp",
+      "b": "/visuals/supply-composite.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/supply-dna-480.webp",
+      "b": "/visuals/supply-dna-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/supply-dna-480.webp",
+      "b": "/visuals/supply-dna.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/supply-dna-960.webp",
+      "b": "/visuals/supply-dna.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/supply-fill-480.webp",
+      "b": "/visuals/supply-fill-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/supply-fill-480.webp",
+      "b": "/visuals/supply-fill.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/supply-fill-960.webp",
+      "b": "/visuals/supply-fill.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/visuals/supply-form-480.webp",
+      "b": "/visuals/supply-form-960.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/visuals/supply-form-480.webp",
+      "b": "/visuals/supply-form.webp"
+    },
+    {
+      "distance": 2,
+      "a": "/visuals/supply-form-960.webp",
+      "b": "/visuals/supply-form.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/visuals/supply-inspect-480.webp",
+      "b": "/visuals/supply-inspect-960.webp"
+    },
+    {
+      "distance": 1,
+      "a": "/visuals/supply-inspect-480.webp",
+      "b": "/visuals/supply-inspect.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/supply-inspect-960.webp",
+      "b": "/visuals/supply-inspect.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/supply-lattice-480.webp",
+      "b": "/visuals/supply-lattice-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/supply-lattice-480.webp",
+      "b": "/visuals/supply-lattice.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/supply-lattice-960.webp",
+      "b": "/visuals/supply-lattice.webp"
+    },
+    {
+      "distance": 2,
+      "a": "/visuals/supply-line-480.webp",
+      "b": "/visuals/supply-line-960.webp"
+    },
+    {
+      "distance": 2,
+      "a": "/visuals/supply-line-480.webp",
+      "b": "/visuals/supply-line.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/supply-line-960.webp",
+      "b": "/visuals/supply-line.webp"
+    },
+    {
+      "distance": 2,
+      "a": "/visuals/supply-podium-480.webp",
+      "b": "/visuals/supply-podium-960.webp"
+    },
+    {
+      "distance": 2,
+      "a": "/visuals/supply-podium-480.webp",
+      "b": "/visuals/supply-podium.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/supply-podium-960.webp",
+      "b": "/visuals/supply-podium.webp"
+    },
+    {
+      "distance": 3,
+      "a": "/visuals/supply-vials-480.webp",
+      "b": "/visuals/supply-vials-960.webp"
+    },
+    {
+      "distance": 3,
+      "a": "/visuals/supply-vials-480.webp",
+      "b": "/visuals/supply-vials.webp"
+    },
+    {
+      "distance": 2,
+      "a": "/visuals/supply-vials-960.webp",
+      "b": "/visuals/supply-vials.webp"
+    },
+    {
+      "distance": 2,
+      "a": "/visuals/veterinary-study-480.webp",
+      "b": "/visuals/veterinary-study-960.webp"
+    },
+    {
+      "distance": 2,
+      "a": "/visuals/veterinary-study-480.webp",
+      "b": "/visuals/veterinary-study.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/veterinary-study-960.webp",
+      "b": "/visuals/veterinary-study.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/vials-480.webp",
+      "b": "/visuals/vials-960.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/vials-480.webp",
+      "b": "/visuals/vials.webp"
+    },
+    {
+      "distance": 0,
+      "a": "/visuals/vials-960.webp",
+      "b": "/visuals/vials.webp"
+    }
+  ]
+}

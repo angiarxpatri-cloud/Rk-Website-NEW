@@ -1,0 +1,12 @@
+import {mkdirSync} from 'node:fs';
+import {chromium} from 'playwright';
+const browser=await chromium.launch({channel:'msedge',executablePath:'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',headless:true});
+const page=await browser.newPage({viewport:{width:1440,height:900}});
+await page.goto('http://127.0.0.1:3040/',{waitUntil:'domcontentloaded',timeout:90000});
+await page.locator('#quality').scrollIntoViewIfNeeded();
+await page.waitForTimeout(1200);
+const info=await page.evaluate(()=>{const img=document.querySelector('#quality img');return {src:img?.currentSrc||'',w:img?.naturalWidth||0,alt:img?.alt||'',caption:document.querySelector('#quality figcaption')?.textContent||''};});
+mkdirSync('docs/screenshots/image-transformation/after/desktop',{recursive:true});
+await page.screenshot({path:'docs/screenshots/image-transformation/after/desktop/home-quality.png',animations:'disabled'});
+console.log(JSON.stringify(info));
+await browser.close();

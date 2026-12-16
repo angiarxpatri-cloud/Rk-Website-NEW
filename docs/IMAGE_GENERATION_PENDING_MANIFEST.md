@@ -1,6 +1,8 @@
 # Image generation pending
 
-Date: 2026-12-16. Status: **PARTIAL**. Eleven supplied pictures were converted to WebP and placed on repeated visuals. Four supplied pictures were not used.
+Date: 2026-12-16. Status: **PARTIAL**.
+
+A later pass generated and placed the quality-laboratory, quality-assurance, quality-control, and contact stills. See `docs/AI_IMAGE_GENERATION_REPORT.md`. Items 1, 2, 3, 5, and 6 below are still open. The stored reuse snapshot was not edited. Eleven supplied pictures were converted to WebP and placed on repeated visuals. Four supplied pictures were not used.
 
 The files live under `public/visuals/supply-*.webp` with 960 and 480 crops. They are registered in `docs/media-asset-manifest.json`. They are labeled as concepts, not photographs of RK Life Care facilities, staff, or products. They are not in `/images/ai-generated/`, so they are not facility or product evidence.
 

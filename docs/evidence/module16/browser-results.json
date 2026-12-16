@@ -1,0 +1,244 @@
+{
+  "layouts": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "headings": 1,
+      "broken": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "headings": 1,
+      "broken": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "broken": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "broken": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "headings": 1,
+      "broken": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "broken": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "headings": 1,
+      "broken": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "headings": 1,
+      "broken": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "headings": 1,
+      "broken": 0,
+      "route": "/business-enquiry",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "headings": 1,
+      "broken": 0,
+      "route": "/business-enquiry",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "broken": 0,
+      "route": "/business-enquiry",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "broken": 0,
+      "route": "/business-enquiry",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "headings": 1,
+      "broken": 0,
+      "route": "/business-enquiry",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "broken": 0,
+      "route": "/business-enquiry",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "headings": 1,
+      "broken": 0,
+      "route": "/business-enquiry",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "headings": 1,
+      "broken": 0,
+      "route": "/business-enquiry",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "headings": 1,
+      "broken": 0,
+      "route": "/request-a-quote",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "headings": 1,
+      "broken": 0,
+      "route": "/request-a-quote",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "broken": 0,
+      "route": "/request-a-quote",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "broken": 0,
+      "route": "/request-a-quote",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "headings": 1,
+      "broken": 0,
+      "route": "/request-a-quote",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "broken": 0,
+      "route": "/request-a-quote",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "headings": 1,
+      "broken": 0,
+      "route": "/request-a-quote",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "headings": 1,
+      "broken": 0,
+      "route": "/request-a-quote",
+      "passed": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "Official primary tel link",
+      "passed": true
+    },
+    {
+      "name": "Official secondary tel link",
+      "passed": true
+    },
+    {
+      "name": "Official email link",
+      "passed": true
+    },
+    {
+      "name": "Two address searches",
+      "passed": true
+    },
+    {
+      "name": "General enquiry hides quantity",
+      "passed": true
+    },
+    {
+      "name": "Manufacturing displays quantity",
+      "passed": true
+    },
+    {
+      "name": "Dedicated RFQ default",
+      "passed": true
+    },
+    {
+      "name": "Consent is required",
+      "passed": true
+    },
+    {
+      "name": "No initial confirmation",
+      "passed": true
+    },
+    {
+      "name": "Offline quotation review",
+      "passed": true
+    },
+    {
+      "name": "Offline no fake success",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "scope": "Offline JSX/CSS and preview-only adapter; no live Next.js, MongoDB, submission or delivery"
+}

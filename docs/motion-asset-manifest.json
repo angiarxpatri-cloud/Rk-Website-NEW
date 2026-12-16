@@ -1,0 +1,742 @@
+{
+  "module": 12,
+  "theme": "Precision in Motion",
+  "scope": "Static selector inventory and source architecture; no live GSAP metrics",
+  "animations": [
+    {
+      "id": "hero-words",
+      "selector": ".facility-word",
+      "mode": "words",
+      "trigger": "entry",
+      "full": {
+        "from": {
+          "y": 12,
+          "opacity": 0.86
+        },
+        "duration": 0.62,
+        "stagger": 0.045
+      },
+      "light": {
+        "from": {
+          "y": 5,
+          "opacity": 0.86
+        },
+        "duration": 0.32,
+        "stagger": 0.018
+      },
+      "routeMatches": {
+        "/": 6
+      },
+      "component": "components/Motion.tsx",
+      "purpose": "hero words",
+      "animationType": "GSAP entrance or once-only ScrollTrigger reveal",
+      "easing": "power3.out for words; power2.out for other presets",
+      "desktopBehavior": "Full preset on eligible desktop",
+      "mobileBehavior": "Light preset; native scrolling",
+      "reducedMotionBehavior": "Do not mount optional GSAP effects",
+      "assets": "Existing registered artwork only; no new image",
+      "cleanup": "Per-element context revert on removal, scoped route cleanup, coalesced refresh",
+      "verificationStatus": "Source implemented; selector matches are static, GSAP runtime unverified"
+    },
+    {
+      "id": "legacy-headline",
+      "selector": ".headline-word",
+      "mode": "words",
+      "trigger": "entry",
+      "full": {
+        "from": {
+          "y": 12,
+          "opacity": 0.86
+        },
+        "duration": 0.62,
+        "stagger": 0.045
+      },
+      "light": {
+        "from": {
+          "y": 5,
+          "opacity": 0.86
+        },
+        "duration": 0.32,
+        "stagger": 0.018
+      },
+      "routeMatches": {},
+      "component": "components/Motion.tsx",
+      "purpose": "legacy headline",
+      "animationType": "GSAP entrance or once-only ScrollTrigger reveal",
+      "easing": "power3.out for words; power2.out for other presets",
+      "desktopBehavior": "Full preset on eligible desktop",
+      "mobileBehavior": "Light preset; native scrolling",
+      "reducedMotionBehavior": "Do not mount optional GSAP effects",
+      "assets": "Existing registered artwork only; no new image",
+      "cleanup": "Per-element context revert on removal, scoped route cleanup, coalesced refresh",
+      "verificationStatus": "Retained legacy selector; absent from current static routes"
+    },
+    {
+      "id": "hero-support",
+      "selector": ".facility-copy > p, .facility-kicker, .flagship-stage-label",
+      "mode": "editorial",
+      "trigger": "entry",
+      "full": {
+        "from": {
+          "y": 12,
+          "opacity": 0.88
+        },
+        "duration": 0.58,
+        "stagger": 0
+      },
+      "light": {
+        "from": {
+          "y": 5,
+          "opacity": 0.88
+        },
+        "duration": 0.32,
+        "stagger": 0
+      },
+      "routeMatches": {
+        "/": 3
+      },
+      "component": "components/Motion.tsx",
+      "purpose": "hero support",
+      "animationType": "GSAP entrance or once-only ScrollTrigger reveal",
+      "easing": "power3.out for words; power2.out for other presets",
+      "desktopBehavior": "Full preset on eligible desktop",
+      "mobileBehavior": "Light preset; native scrolling",
+      "reducedMotionBehavior": "Do not mount optional GSAP effects",
+      "assets": "Existing registered artwork only; no new image",
+      "cleanup": "Per-element context revert on removal, scoped route cleanup, coalesced refresh",
+      "verificationStatus": "Source implemented; selector matches are static, GSAP runtime unverified"
+    },
+    {
+      "id": "film-aperture",
+      "selector": ".flagship-aperture .facility-media",
+      "mode": "mask",
+      "trigger": "entry",
+      "full": {
+        "from": {
+          "clipPath": "inset(0 0 7% 0)"
+        },
+        "duration": 0.72,
+        "stagger": 0
+      },
+      "light": {
+        "from": {
+          "opacity": 0.94
+        },
+        "duration": 0.32,
+        "stagger": 0
+      },
+      "routeMatches": {
+        "/": 1
+      },
+      "component": "components/Motion.tsx",
+      "purpose": "film aperture",
+      "animationType": "GSAP entrance or once-only ScrollTrigger reveal",
+      "easing": "power3.out for words; power2.out for other presets",
+      "desktopBehavior": "Full preset on eligible desktop",
+      "mobileBehavior": "Light preset; native scrolling",
+      "reducedMotionBehavior": "Do not mount optional GSAP effects",
+      "assets": "Existing registered artwork only; no new image",
+      "cleanup": "Per-element context revert on removal, scoped route cleanup, coalesced refresh",
+      "verificationStatus": "Source implemented; selector matches are static, GSAP runtime unverified"
+    },
+    {
+      "id": "internal-headline",
+      "selector": ".about-hero h1, .industrial-hero h1, .b2b-hero h1, .quality-hero h1, .pagehero h1",
+      "mode": "editorial",
+      "trigger": "entry",
+      "full": {
+        "from": {
+          "y": 12,
+          "opacity": 0.88
+        },
+        "duration": 0.58,
+        "stagger": 0
+      },
+      "light": {
+        "from": {
+          "y": 5,
+          "opacity": 0.88
+        },
+        "duration": 0.32,
+        "stagger": 0
+      },
+      "routeMatches": {
+        "/about-us": 1,
+        "/manufacturing": 1,
+        "/services": 1,
+        "/products": 1,
+        "/quality-assurance": 1,
+        "/quality-control": 1,
+        "/certificate": 1,
+        "/blog": 1,
+        "/contact-us": 1,
+        "/our-locations": 1,
+        "/site-map": 1,
+        "/privacy-policy": 1,
+        "/terms-and-conditions": 1,
+        "/infrastructure": 1,
+        "/search": 1,
+        "/human-dry-injection": 1,
+        "/veterinary-dry-injections": 1,
+        "/third-party-pharma-manufacturing-in-india": 1,
+        "/private-label-pharmaceutical-manufacturing-in-india": 1,
+        "/pharma-contract-manufacturing-in-india": 1,
+        "/pharma-exports-from-india": 1,
+        "/pcd-pharma-franchise-in-india": 1,
+        "/dry-injection-manufacturing": 1,
+        "/generic-product-manufacturing": 1,
+        "/injection-manufacturer-in-india": 1,
+        "/veterinary-injection-manufacturing": 1,
+        "/product/cefuroxime-sodium-for-injection-500mg": 1,
+        "/product/cefuroxime-sodium-for-injection-250mg": 1,
+        "/product/cefuroxime-sodium-for-injection-1500mg": 1,
+        "/product/cefuroxime-sodium-for-injection-1000mg": 1,
+        "/product/ceftriaxone-sodium-for-injection-125mg": 1,
+        "/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg": 1,
+        "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg": 1,
+        "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg": 1,
+        "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg": 1,
+        "/product/ceftiofur-sodium-for-injection-500mg": 1,
+        "/product/ceftazidime-pentahydrate-for-injection-1000mg": 1,
+        "/product/cefpirome-sulphate-sulbactam-for-injection-750mg": 1,
+        "/product/cefotaxime-sodium-for-injection-1000mg": 1,
+        "/product/cefotaxime-sodium-for-injection-500mg": 1,
+        "/product/cefoperazone-sodium-for-injection-1000mg": 1,
+        "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg": 1,
+        "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg": 1,
+        "/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg": 1,
+        "/product/cefazolin-for-injection-500mg": 1,
+        "/product/cefpirome-sulphate-sulbacatam-for-injection-750mg": 1,
+        "/product/ceftriaxone-sodium-for-injection-4000mg": 1,
+        "/product/ceftriaxone-sodium-for-injection-3000mg": 1,
+        "/product/ceftriaxone-sodium-for-injection-1000mg": 1,
+        "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg": 1,
+        "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg": 1,
+        "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg": 1,
+        "/product/ceftiofur-sodium-for-injection-1000mg": 1,
+        "/product/ceftazidime-pentahydrate-for-injection-2000mg": 1,
+        "/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg": 1,
+        "/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg": 1,
+        "/product/cefotaxime-sodium-sulbactam-for-injection-1500mg": 1,
+        "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg": 1,
+        "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg": 1,
+        "/product/cefazolin-for-injection-l000mg": 1,
+        "/blog/leading-dry-injection-manufacturer-and-exporter": 1,
+        "/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling": 1,
+        "/blog/third-party-pharma-manufacturing-vs-contract-manufacturing": 1,
+        "/blog/the-role-of-lyophilization-in-modern-sterile-injectables": 1,
+        "/blog/human-veterinary-dry-injection-manufacturing-solutions": 1,
+        "/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference": 1,
+        "/blog/common-antibiotics-available-as-dry-injections": 1,
+        "/blog/lyophilization-process-freeze-dried-injection-manufacturing": 1,
+        "/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know": 1
+      },
+      "component": "components/Motion.tsx",
+      "purpose": "internal headline",
+      "animationType": "GSAP entrance or once-only ScrollTrigger reveal",
+      "easing": "power3.out for words; power2.out for other presets",
+      "desktopBehavior": "Full preset on eligible desktop",
+      "mobileBehavior": "Light preset; native scrolling",
+      "reducedMotionBehavior": "Do not mount optional GSAP effects",
+      "assets": "Existing registered artwork only; no new image",
+      "cleanup": "Per-element context revert on removal, scoped route cleanup, coalesced refresh",
+      "verificationStatus": "Source implemented; selector matches are static, GSAP runtime unverified"
+    },
+    {
+      "id": "identity-panels",
+      "selector": ".about-identity-mark, .industrial-index-rule",
+      "mode": "rule",
+      "trigger": "entry",
+      "full": {
+        "from": {
+          "scaleX": 0.75,
+          "transformOrigin": "left center",
+          "opacity": 0.85
+        },
+        "duration": 0.56,
+        "stagger": 0
+      },
+      "light": {
+        "from": {
+          "scaleX": 0.75,
+          "transformOrigin": "left center",
+          "opacity": 0.85
+        },
+        "duration": 0.3,
+        "stagger": 0
+      },
+      "routeMatches": {
+        "/about-us": 1,
+        "/manufacturing": 1,
+        "/infrastructure": 1,
+        "/dry-injection-manufacturing": 1,
+        "/generic-product-manufacturing": 1,
+        "/injection-manufacturer-in-india": 1,
+        "/veterinary-injection-manufacturing": 1
+      },
+      "component": "components/Motion.tsx",
+      "purpose": "identity panels",
+      "animationType": "GSAP entrance or once-only ScrollTrigger reveal",
+      "easing": "power3.out for words; power2.out for other presets",
+      "desktopBehavior": "Full preset on eligible desktop",
+      "mobileBehavior": "Light preset; native scrolling",
+      "reducedMotionBehavior": "Do not mount optional GSAP effects",
+      "assets": "Existing registered artwork only; no new image",
+      "cleanup": "Per-element context revert on removal, scoped route cleanup, coalesced refresh",
+      "verificationStatus": "Source implemented; selector matches are static, GSAP runtime unverified"
+    },
+    {
+      "id": "campaign",
+      "selector": ".ai-campaign-copy h2, .intro-copy h2, .quality-copy h2",
+      "mode": "editorial",
+      "trigger": "scroll",
+      "full": {
+        "from": {
+          "y": 12,
+          "opacity": 0.88
+        },
+        "duration": 0.58,
+        "stagger": 0
+      },
+      "light": {
+        "from": {
+          "y": 5,
+          "opacity": 0.88
+        },
+        "duration": 0.32,
+        "stagger": 0
+      },
+      "routeMatches": {
+        "/": 3
+      },
+      "component": "components/Motion.tsx",
+      "purpose": "campaign",
+      "animationType": "GSAP entrance or once-only ScrollTrigger reveal",
+      "easing": "power3.out for words; power2.out for other presets",
+      "desktopBehavior": "Full preset on eligible desktop",
+      "mobileBehavior": "Light preset; native scrolling",
+      "reducedMotionBehavior": "Do not mount optional GSAP effects",
+      "assets": "Existing registered artwork only; no new image",
+      "cleanup": "Per-element context revert on removal, scoped route cleanup, coalesced refresh",
+      "verificationStatus": "Source implemented; selector matches are static, GSAP runtime unverified"
+    },
+    {
+      "id": "section-headings",
+      "selector": ".section-head h2, .about-purpose-heading h2, .industrial-overview h2, .b2b-story .section h2, .quality-story .section h2",
+      "mode": "editorial",
+      "trigger": "scroll",
+      "full": {
+        "from": {
+          "y": 12,
+          "opacity": 0.88
+        },
+        "duration": 0.58,
+        "stagger": 0
+      },
+      "light": {
+        "from": {
+          "y": 5,
+          "opacity": 0.88
+        },
+        "duration": 0.32,
+        "stagger": 0
+      },
+      "routeMatches": {
+        "/": 6,
+        "/about-us": 1,
+        "/manufacturing": 1,
+        "/services": 6,
+        "/quality-assurance": 5,
+        "/quality-control": 4,
+        "/certificate": 5,
+        "/infrastructure": 1,
+        "/third-party-pharma-manufacturing-in-india": 6,
+        "/private-label-pharmaceutical-manufacturing-in-india": 6,
+        "/pharma-contract-manufacturing-in-india": 6,
+        "/pharma-exports-from-india": 6,
+        "/pcd-pharma-franchise-in-india": 6,
+        "/dry-injection-manufacturing": 1,
+        "/generic-product-manufacturing": 1,
+        "/injection-manufacturer-in-india": 1,
+        "/veterinary-injection-manufacturing": 1
+      },
+      "component": "components/Motion.tsx",
+      "purpose": "section headings",
+      "animationType": "GSAP entrance or once-only ScrollTrigger reveal",
+      "easing": "power3.out for words; power2.out for other presets",
+      "desktopBehavior": "Full preset on eligible desktop",
+      "mobileBehavior": "Light preset; native scrolling",
+      "reducedMotionBehavior": "Do not mount optional GSAP effects",
+      "assets": "Existing registered artwork only; no new image",
+      "cleanup": "Per-element context revert on removal, scoped route cleanup, coalesced refresh",
+      "verificationStatus": "Source implemented; selector matches are static, GSAP runtime unverified"
+    },
+    {
+      "id": "portfolio",
+      "selector": ".portfolio-panel-copy .num, .home-service-no, .home-insight-index, .industrial-num, .b2b-number, .about-number, .chapter-step .num",
+      "mode": "index",
+      "trigger": "scroll",
+      "full": {
+        "from": {
+          "x": 9,
+          "opacity": 0.85
+        },
+        "duration": 0.45,
+        "stagger": 0
+      },
+      "light": {
+        "from": {
+          "x": 3,
+          "opacity": 0.85
+        },
+        "duration": 0.26,
+        "stagger": 0
+      },
+      "routeMatches": {
+        "/": 14,
+        "/about-us": 8,
+        "/manufacturing": 4,
+        "/services": 5,
+        "/third-party-pharma-manufacturing-in-india": 4,
+        "/private-label-pharmaceutical-manufacturing-in-india": 4,
+        "/pharma-contract-manufacturing-in-india": 4,
+        "/pharma-exports-from-india": 4,
+        "/pcd-pharma-franchise-in-india": 4,
+        "/dry-injection-manufacturing": 3,
+        "/generic-product-manufacturing": 3,
+        "/injection-manufacturer-in-india": 3,
+        "/veterinary-injection-manufacturing": 3
+      },
+      "component": "components/Motion.tsx",
+      "purpose": "portfolio",
+      "animationType": "GSAP entrance or once-only ScrollTrigger reveal",
+      "easing": "power3.out for words; power2.out for other presets",
+      "desktopBehavior": "Full preset on eligible desktop",
+      "mobileBehavior": "Light preset; native scrolling",
+      "reducedMotionBehavior": "Do not mount optional GSAP effects",
+      "assets": "Existing registered artwork only; no new image",
+      "cleanup": "Per-element context revert on removal, scoped route cleanup, coalesced refresh",
+      "verificationStatus": "Source implemented; selector matches are static, GSAP runtime unverified"
+    },
+    {
+      "id": "credentials",
+      "selector": ".cert-record h2, .cert-record h3, .credential-row h3, .quality-journey summary",
+      "mode": "precision",
+      "trigger": "scroll",
+      "full": {
+        "from": {
+          "opacity": 0.92,
+          "y": 5
+        },
+        "duration": 0.42,
+        "stagger": 0
+      },
+      "light": {
+        "from": {
+          "opacity": 0.92,
+          "y": 2
+        },
+        "duration": 0.24,
+        "stagger": 0
+      },
+      "routeMatches": {
+        "/": 3,
+        "/quality-assurance": 3,
+        "/quality-control": 3,
+        "/certificate": 3
+      },
+      "component": "components/Motion.tsx",
+      "purpose": "credentials",
+      "animationType": "GSAP entrance or once-only ScrollTrigger reveal",
+      "easing": "power3.out for words; power2.out for other presets",
+      "desktopBehavior": "Full preset on eligible desktop",
+      "mobileBehavior": "Light preset; native scrolling",
+      "reducedMotionBehavior": "Do not mount optional GSAP effects",
+      "assets": "Existing registered artwork only; no new image",
+      "cleanup": "Per-element context revert on removal, scoped route cleanup, coalesced refresh",
+      "verificationStatus": "Source implemented; selector matches are static, GSAP runtime unverified"
+    },
+    {
+      "id": "gallery",
+      "selector": ".gallery-tile .editorial-image picture, .ai-campaign-art .editorial-image picture, .photo img, .chapter-image picture, .intro-visual .editorial-image picture",
+      "mode": "mask",
+      "trigger": "scroll",
+      "full": {
+        "from": {
+          "clipPath": "inset(0 0 7% 0)"
+        },
+        "duration": 0.72,
+        "stagger": 0
+      },
+      "light": {
+        "from": {
+          "opacity": 0.94
+        },
+        "duration": 0.32,
+        "stagger": 0
+      },
+      "routeMatches": {
+        "/": 1
+      },
+      "component": "components/Motion.tsx",
+      "purpose": "gallery",
+      "animationType": "GSAP entrance or once-only ScrollTrigger reveal",
+      "easing": "power3.out for words; power2.out for other presets",
+      "desktopBehavior": "Full preset on eligible desktop",
+      "mobileBehavior": "Light preset; native scrolling",
+      "reducedMotionBehavior": "Do not mount optional GSAP effects",
+      "assets": "Existing registered artwork only; no new image",
+      "cleanup": "Per-element context revert on removal, scoped route cleanup, coalesced refresh",
+      "verificationStatus": "Source implemented; selector matches are static, GSAP runtime unverified"
+    },
+    {
+      "id": "chapters",
+      "selector": ".chapter-step h3, .industrial-chapters article h3, .b2b-ledger article h3, .quality-link-list a",
+      "mode": "precision",
+      "trigger": "scroll",
+      "full": {
+        "from": {
+          "opacity": 0.92,
+          "y": 5
+        },
+        "duration": 0.42,
+        "stagger": 0
+      },
+      "light": {
+        "from": {
+          "opacity": 0.92,
+          "y": 2
+        },
+        "duration": 0.24,
+        "stagger": 0
+      },
+      "routeMatches": {
+        "/": 4,
+        "/manufacturing": 4,
+        "/services": 5,
+        "/quality-assurance": 5,
+        "/quality-control": 5,
+        "/certificate": 5,
+        "/third-party-pharma-manufacturing-in-india": 4,
+        "/private-label-pharmaceutical-manufacturing-in-india": 4,
+        "/pharma-contract-manufacturing-in-india": 4,
+        "/pharma-exports-from-india": 4,
+        "/pcd-pharma-franchise-in-india": 4,
+        "/dry-injection-manufacturing": 3,
+        "/generic-product-manufacturing": 3,
+        "/injection-manufacturer-in-india": 3,
+        "/veterinary-injection-manufacturing": 3
+      },
+      "component": "components/Motion.tsx",
+      "purpose": "chapters",
+      "animationType": "GSAP entrance or once-only ScrollTrigger reveal",
+      "easing": "power3.out for words; power2.out for other presets",
+      "desktopBehavior": "Full preset on eligible desktop",
+      "mobileBehavior": "Light preset; native scrolling",
+      "reducedMotionBehavior": "Do not mount optional GSAP effects",
+      "assets": "Existing registered artwork only; no new image",
+      "cleanup": "Per-element context revert on removal, scoped route cleanup, coalesced refresh",
+      "verificationStatus": "Source implemented; selector matches are static, GSAP runtime unverified"
+    },
+    {
+      "id": "closing",
+      "selector": "#partnership h2, .about-partner h2, .industrial-partner h2, .b2b-partner h2, .quality-partner h2, .footer-statement",
+      "mode": "editorial",
+      "trigger": "scroll",
+      "full": {
+        "from": {
+          "y": 12,
+          "opacity": 0.88
+        },
+        "duration": 0.58,
+        "stagger": 0
+      },
+      "light": {
+        "from": {
+          "y": 5,
+          "opacity": 0.88
+        },
+        "duration": 0.32,
+        "stagger": 0
+      },
+      "routeMatches": {
+        "/": 2,
+        "/about-us": 2,
+        "/manufacturing": 2,
+        "/services": 2,
+        "/products": 1,
+        "/quality-assurance": 2,
+        "/quality-control": 2,
+        "/certificate": 2,
+        "/blog": 1,
+        "/contact-us": 1,
+        "/our-locations": 1,
+        "/site-map": 1,
+        "/privacy-policy": 1,
+        "/terms-and-conditions": 1,
+        "/infrastructure": 2,
+        "/search": 1,
+        "/human-dry-injection": 1,
+        "/veterinary-dry-injections": 1,
+        "/third-party-pharma-manufacturing-in-india": 2,
+        "/private-label-pharmaceutical-manufacturing-in-india": 2,
+        "/pharma-contract-manufacturing-in-india": 2,
+        "/pharma-exports-from-india": 2,
+        "/pcd-pharma-franchise-in-india": 2,
+        "/dry-injection-manufacturing": 2,
+        "/generic-product-manufacturing": 2,
+        "/injection-manufacturer-in-india": 2,
+        "/veterinary-injection-manufacturing": 2,
+        "/product/cefuroxime-sodium-for-injection-500mg": 1,
+        "/product/cefuroxime-sodium-for-injection-250mg": 1,
+        "/product/cefuroxime-sodium-for-injection-1500mg": 1,
+        "/product/cefuroxime-sodium-for-injection-1000mg": 1,
+        "/product/ceftriaxone-sodium-for-injection-125mg": 1,
+        "/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg": 1,
+        "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg": 1,
+        "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg": 1,
+        "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg": 1,
+        "/product/ceftiofur-sodium-for-injection-500mg": 1,
+        "/product/ceftazidime-pentahydrate-for-injection-1000mg": 1,
+        "/product/cefpirome-sulphate-sulbactam-for-injection-750mg": 1,
+        "/product/cefotaxime-sodium-for-injection-1000mg": 1,
+        "/product/cefotaxime-sodium-for-injection-500mg": 1,
+        "/product/cefoperazone-sodium-for-injection-1000mg": 1,
+        "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg": 1,
+        "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg": 1,
+        "/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg": 1,
+        "/product/cefazolin-for-injection-500mg": 1,
+        "/product/cefpirome-sulphate-sulbacatam-for-injection-750mg": 1,
+        "/product/ceftriaxone-sodium-for-injection-4000mg": 1,
+        "/product/ceftriaxone-sodium-for-injection-3000mg": 1,
+        "/product/ceftriaxone-sodium-for-injection-1000mg": 1,
+        "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg": 1,
+        "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg": 1,
+        "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg": 1,
+        "/product/ceftiofur-sodium-for-injection-1000mg": 1,
+        "/product/ceftazidime-pentahydrate-for-injection-2000mg": 1,
+        "/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg": 1,
+        "/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg": 1,
+        "/product/cefotaxime-sodium-sulbactam-for-injection-1500mg": 1,
+        "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg": 1,
+        "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg": 1,
+        "/product/cefazolin-for-injection-l000mg": 1,
+        "/blog/leading-dry-injection-manufacturer-and-exporter": 1,
+        "/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling": 1,
+        "/blog/third-party-pharma-manufacturing-vs-contract-manufacturing": 1,
+        "/blog/the-role-of-lyophilization-in-modern-sterile-injectables": 1,
+        "/blog/human-veterinary-dry-injection-manufacturing-solutions": 1,
+        "/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference": 1,
+        "/blog/common-antibiotics-available-as-dry-injections": 1,
+        "/blog/lyophilization-process-freeze-dried-injection-manufacturing": 1,
+        "/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know": 1
+      },
+      "component": "components/Motion.tsx",
+      "purpose": "closing",
+      "animationType": "GSAP entrance or once-only ScrollTrigger reveal",
+      "easing": "power3.out for words; power2.out for other presets",
+      "desktopBehavior": "Full preset on eligible desktop",
+      "mobileBehavior": "Light preset; native scrolling",
+      "reducedMotionBehavior": "Do not mount optional GSAP effects",
+      "assets": "Existing registered artwork only; no new image",
+      "cleanup": "Per-element context revert on removal, scoped route cleanup, coalesced refresh",
+      "verificationStatus": "Source implemented; selector matches are static, GSAP runtime unverified"
+    },
+    {
+      "id": "route-accent",
+      "route": "All public routes",
+      "component": "Motion.tsx",
+      "animationType": "rk12-route-accent",
+      "duration": 0.42,
+      "easing": "CSS motion easing / scene-specific",
+      "trigger": "Route, interaction or scroll as appropriate",
+      "purpose": "route accent",
+      "desktopBehavior": "Finite non-blocking line; 260ms mobile/light",
+      "mobileBehavior": "Simplified or disabled",
+      "reducedMotionBehavior": "Optional motion disabled; essential controls remain available",
+      "assets": "Existing registered assets",
+      "cleanup": "CSS finite lifetime or existing scoped effect teardown",
+      "verificationStatus": "17 CSS fixture checks include accent"
+    },
+    {
+      "id": "menu-dialog",
+      "route": "All public routes",
+      "component": "Header.tsx",
+      "animationType": "rk12-panel",
+      "duration": 0.34,
+      "easing": "CSS motion easing / scene-specific",
+      "trigger": "Route, interaction or scroll as appropriate",
+      "purpose": "menu dialog",
+      "desktopBehavior": "240ms mobile/light; keyboard and focus retained",
+      "mobileBehavior": "Simplified or disabled",
+      "reducedMotionBehavior": "Optional motion disabled; essential controls remain available",
+      "assets": "Existing registered assets",
+      "cleanup": "CSS finite lifetime or existing scoped effect teardown",
+      "verificationStatus": "CSS computed timing and open/close checked"
+    },
+    {
+      "id": "catalog-cards",
+      "route": "Product listings",
+      "component": "Catalog.tsx",
+      "animationType": "rk12-content",
+      "duration": 0.24,
+      "easing": "CSS motion easing / scene-specific",
+      "trigger": "Route, interaction or scroll as appropriate",
+      "purpose": "catalog cards",
+      "desktopBehavior": "New cards only; no forced delay",
+      "mobileBehavior": "Simplified or disabled",
+      "reducedMotionBehavior": "Optional motion disabled; essential controls remain available",
+      "assets": "Existing registered assets",
+      "cleanup": "CSS finite lifetime or existing scoped effect teardown",
+      "verificationStatus": "CSS visibility checked"
+    },
+    {
+      "id": "details-dialog",
+      "route": "Disclosures and dialogs",
+      "component": "Various",
+      "animationType": "rk12-detail",
+      "duration": 0.22,
+      "easing": "CSS motion easing / scene-specific",
+      "trigger": "Route, interaction or scroll as appropriate",
+      "purpose": "details dialog",
+      "desktopBehavior": "Opacity-only entry, not a blocking transition",
+      "mobileBehavior": "Simplified or disabled",
+      "reducedMotionBehavior": "Optional motion disabled; essential controls remain available",
+      "assets": "Existing registered assets",
+      "cleanup": "CSS finite lifetime or existing scoped effect teardown",
+      "verificationStatus": "Source CSS; complete dialog coverage unverified"
+    },
+    {
+      "id": "chapter-parallax",
+      "route": "Legacy manufacturing chapters",
+      "component": "Motion.tsx",
+      "animationType": "ScrollTrigger scrub",
+      "duration": null,
+      "easing": "CSS motion easing / scene-specific",
+      "trigger": "Route, interaction or scroll as appropriate",
+      "purpose": "chapter parallax",
+      "desktopBehavior": "Full tier only, child image separate from picture mask",
+      "mobileBehavior": "Simplified or disabled",
+      "reducedMotionBehavior": "Optional motion disabled; essential controls remain available",
+      "assets": "Existing registered assets",
+      "cleanup": "CSS finite lifetime or existing scoped effect teardown",
+      "verificationStatus": "Source only, matches if chapter image exists"
+    },
+    {
+      "id": "3d-scroll",
+      "route": "Scientific viewers",
+      "component": "SceneMotion.tsx",
+      "animationType": "ScrollTrigger progress",
+      "duration": null,
+      "easing": "CSS motion easing / scene-specific",
+      "trigger": "Route, interaction or scroll as appropriate",
+      "purpose": "3d scroll",
+      "desktopBehavior": "Existing opt-in demand rendering and pointer capability cache",
+      "mobileBehavior": "Simplified or disabled",
+      "reducedMotionBehavior": "Optional motion disabled; essential controls remain available",
+      "assets": "Existing registered assets",
+      "cleanup": "CSS finite lifetime or existing scoped effect teardown",
+      "verificationStatus": "Source only; WebGL unverified"
+    }
+  ]
+}

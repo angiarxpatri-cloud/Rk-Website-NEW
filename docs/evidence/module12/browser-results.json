@@ -1,0 +1,660 @@
+{
+  "layouts": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/contact-us",
+      "passed": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "Route accent finite and pointer transparent",
+      "passed": true
+    },
+    {
+      "name": "Route accent settles",
+      "passed": true
+    },
+    {
+      "name": "Desktop menu CSS entrance",
+      "passed": true
+    },
+    {
+      "name": "Escape closes and restores focus",
+      "passed": true
+    },
+    {
+      "name": "CTA hit target stationary",
+      "passed": true
+    },
+    {
+      "name": "Counter accessible text copy and original size",
+      "passed": true
+    },
+    {
+      "name": "OS reduced motion cancels menu animation",
+      "passed": true
+    },
+    {
+      "name": "OS reduced motion hides route accent",
+      "passed": true
+    },
+    {
+      "name": "CMS off cancels CSS entrance",
+      "passed": true
+    },
+    {
+      "name": "CMS off hides route accent",
+      "passed": true
+    },
+    {
+      "name": "CMS light shortens menu timing",
+      "passed": true
+    },
+    {
+      "name": "Mobile dialog shorter timing",
+      "passed": true
+    },
+    {
+      "name": "Mobile menu restores focus",
+      "passed": true
+    },
+    {
+      "name": "Search works during motion",
+      "passed": true
+    },
+    {
+      "name": "Search restores focus",
+      "passed": true
+    },
+    {
+      "name": "Catalog finite CSS motion",
+      "passed": true
+    },
+    {
+      "name": "Catalog reduced motion visible",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "performance": {
+    "scope": "Headless CSS fixture idle rAF sample only",
+    "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/144.0.0.0 Safari/537.36",
+    "samples": 61,
+    "medianMs": 16.69999999999891,
+    "p95Ms": 16.700000000000728,
+    "maxMs": 16.80000000000109
+  },
+  "scope": "Offline source JSX, actual CSS, preview navigation/search. No live GSAP/Lenis/CMS."
+}

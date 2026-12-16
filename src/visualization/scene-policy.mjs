@@ -1,0 +1,12 @@
+// Shared, deterministic scene parameters. Geometry is conceptual, not a medical device specification.
+export const VIAL_PROFILE=Object.freeze([[0,-1.44],[.51,-1.44],[.65,-1.43],[.73,-1.39],[.77,-1.29],[.77,.73],[.75,.9],[.69,1.03],[.47,1.17],[.39,1.28],[.39,1.43],[.33,1.43],[.33,1.28],[.4,1.13],[.64,.97],[.69,.8],[.69,-1.23],[.62,-1.31],[.51,-1.34],[0,-1.34]].map(v=>Object.freeze(v)));
+export const INITIAL_VIEW=Object.freeze({yaw:0,pitch:0,zoom:1,playing:true,story:true});
+export const SCENE_LIMITS=Object.freeze({minZoom:.85,maxZoom:1.45,maxPitch:.65});
+export const MOLECULE_NODES=Object.freeze([[-1.25,.52,0],[-.5,1.22,.3],[.42,.85,-.3],[1.28,1.18,.25],[1.05,.08,.45],[.16,-.38,-.2],[-.83,-.65,.3],[-1.32,-1.15,-.25],[.55,-1.12,.2],[1.45,-.75,-.35]].map(v=>Object.freeze(v)));
+export const MOLECULE_BONDS=Object.freeze([[0,1],[1,2],[2,3],[2,4],[4,5],[5,6],[6,0],[6,7],[5,8],[8,9],[9,4]].map(v=>Object.freeze(v)));
+export const clamp=(x,min,max)=>Math.min(max,Math.max(min,x));
+export function viewUpdate(view,patch){const next={...view,...patch};return {...next,yaw:Number.isFinite(next.yaw)?((next.yaw+Math.PI)%(Math.PI*2)+Math.PI*2)%(Math.PI*2)-Math.PI:0,pitch:clamp(Number.isFinite(next.pitch)?next.pitch:0,-SCENE_LIMITS.maxPitch,SCENE_LIMITS.maxPitch),zoom:clamp(Number.isFinite(next.zoom)?next.zoom:1,SCENE_LIMITS.minZoom,SCENE_LIMITS.maxZoom)};}
+export function qualityFor({width=1024,cores=4,memory=4}={}){const low=width<1024||cores<=4||memory<=4;return low?{dpr:1,segments:32,environment:64,shadow:64,transmission:128}:{dpr:1.25,segments:48,environment:128,shadow:128,transmission:256};}
+// Legacy offline preview uses company references only. Live records use global-policy.publicMarkets.
+export function locationRecords(){return [{name:'New Delhi · Corporate office',latitude:28.6139,longitude:77.209},{name:'Jhajjar · Manufacturing',latitude:28.606,longitude:76.656}];}
+export function latheMesh(profile,segments=48){const vertices=[],normals=[],indices=[];for(let j=0;j<profile.length;j++){const [r,y]=profile[j],a=profile[Math.max(0,j-1)],b=profile[Math.min(profile.length-1,j+1)],dr=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dr,dy)||1;for(let i=0;i<=segments;i++){const t=i*2*Math.PI/segments,c=Math.cos(t),s=Math.sin(t);vertices.push(r*c,y,r*s);normals.push(dy/l*c,-dr/l,dy/l*s);if(j&&i){const k=j*(segments+1)+i;indices.push(k-1,k-segments-2,k,k,k-segments-2,k-segments-1);}}}return {vertices,normals,indices};}

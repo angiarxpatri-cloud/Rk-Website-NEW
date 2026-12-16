@@ -1,0 +1,2305 @@
+{
+  "source": "https://rklifecare.com",
+  "reviewDate": "2026-12-14",
+  "coverage": "Partial; null fields were not extracted; statuses are field-limited, not approval.",
+  "pages": [
+    {
+      "originalUrl": "https://rklifecare.com/",
+      "title": "RK Life Care Inc",
+      "category": "home",
+      "mainHeading": "RK Life Care Inc",
+      "subheadings": [],
+      "textSummary": "Human and veterinary dry injectables, manufacturing and export services.",
+      "originalText": null,
+      "images": [
+        "https://rklifecare.com/uploads/media/why-choose-us.jpeg"
+      ],
+      "videos": [
+        "https://www.youtube.com/watch?v=lal7NKhyMfk"
+      ],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/about-us",
+      "title": "About Us",
+      "category": "company",
+      "mainHeading": "About Us",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/about-us",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/site-map",
+      "title": "Site map",
+      "category": "navigation",
+      "mainHeading": "Site map",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/site-map",
+      "migrationStatus": "MIGRATED"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/contact-us",
+      "title": "Contact Us",
+      "category": "contact",
+      "mainHeading": "Contact Us",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": {
+        "office": "2/215, Maharaja Aggarsain Commercial Complex, LSC - 7 Sector 9, Rohini, Behind Ahinsa Vihar Society, New Delhi -110085 (INDIA)",
+        "factory": "Reliance Modern Industrial Area (MET), Plot No.-11, Street No.-7, Sector-7B, Yakubpur, Jhajjar, Haryana-124103, NCR Delhi, INDIA",
+        "email": "info@rklifecare.com",
+        "phone": "+91 98911 66686",
+        "phone2": "+91 98112 25580"
+      },
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/contact-us",
+      "migrationStatus": "MIGRATED"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/our-locations",
+      "title": "Our Locations",
+      "category": "locations",
+      "mainHeading": "Our Locations",
+      "subheadings": [],
+      "textSummary": "Corporate office and manufacturing facility migrated; additional legacy location content pending.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/our-locations",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/certificate",
+      "title": "Certifications & Accreditation",
+      "category": "certificates",
+      "mainHeading": "Certifications & Accreditation",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [
+        "https://rklifecare.com/uploads/modules/certifications-accreditation/competitors.jpg",
+        "https://rklifecare.com/uploads/modules/certifications-accreditation/competitor-gmp-rk-certificate.jpg",
+        "https://rklifecare.com/uploads/modules/certifications-accreditation/pharmaexil-certificate.jpg",
+        "https://rklifecare.com/uploads/modules/certifications-accreditation/certified-company-1.png",
+        "https://rklifecare.com/uploads/modules/certifications-accreditation/manufacturing.png",
+        "https://rklifecare.com/uploads/modules/certifications-accreditation/laborary.png",
+        "https://rklifecare.com/uploads/modules/certifications-accreditation/pharmexili.png",
+        "https://rklifecare.com/uploads/modules/certifications-accreditation/federation-of-indian-export-organisations.png",
+        "https://rklifecare.com/uploads/modules/certifications-accreditation/who-gmp-certified.png"
+      ],
+      "videos": [],
+      "documents": [
+        "https://rklifecare.com/uploads/modules/certifications-accreditation/competitors.jpg",
+        "https://rklifecare.com/uploads/modules/certifications-accreditation/competitor-gmp-rk-certificate.jpg",
+        "https://rklifecare.com/uploads/modules/certifications-accreditation/pharmaexil-certificate.jpg"
+      ],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/certificate",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/human-dry-injection",
+      "title": "Human dry injection",
+      "category": "catalog",
+      "mainHeading": "Human dry injection",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/human-dry-injection",
+      "migrationStatus": "MIGRATED"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/veterinary-dry-injections",
+      "title": "Veterinary Dry Injections",
+      "category": "catalog",
+      "mainHeading": "Veterinary Dry Injections",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/veterinary-dry-injections",
+      "migrationStatus": "MIGRATED"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/products",
+      "title": "Product Category",
+      "category": "catalog",
+      "mainHeading": "Product Category",
+      "subheadings": [],
+      "textSummary": "Old source returns Page Not Found; new catalog route works in source.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/products",
+      "migrationStatus": "BROKEN"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/third-party-pharma-manufacturing-in-india",
+      "title": "Third-party manufacturing",
+      "category": "service",
+      "mainHeading": "Third-party manufacturing",
+      "subheadings": [],
+      "textSummary": "Outsource injectable production with flexible batch sizes, formulation support, quality checks and packaging.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/third-party-pharma-manufacturing-in-india",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/private-label-pharmaceutical-manufacturing-in-india",
+      "title": "Private label manufacturing",
+      "category": "service",
+      "mainHeading": "Private label manufacturing",
+      "subheadings": [],
+      "textSummary": "Develop an injectable portfolio under your own brand, with formulation, packaging and regulatory support.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/private-label-pharmaceutical-manufacturing-in-india",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/pharma-contract-manufacturing-in-india",
+      "title": "Contract manufacturing",
+      "category": "service",
+      "mainHeading": "Contract manufacturing",
+      "subheadings": [],
+      "textSummary": "Discuss outsourced production requirements, quality expectations and supply arrangements with our team.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/pharma-contract-manufacturing-in-india",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/pharma-exports-from-india",
+      "title": "Pharma exports",
+      "category": "service",
+      "mainHeading": "Pharma exports",
+      "subheadings": [],
+      "textSummary": "International distribution and technical documentation support for pharmaceutical partners.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/pharma-exports-from-india",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/pcd-pharma-franchise-in-india",
+      "title": "PCD Pharma Franchise",
+      "category": "service",
+      "mainHeading": "PCD Pharma Franchise",
+      "subheadings": [],
+      "textSummary": "Explore injectable PCD franchise opportunities for distributors, including product supply, partner guidance and territory arrangements subject to agreement.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/pcd-pharma-franchise-in-india",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/dry-injection-manufacturing",
+      "title": "Dry injection manufacturing",
+      "category": "manufacturing",
+      "mainHeading": "Dry injection manufacturing",
+      "subheadings": [],
+      "textSummary": "Sterile dry powder injectable production and quality controls.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/dry-injection-manufacturing",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/generic-product-manufacturing",
+      "title": "Generic product manufacturing",
+      "category": "manufacturing",
+      "mainHeading": "Generic product manufacturing",
+      "subheadings": [],
+      "textSummary": "Generic pharmaceutical formulations for diverse healthcare needs.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/generic-product-manufacturing",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/injection-manufacturer-in-india",
+      "title": "Injection manufacturer in India",
+      "category": "manufacturing",
+      "mainHeading": "Injection manufacturer in India",
+      "subheadings": [],
+      "textSummary": "Injectable manufacturing and distribution from the Haryana facility.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/injection-manufacturer-in-india",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/veterinary-injection-manufacturing",
+      "title": "Veterinary injection manufacturing",
+      "category": "manufacturing",
+      "mainHeading": "Veterinary injection manufacturing",
+      "subheadings": [],
+      "textSummary": "Injectable solutions for animal healthcare.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/veterinary-injection-manufacturing",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/cefuroxime-sodium-for-injection-500mg",
+      "title": "Cefuroxime Sodium for Injection 500mg",
+      "category": "product",
+      "mainHeading": "Cefuroxime Sodium for Injection 500mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Cefuroxime Sodium for Injection 500mg",
+        "slug": "cefuroxime-sodium-for-injection-500mg",
+        "category": "Human catalog (source listing)",
+        "source": "https://rklifecare.com/product/cefuroxime-sodium-for-injection-500mg",
+        "image": "",
+        "categoryKey": "human",
+        "strength": "500mg",
+        "sourceCategory": "https://rklifecare.com/human-dry-injection",
+        "review": "Source listing and detail URL verified; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/human-dry-injection"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/cefuroxime-sodium-for-injection-500mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/cefuroxime-sodium-for-injection-250mg",
+      "title": "Cefuroxime Sodium for Injection 250mg",
+      "category": "product",
+      "mainHeading": "Cefuroxime Sodium for Injection 250mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Cefuroxime Sodium for Injection 250mg",
+        "slug": "cefuroxime-sodium-for-injection-250mg",
+        "category": "Human catalog (source listing)",
+        "source": "https://rklifecare.com/product/cefuroxime-sodium-for-injection-250mg",
+        "image": "",
+        "categoryKey": "human",
+        "strength": "250mg",
+        "sourceCategory": "https://rklifecare.com/human-dry-injection",
+        "review": "Source listing and detail URL verified; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/human-dry-injection"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/cefuroxime-sodium-for-injection-250mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/cefuroxime-sodium-for-injection-1500mg",
+      "title": "Cefuroxime Sodium for Injection 1500mg",
+      "category": "product",
+      "mainHeading": "Cefuroxime Sodium for Injection 1500mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Cefuroxime Sodium for Injection 1500mg",
+        "slug": "cefuroxime-sodium-for-injection-1500mg",
+        "category": "Human catalog (source listing)",
+        "source": "https://rklifecare.com/product/cefuroxime-sodium-for-injection-1500mg",
+        "image": "",
+        "categoryKey": "human",
+        "strength": "1500mg",
+        "sourceCategory": "https://rklifecare.com/human-dry-injection",
+        "review": "Source listing and detail URL verified; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/human-dry-injection"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/cefuroxime-sodium-for-injection-1500mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/cefuroxime-sodium-for-injection-1000mg",
+      "title": "Cefuroxime Sodium for Injection 1000mg",
+      "category": "product",
+      "mainHeading": "Cefuroxime Sodium for Injection 1000mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Cefuroxime Sodium for Injection 1000mg",
+        "slug": "cefuroxime-sodium-for-injection-1000mg",
+        "category": "Human catalog (source listing)",
+        "source": "https://rklifecare.com/product/cefuroxime-sodium-for-injection-1000mg",
+        "image": "",
+        "categoryKey": "human",
+        "strength": "1000mg",
+        "sourceCategory": "https://rklifecare.com/human-dry-injection",
+        "review": "Source listing and detail URL verified; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/human-dry-injection"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/cefuroxime-sodium-for-injection-1000mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/ceftriaxone-sodium-for-injection-125mg",
+      "title": "Ceftriaxone Sodium for Injection 125mg",
+      "category": "product",
+      "mainHeading": "Ceftriaxone Sodium for Injection 125mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Ceftriaxone Sodium for Injection 125mg",
+        "slug": "ceftriaxone-sodium-for-injection-125mg",
+        "category": "Human catalog (source listing)",
+        "source": "https://rklifecare.com/product/ceftriaxone-sodium-for-injection-125mg",
+        "image": "",
+        "categoryKey": "human",
+        "strength": "125mg",
+        "sourceCategory": "https://rklifecare.com/human-dry-injection",
+        "review": "Source listing and detail URL verified; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/human-dry-injection"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/ceftriaxone-sodium-for-injection-125mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "title": "Ceftriaxone Sodium & Tazobactam Sodium for Injection 281.5mg",
+      "category": "product",
+      "mainHeading": "Ceftriaxone Sodium & Tazobactam Sodium for Injection 281.5mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Ceftriaxone Sodium & Tazobactam Sodium for Injection 281.5mg",
+        "slug": "ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+        "category": "Human catalog (source listing)",
+        "source": "https://rklifecare.com/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+        "image": "",
+        "categoryKey": "human",
+        "strength": "281.5mg",
+        "sourceCategory": "https://rklifecare.com/human-dry-injection",
+        "review": "Source listing and detail URL verified; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/human-dry-injection"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "title": "Ceftriaxone Sodium and Sulbactam Sodium for Injection 1500mg",
+      "category": "product",
+      "mainHeading": "Ceftriaxone Sodium and Sulbactam Sodium for Injection 1500mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Ceftriaxone Sodium and Sulbactam Sodium for Injection 1500mg",
+        "slug": "ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+        "category": "Human catalog (source listing)",
+        "source": "https://rklifecare.com/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+        "image": "",
+        "categoryKey": "human",
+        "strength": "1500mg",
+        "sourceCategory": "https://rklifecare.com/human-dry-injection",
+        "review": "Source listing and detail URL verified; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/human-dry-injection"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "title": "Ceftriaxone Sodium and Sulbactam Sodium for Injection 750mg",
+      "category": "product",
+      "mainHeading": "Ceftriaxone Sodium and Sulbactam Sodium for Injection 750mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Ceftriaxone Sodium and Sulbactam Sodium for Injection 750mg",
+        "slug": "ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+        "category": "Human catalog (source listing)",
+        "source": "https://rklifecare.com/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+        "image": "",
+        "categoryKey": "human",
+        "strength": "750mg",
+        "sourceCategory": "https://rklifecare.com/human-dry-injection",
+        "review": "Source listing and detail URL verified; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/human-dry-injection"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "title": "Ceftriaxone Sodium and Sulbactam Sodium for Injection 187.5mg",
+      "category": "product",
+      "mainHeading": "Ceftriaxone Sodium and Sulbactam Sodium for Injection 187.5mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Ceftriaxone Sodium and Sulbactam Sodium for Injection 187.5mg",
+        "slug": "ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+        "category": "Human catalog (source listing)",
+        "source": "https://rklifecare.com/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+        "image": "",
+        "categoryKey": "human",
+        "strength": "187.5mg",
+        "sourceCategory": "https://rklifecare.com/human-dry-injection",
+        "review": "Source listing and detail URL verified; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/human-dry-injection"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/ceftiofur-sodium-for-injection-500mg",
+      "title": "Ceftiofur Sodium For Injection 500mg",
+      "category": "product",
+      "mainHeading": "Ceftiofur Sodium For Injection 500mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Ceftiofur Sodium For Injection 500mg",
+        "slug": "ceftiofur-sodium-for-injection-500mg",
+        "category": "Human catalog (source listing)",
+        "source": "https://rklifecare.com/product/ceftiofur-sodium-for-injection-500mg",
+        "image": "",
+        "categoryKey": "human",
+        "strength": "500mg",
+        "sourceCategory": "https://rklifecare.com/human-dry-injection",
+        "review": "Source listing and detail URL verified; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/human-dry-injection"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/ceftiofur-sodium-for-injection-500mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/ceftazidime-pentahydrate-for-injection-1000mg",
+      "title": "Ceftazidime Pentahydrate for Injection 1000mg",
+      "category": "product",
+      "mainHeading": "Ceftazidime Pentahydrate for Injection 1000mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Ceftazidime Pentahydrate for Injection 1000mg",
+        "slug": "ceftazidime-pentahydrate-for-injection-1000mg",
+        "category": "Human catalog (source listing)",
+        "source": "https://rklifecare.com/product/ceftazidime-pentahydrate-for-injection-1000mg",
+        "image": "",
+        "categoryKey": "human",
+        "strength": "1000mg",
+        "sourceCategory": "https://rklifecare.com/human-dry-injection",
+        "review": "Source listing and detail URL verified; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/human-dry-injection"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/ceftazidime-pentahydrate-for-injection-1000mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "title": "Cefpirome Sulphate & Sulbactam for Injection 750mg",
+      "category": "product",
+      "mainHeading": "Cefpirome Sulphate & Sulbactam for Injection 750mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Cefpirome Sulphate & Sulbactam for Injection 750mg",
+        "slug": "cefpirome-sulphate-sulbactam-for-injection-750mg",
+        "category": "Human catalog (source listing)",
+        "source": "https://rklifecare.com/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+        "image": "",
+        "categoryKey": "human",
+        "strength": "750mg",
+        "sourceCategory": "https://rklifecare.com/human-dry-injection",
+        "review": "Source listing and detail URL verified; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/human-dry-injection"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/cefotaxime-sodium-for-injection-1000mg",
+      "title": "Cefotaxime Sodium for injection 1000mg",
+      "category": "product",
+      "mainHeading": "Cefotaxime Sodium for injection 1000mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Cefotaxime Sodium for injection 1000mg",
+        "slug": "cefotaxime-sodium-for-injection-1000mg",
+        "category": "Human catalog (source listing)",
+        "source": "https://rklifecare.com/product/cefotaxime-sodium-for-injection-1000mg",
+        "image": "",
+        "categoryKey": "human",
+        "strength": "1000mg",
+        "sourceCategory": "https://rklifecare.com/human-dry-injection",
+        "review": "Source listing and detail URL verified; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/human-dry-injection"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/cefotaxime-sodium-for-injection-1000mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/cefotaxime-sodium-for-injection-500mg",
+      "title": "Cefotaxime Sodium for injection 500mg",
+      "category": "product",
+      "mainHeading": "Cefotaxime Sodium for injection 500mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Cefotaxime Sodium for injection 500mg",
+        "slug": "cefotaxime-sodium-for-injection-500mg",
+        "category": "Human catalog (source listing)",
+        "source": "https://rklifecare.com/product/cefotaxime-sodium-for-injection-500mg",
+        "image": "",
+        "categoryKey": "human",
+        "strength": "500mg",
+        "sourceCategory": "https://rklifecare.com/human-dry-injection",
+        "review": "Source listing and detail URL verified; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/human-dry-injection"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/cefotaxime-sodium-for-injection-500mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/cefoperazone-sodium-for-injection-1000mg",
+      "title": "Cefoperazone Sodium for Injection 1000mg",
+      "category": "product",
+      "mainHeading": "Cefoperazone Sodium for Injection 1000mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Cefoperazone Sodium for Injection 1000mg",
+        "slug": "cefoperazone-sodium-for-injection-1000mg",
+        "category": "Human catalog (source listing)",
+        "source": "https://rklifecare.com/product/cefoperazone-sodium-for-injection-1000mg",
+        "image": "",
+        "categoryKey": "human",
+        "strength": "1000mg",
+        "sourceCategory": "https://rklifecare.com/human-dry-injection",
+        "review": "Source listing and detail URL verified; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/human-dry-injection"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/cefoperazone-sodium-for-injection-1000mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "title": "Cefepime Hydrochloride and Tazobactam Sodium for Injection 1125mg",
+      "category": "product",
+      "mainHeading": "Cefepime Hydrochloride and Tazobactam Sodium for Injection 1125mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Cefepime Hydrochloride and Tazobactam Sodium for Injection 1125mg",
+        "slug": "cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+        "category": "Human catalog (source listing)",
+        "source": "https://rklifecare.com/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+        "image": "",
+        "categoryKey": "human",
+        "strength": "1125mg",
+        "sourceCategory": "https://rklifecare.com/human-dry-injection",
+        "review": "Source listing and detail URL verified; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/human-dry-injection"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "title": "Cefepime Hydrochloride and Tazobactam Sodium for Injection 281.25mg",
+      "category": "product",
+      "mainHeading": "Cefepime Hydrochloride and Tazobactam Sodium for Injection 281.25mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Cefepime Hydrochloride and Tazobactam Sodium for Injection 281.25mg",
+        "slug": "cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+        "category": "Human catalog (source listing)",
+        "source": "https://rklifecare.com/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+        "image": "",
+        "categoryKey": "human",
+        "strength": "281.25mg",
+        "sourceCategory": "https://rklifecare.com/human-dry-injection",
+        "review": "Source listing and detail URL verified; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/human-dry-injection"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "title": "Cefepime Hydrochloride and Sulbactam Sodium For Injection USP 1500mg",
+      "category": "product",
+      "mainHeading": "Cefepime Hydrochloride and Sulbactam Sodium For Injection USP 1500mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Cefepime Hydrochloride and Sulbactam Sodium For Injection USP 1500mg",
+        "slug": "cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+        "category": "Human catalog (source listing)",
+        "source": "https://rklifecare.com/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+        "image": "",
+        "categoryKey": "human",
+        "strength": "1500mg",
+        "sourceCategory": "https://rklifecare.com/human-dry-injection",
+        "review": "Source listing and detail URL verified; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/human-dry-injection"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/cefazolin-for-injection-500mg",
+      "title": "Cefazolin for Injection 500mg",
+      "category": "product",
+      "mainHeading": "Cefazolin for Injection 500mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Cefazolin for Injection 500mg",
+        "slug": "cefazolin-for-injection-500mg",
+        "category": "Human catalog (source listing)",
+        "source": "https://rklifecare.com/product/cefazolin-for-injection-500mg",
+        "image": "",
+        "categoryKey": "human",
+        "strength": "500mg",
+        "sourceCategory": "https://rklifecare.com/human-dry-injection",
+        "review": "Source listing and detail URL verified; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/human-dry-injection"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/cefazolin-for-injection-500mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "title": "Cefpirome Sulphate & Sulbacatam for injection 750mg",
+      "category": "product",
+      "mainHeading": "Cefpirome Sulphate & Sulbacatam for injection 750mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Cefpirome Sulphate & Sulbacatam for injection 750mg",
+        "slug": "cefpirome-sulphate-sulbacatam-for-injection-750mg",
+        "category": "Veterinary catalog (source listing)",
+        "categoryKey": "veterinary",
+        "source": "https://rklifecare.com/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+        "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+        "strength": "750mg",
+        "image": "",
+        "review": "Source spelling preserved; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/veterinary-dry-injections"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/ceftriaxone-sodium-for-injection-4000mg",
+      "title": "Ceftriaxone Sodium for Injection 4000mg",
+      "category": "product",
+      "mainHeading": "Ceftriaxone Sodium for Injection 4000mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Ceftriaxone Sodium for Injection 4000mg",
+        "slug": "ceftriaxone-sodium-for-injection-4000mg",
+        "category": "Veterinary catalog (source listing)",
+        "categoryKey": "veterinary",
+        "source": "https://rklifecare.com/product/ceftriaxone-sodium-for-injection-4000mg",
+        "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+        "strength": "4000mg",
+        "image": "",
+        "review": "Source spelling preserved; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/veterinary-dry-injections"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/ceftriaxone-sodium-for-injection-4000mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/ceftriaxone-sodium-for-injection-3000mg",
+      "title": "Ceftriaxone Sodium for Injection 3000mg",
+      "category": "product",
+      "mainHeading": "Ceftriaxone Sodium for Injection 3000mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Ceftriaxone Sodium for Injection 3000mg",
+        "slug": "ceftriaxone-sodium-for-injection-3000mg",
+        "category": "Veterinary catalog (source listing)",
+        "categoryKey": "veterinary",
+        "source": "https://rklifecare.com/product/ceftriaxone-sodium-for-injection-3000mg",
+        "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+        "strength": "3000mg",
+        "image": "",
+        "review": "Source spelling preserved; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/veterinary-dry-injections"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/ceftriaxone-sodium-for-injection-3000mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/ceftriaxone-sodium-for-injection-1000mg",
+      "title": "Ceftriaxone Sodium for Injection 1000mg",
+      "category": "product",
+      "mainHeading": "Ceftriaxone Sodium for Injection 1000mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Ceftriaxone Sodium for Injection 1000mg",
+        "slug": "ceftriaxone-sodium-for-injection-1000mg",
+        "category": "Veterinary catalog (source listing)",
+        "categoryKey": "veterinary",
+        "source": "https://rklifecare.com/product/ceftriaxone-sodium-for-injection-1000mg",
+        "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+        "strength": "1000mg",
+        "image": "",
+        "review": "Source spelling preserved; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/veterinary-dry-injections"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/ceftriaxone-sodium-for-injection-1000mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "title": "Ceftriaxone Sodium and Tazobactam Sodium for Injection 2252mg",
+      "category": "product",
+      "mainHeading": "Ceftriaxone Sodium and Tazobactam Sodium for Injection 2252mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Ceftriaxone Sodium and Tazobactam Sodium for Injection 2252mg",
+        "slug": "ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+        "category": "Veterinary catalog (source listing)",
+        "categoryKey": "veterinary",
+        "source": "https://rklifecare.com/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+        "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+        "strength": "2252mg",
+        "image": "",
+        "review": "Source spelling preserved; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/veterinary-dry-injections"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "title": "Ceftriaxone Sodium and Tazobactam Sodium for Injection 1125mg",
+      "category": "product",
+      "mainHeading": "Ceftriaxone Sodium and Tazobactam Sodium for Injection 1125mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Ceftriaxone Sodium and Tazobactam Sodium for Injection 1125mg",
+        "slug": "ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+        "category": "Veterinary catalog (source listing)",
+        "categoryKey": "veterinary",
+        "source": "https://rklifecare.com/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+        "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+        "strength": "1125mg",
+        "image": "",
+        "review": "Source spelling preserved; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/veterinary-dry-injections"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "title": "Ceftriaxone Sodium and Tazobactam Sodium for Injection 562.5mg",
+      "category": "product",
+      "mainHeading": "Ceftriaxone Sodium and Tazobactam Sodium for Injection 562.5mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Ceftriaxone Sodium and Tazobactam Sodium for Injection 562.5mg",
+        "slug": "ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+        "category": "Veterinary catalog (source listing)",
+        "categoryKey": "veterinary",
+        "source": "https://rklifecare.com/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+        "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+        "strength": "562.5mg",
+        "image": "",
+        "review": "Source spelling preserved; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/veterinary-dry-injections"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/ceftiofur-sodium-for-injection-1000mg",
+      "title": "Ceftiofur Sodium For Injection 1000mg",
+      "category": "product",
+      "mainHeading": "Ceftiofur Sodium For Injection 1000mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Ceftiofur Sodium For Injection 1000mg",
+        "slug": "ceftiofur-sodium-for-injection-1000mg",
+        "category": "Veterinary catalog (source listing)",
+        "categoryKey": "veterinary",
+        "source": "https://rklifecare.com/product/ceftiofur-sodium-for-injection-1000mg",
+        "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+        "strength": "1000mg",
+        "image": "",
+        "review": "Source spelling preserved; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/veterinary-dry-injections"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/ceftiofur-sodium-for-injection-1000mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/ceftazidime-pentahydrate-for-injection-2000mg",
+      "title": "Ceftazidime Pentahydrate for injection 2000mg",
+      "category": "product",
+      "mainHeading": "Ceftazidime Pentahydrate for injection 2000mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Ceftazidime Pentahydrate for injection 2000mg",
+        "slug": "ceftazidime-pentahydrate-for-injection-2000mg",
+        "category": "Veterinary catalog (source listing)",
+        "categoryKey": "veterinary",
+        "source": "https://rklifecare.com/product/ceftazidime-pentahydrate-for-injection-2000mg",
+        "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+        "strength": "2000mg",
+        "image": "",
+        "review": "Source spelling preserved; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/veterinary-dry-injections"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/ceftazidime-pentahydrate-for-injection-2000mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "title": "Ceftazidime Pentahydrate and Tazobacatam for injection 1125mg",
+      "category": "product",
+      "mainHeading": "Ceftazidime Pentahydrate and Tazobacatam for injection 1125mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Ceftazidime Pentahydrate and Tazobacatam for injection 1125mg",
+        "slug": "ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+        "category": "Veterinary catalog (source listing)",
+        "categoryKey": "veterinary",
+        "source": "https://rklifecare.com/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+        "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+        "strength": "1125mg",
+        "image": "",
+        "review": "Source spelling preserved; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/veterinary-dry-injections"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "title": "Cefpirome Sulphate and Sulbacatam for injection 1500mg",
+      "category": "product",
+      "mainHeading": "Cefpirome Sulphate and Sulbacatam for injection 1500mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Cefpirome Sulphate and Sulbacatam for injection 1500mg",
+        "slug": "cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+        "category": "Veterinary catalog (source listing)",
+        "categoryKey": "veterinary",
+        "source": "https://rklifecare.com/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+        "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+        "strength": "1500mg",
+        "image": "",
+        "review": "Source spelling preserved; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/veterinary-dry-injections"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "title": "Cefotaxime Sodium & sulbactam for injection 1500mg",
+      "category": "product",
+      "mainHeading": "Cefotaxime Sodium & sulbactam for injection 1500mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Cefotaxime Sodium & sulbactam for injection 1500mg",
+        "slug": "cefotaxime-sodium-sulbactam-for-injection-1500mg",
+        "category": "Veterinary catalog (source listing)",
+        "categoryKey": "veterinary",
+        "source": "https://rklifecare.com/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+        "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+        "strength": "1500mg",
+        "image": "",
+        "review": "Source spelling preserved; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/veterinary-dry-injections"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "title": "Cefoperazone Sodium and Sulbactam Sodium for Injection 3000mg",
+      "category": "product",
+      "mainHeading": "Cefoperazone Sodium and Sulbactam Sodium for Injection 3000mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Cefoperazone Sodium and Sulbactam Sodium for Injection 3000mg",
+        "slug": "cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+        "category": "Veterinary catalog (source listing)",
+        "categoryKey": "veterinary",
+        "source": "https://rklifecare.com/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+        "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+        "strength": "3000mg",
+        "image": "",
+        "review": "Source spelling preserved; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/veterinary-dry-injections"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "title": "Cefoperazone Sodium and Sulbactam Sodium for Injection 1500mg",
+      "category": "product",
+      "mainHeading": "Cefoperazone Sodium and Sulbactam Sodium for Injection 1500mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Cefoperazone Sodium and Sulbactam Sodium for Injection 1500mg",
+        "slug": "cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+        "category": "Veterinary catalog (source listing)",
+        "categoryKey": "veterinary",
+        "source": "https://rklifecare.com/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+        "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+        "strength": "1500mg",
+        "image": "",
+        "review": "Source spelling preserved; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/veterinary-dry-injections"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/product/cefazolin-for-injection-l000mg",
+      "title": "Cefazolin for Injection l000mg",
+      "category": "product",
+      "mainHeading": "Cefazolin for Injection l000mg",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": {
+        "name": "Cefazolin for Injection l000mg",
+        "slug": "cefazolin-for-injection-l000mg",
+        "category": "Veterinary catalog (source listing)",
+        "categoryKey": "veterinary",
+        "source": "https://rklifecare.com/product/cefazolin-for-injection-l000mg",
+        "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+        "strength": "",
+        "image": "",
+        "review": "Source spelling preserved; approved label, species and composition require review."
+      },
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [
+        "https://rklifecare.com/veterinary-dry-injections"
+      ],
+      "externalLinks": [],
+      "destinationUrl": "/product/cefazolin-for-injection-l000mg",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog",
+      "title": "Blog",
+      "category": "blog index",
+      "mainHeading": "Blog",
+      "subheadings": [],
+      "textSummary": "",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog?page=2",
+      "title": "Blog page 2",
+      "category": "blog index",
+      "mainHeading": "Blog page 2",
+      "subheadings": [],
+      "textSummary": "Listing inspected; individual entries pending.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog?page=2",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog?page=3",
+      "title": "Blog page 3",
+      "category": "blog index",
+      "mainHeading": "Blog page 3",
+      "subheadings": [],
+      "textSummary": "Listing inspected; individual entries pending.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog?page=3",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog?page=4",
+      "title": "Blog page 4",
+      "category": "blog index",
+      "mainHeading": "Blog page 4",
+      "subheadings": [],
+      "textSummary": "Pagination range discovered; listing not inspected.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog?page=4",
+      "migrationStatus": "MISSING"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog?page=5",
+      "title": "Blog page 5",
+      "category": "blog index",
+      "mainHeading": "Blog page 5",
+      "subheadings": [],
+      "textSummary": "Pagination range discovered; listing not inspected.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog?page=5",
+      "migrationStatus": "MISSING"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog?page=6",
+      "title": "Blog page 6",
+      "category": "blog index",
+      "mainHeading": "Blog page 6",
+      "subheadings": [],
+      "textSummary": "Pagination range discovered; listing not inspected.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog?page=6",
+      "migrationStatus": "MISSING"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog?page=7",
+      "title": "Blog page 7",
+      "category": "blog index",
+      "mainHeading": "Blog page 7",
+      "subheadings": [],
+      "textSummary": "Pagination range discovered; listing not inspected.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog?page=7",
+      "migrationStatus": "MISSING"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog?page=8",
+      "title": "Blog page 8",
+      "category": "blog index",
+      "mainHeading": "Blog page 8",
+      "subheadings": [],
+      "textSummary": "Pagination range discovered; listing not inspected.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog?page=8",
+      "migrationStatus": "MISSING"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog?page=9",
+      "title": "Blog page 9",
+      "category": "blog index",
+      "mainHeading": "Blog page 9",
+      "subheadings": [],
+      "textSummary": "Pagination range discovered; listing not inspected.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog?page=9",
+      "migrationStatus": "MISSING"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog?page=10",
+      "title": "Blog page 10",
+      "category": "blog index",
+      "mainHeading": "Blog page 10",
+      "subheadings": [],
+      "textSummary": "Pagination range discovered; listing not inspected.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog?page=10",
+      "migrationStatus": "MISSING"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog?page=11",
+      "title": "Blog page 11",
+      "category": "blog index",
+      "mainHeading": "Blog page 11",
+      "subheadings": [],
+      "textSummary": "Pagination range discovered; listing not inspected.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog?page=11",
+      "migrationStatus": "MISSING"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog?page=12",
+      "title": "Blog page 12",
+      "category": "blog index",
+      "mainHeading": "Blog page 12",
+      "subheadings": [],
+      "textSummary": "Pagination range discovered; listing not inspected.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog?page=12",
+      "migrationStatus": "MISSING"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog?page=13",
+      "title": "Blog page 13",
+      "category": "blog index",
+      "mainHeading": "Blog page 13",
+      "subheadings": [],
+      "textSummary": "Pagination range discovered; listing not inspected.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog?page=13",
+      "migrationStatus": "MISSING"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog?page=14",
+      "title": "Blog page 14",
+      "category": "blog index",
+      "mainHeading": "Blog page 14",
+      "subheadings": [],
+      "textSummary": "Pagination range discovered; listing not inspected.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog?page=14",
+      "migrationStatus": "MISSING"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog?page=15",
+      "title": "Blog page 15",
+      "category": "blog index",
+      "mainHeading": "Blog page 15",
+      "subheadings": [],
+      "textSummary": "Pagination range discovered; listing not inspected.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog?page=15",
+      "migrationStatus": "MISSING"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog?page=16",
+      "title": "Blog page 16",
+      "category": "blog index",
+      "mainHeading": "Blog page 16",
+      "subheadings": [],
+      "textSummary": "Pagination range discovered; listing not inspected.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog?page=16",
+      "migrationStatus": "MISSING"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog?page=17",
+      "title": "Blog page 17",
+      "category": "blog index",
+      "mainHeading": "Blog page 17",
+      "subheadings": [],
+      "textSummary": "Pagination range discovered; listing not inspected.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog?page=17",
+      "migrationStatus": "MISSING"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog?page=18",
+      "title": "Blog page 18",
+      "category": "blog index",
+      "mainHeading": "Blog page 18",
+      "subheadings": [],
+      "textSummary": "Pagination range discovered; listing not inspected.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog?page=18",
+      "migrationStatus": "MISSING"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog?page=19",
+      "title": "Blog page 19",
+      "category": "blog index",
+      "mainHeading": "Blog page 19",
+      "subheadings": [],
+      "textSummary": "Listing inspected; individual entries pending.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog?page=19",
+      "migrationStatus": "INCOMPLETE"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog/leading-dry-injection-manufacturer-and-exporter",
+      "title": "Leading Dry Injection Manufacturer & Exporter",
+      "category": "blog article",
+      "mainHeading": "Leading Dry Injection Manufacturer & Exporter",
+      "subheadings": [],
+      "textSummary": "The article describes the company’s human and veterinary dry injectable portfolio, research and development focus, manufacturing infrastructure and domestic and international partnership goals.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "migrationStatus": "INCOMPLETE",
+      "publishedDate": "2026-09-03",
+      "author": "Nikita Pathak"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+      "title": "Ensuring Sterility and Quality Assurance in Sterile Powder Vial Filling",
+      "category": "blog article",
+      "mainHeading": "Ensuring Sterility and Quality Assurance in Sterile Powder Vial Filling",
+      "subheadings": [],
+      "textSummary": "The article discusses cleanroom barriers, pressure differentials, aseptic process simulations, container closure integrity and in-process controls. These are industry topics, not a verified inventory of company equipment.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+      "migrationStatus": "INCOMPLETE",
+      "publishedDate": "2026-09-02",
+      "author": "Nikita Pathak"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog/third-party-pharma-manufacturing-vs-contract-manufacturing",
+      "title": "Third-Party Pharma Manufacturing vs. Contract Manufacturing: Which is Right for Your Brand?",
+      "category": "blog article",
+      "mainHeading": "Third-Party Pharma Manufacturing vs. Contract Manufacturing: Which is Right for Your Brand?",
+      "subheadings": [],
+      "textSummary": "The article compares established manufacturer formulations with customized contract production, including product ownership, investment, technical collaboration and time to market.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog/third-party-pharma-manufacturing-vs-contract-manufacturing",
+      "migrationStatus": "INCOMPLETE",
+      "publishedDate": "2026-09-02",
+      "author": "Nikita Pathak"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog/the-role-of-lyophilization-in-modern-sterile-injectables",
+      "title": "The Role of Lyophilization in Modern Sterile Injectables",
+      "category": "blog article",
+      "mainHeading": "The Role of Lyophilization in Modern Sterile Injectables",
+      "subheadings": [],
+      "textSummary": "The article explains freeze-drying as a way to remove moisture from temperature-sensitive formulations, and discusses stability, sterile environments and process monitoring.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog/the-role-of-lyophilization-in-modern-sterile-injectables",
+      "migrationStatus": "INCOMPLETE",
+      "publishedDate": "2026-09-02",
+      "author": "Nikita Pathak"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog/human-veterinary-dry-injection-manufacturing-solutions",
+      "title": "Human & Veterinary Dry Injection Manufacturing Solutions",
+      "category": "blog article",
+      "mainHeading": "Human & Veterinary Dry Injection Manufacturing Solutions",
+      "subheadings": [],
+      "textSummary": "The article outlines human and veterinary injectable manufacturing, formulation development, quality control, packaging and regulatory documentation support.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog/human-veterinary-dry-injection-manufacturing-solutions",
+      "migrationStatus": "INCOMPLETE",
+      "publishedDate": "2026-08-21",
+      "author": "Nikita Pathak"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+      "title": "Veterinary Vaccines vs Veterinary Dry Injections: What’s the Difference?",
+      "category": "blog article",
+      "mainHeading": "Veterinary Vaccines vs Veterinary Dry Injections: What’s the Difference?",
+      "subheadings": [],
+      "textSummary": "The article compares the purpose, composition, production and storage of vaccines and dry injectable medicines. Product-specific storage and use must follow approved veterinary labeling.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+      "migrationStatus": "INCOMPLETE",
+      "publishedDate": "2026-08-05",
+      "author": "Nikita Pathak"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog/common-antibiotics-available-as-dry-injections",
+      "title": "Common Antibiotics Available as Dry Injections",
+      "category": "blog article",
+      "mainHeading": "Common Antibiotics Available as Dry Injections",
+      "subheadings": [],
+      "textSummary": "The article surveys several antibiotic classes supplied in dry injectable form and discusses formulation stability. The examples are not a verified RK Life Care product list.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog/common-antibiotics-available-as-dry-injections",
+      "migrationStatus": "INCOMPLETE",
+      "publishedDate": "2026-08-04",
+      "author": "Nikita Pathak"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog/lyophilization-process-freeze-dried-injection-manufacturing",
+      "title": "Lyophilization Process Explained: How Freeze-Dried Injections Are Manufactured",
+      "category": "blog article",
+      "mainHeading": "Lyophilization Process Explained: How Freeze-Dried Injections Are Manufactured",
+      "subheadings": [],
+      "textSummary": "The article introduces formulation preparation, sterile filling, freezing and drying as stages of lyophilization, and discusses quality control and storage advantages.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog/lyophilization-process-freeze-dried-injection-manufacturing",
+      "migrationStatus": "INCOMPLETE",
+      "publishedDate": "2026-08-03",
+      "author": "Nikita Pathak"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+      "title": "Dry Injection vs Liquid Injection: Key Differences Every Buyer Should Know",
+      "category": "blog article",
+      "mainHeading": "Dry Injection vs Liquid Injection: Key Differences Every Buyer Should Know",
+      "subheadings": [],
+      "textSummary": "The article compares dry and liquid injectables across stability, preparation, storage, cost and transport. Requirements vary by formulation and approved product labeling.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+      "migrationStatus": "INCOMPLETE",
+      "publishedDate": "2026-07-23",
+      "author": "Nikita Pathak"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/sitemap.xml",
+      "title": "/sitemap.xml",
+      "category": "technical",
+      "mainHeading": "/sitemap.xml",
+      "subheadings": [],
+      "textSummary": "Unavailable through web retrieval; HTTP status unknown.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/sitemap.xml",
+      "migrationStatus": "BROKEN"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/robots.txt",
+      "title": "/robots.txt",
+      "category": "technical",
+      "mainHeading": "/robots.txt",
+      "subheadings": [],
+      "textSummary": "Unavailable through web retrieval; HTTP status unknown.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/robots.txt",
+      "migrationStatus": "BROKEN"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/privacy-policy",
+      "title": "/privacy-policy",
+      "category": "legal",
+      "mainHeading": "/privacy-policy",
+      "subheadings": [],
+      "textSummary": "Original footer links to sitemap; actual legal text not located.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/privacy-policy",
+      "migrationStatus": "MISSING"
+    },
+    {
+      "originalUrl": "https://rklifecare.com/terms-and-conditions",
+      "title": "/terms-and-conditions",
+      "category": "legal",
+      "mainHeading": "/terms-and-conditions",
+      "subheadings": [],
+      "textSummary": "Original footer links to sitemap; actual legal text not located.",
+      "originalText": null,
+      "images": [],
+      "videos": [],
+      "documents": [],
+      "productInformation": null,
+      "contactInformation": null,
+      "seoMetadata": {
+        "title": null,
+        "description": null
+      },
+      "internalLinks": [],
+      "externalLinks": [],
+      "destinationUrl": "/terms-and-conditions",
+      "migrationStatus": "MISSING"
+    }
+  ]
+}

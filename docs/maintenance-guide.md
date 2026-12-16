@@ -1,0 +1,3 @@
+# Operational maintenance
+
+Daily: review liveness/readiness, enquiries, delivery failures, task status and verified backup results. Weekly: check disk, logs, link failures, integrity manifests and content review. Monthly: audit dependency patches and Windows updates, review certificate expiry, DB performance and SEO, test recovery according to approved schedule. Quarterly: review user permissions, incident recovery, security, capacity and accessibility. Automate read-only health checks and approved backup tasks only after staging verification; a human must approve regulatory claims, access changes, restored data, patches, retention deletion and deployment. Keep encrypted off-server backups. No uptime or regulatory compliance guarantee.

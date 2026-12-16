@@ -1,0 +1,3 @@
+# V10 actual test evidence
+
+97/97 pure, source and filesystem regression tests pass; no skipped unit tests. One MongoDB integration test attempt failed at required test-environment assertion before database access. Browser runner failed at Playwright import. Dependency registry, installation, audit, lint, semantic TypeScript and build commands failed; see raw logs and exit results in `evidence/`. 67 TS/TSX parse checks pass using global TypeScript. Static SEO and QA inventory and migration dry-run succeeded. No actual Next.js page rendered, no live screenshots, no measured WebGL/CLS/INP/LCP or API timings. No actual Windows or external service changes. See `final-production-signoff.md` for procedures and release decision.

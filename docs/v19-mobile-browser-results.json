@@ -1,0 +1,2303 @@
+{
+  "scope": "Chromium offline source JSX snapshots; real media decode; no React/Next, live CMS, GSAP, WebGL or physical-device verification",
+  "checks": {
+    "poster_no_video": true,
+    "video_target": true,
+    "search_target": true,
+    "widescreen": true,
+    "uncropped": true,
+    "cta_visible": true,
+    "mobile_video": true,
+    "pause": true,
+    "menu_visible": true,
+    "menu_close_target": true,
+    "submenu_expand": true,
+    "menu_closed": true,
+    "menu_focus_restore": true,
+    "search_results": true,
+    "search_16px": true,
+    "search_closed": true,
+    "sort_visible": true,
+    "filter_count": true,
+    "form_autofill": true,
+    "form_touch_target": true,
+    "text_resize_/": true,
+    "text_resize_/products": true,
+    "text_resize_/contact-us": true
+  },
+  "layouts": 279,
+  "layout_passed": 279,
+  "layout_failures": [],
+  "route_count": 68,
+  "major_routes": [
+    "/",
+    "/about-us",
+    "/products",
+    "/manufacturing",
+    "/services",
+    "/certificate",
+    "/our-locations",
+    "/infrastructure",
+    "/blog",
+    "/contact-us",
+    "/product/cefuroxime-sodium-for-injection-500mg"
+  ],
+  "widths": [
+    320,
+    360,
+    375,
+    390,
+    412,
+    430,
+    480,
+    600,
+    768,
+    820,
+    1024,
+    1280,
+    1440,
+    1920,
+    2560
+  ],
+  "page_errors": [],
+  "timings": [
+    {
+      "measurement": "Offline in-memory HTML injection to hero poster decode (not LCP)",
+      "ms": 6604
+    }
+  ],
+  "details": [
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 412,
+      "scroll": 412,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 480,
+      "scroll": 480,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 600,
+      "scroll": 600,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 820,
+      "scroll": 820,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scroll": 2560,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 412,
+      "scroll": 412,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 480,
+      "scroll": 480,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 600,
+      "scroll": 600,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 820,
+      "scroll": 820,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scroll": 2560,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 412,
+      "scroll": 412,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 480,
+      "scroll": 480,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 600,
+      "scroll": 600,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 820,
+      "scroll": 820,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scroll": 2560,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 412,
+      "scroll": 412,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 480,
+      "scroll": 480,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 600,
+      "scroll": 600,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 820,
+      "scroll": 820,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scroll": 2560,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 412,
+      "scroll": 412,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 480,
+      "scroll": 480,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 600,
+      "scroll": 600,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 820,
+      "scroll": 820,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scroll": 2560,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 412,
+      "scroll": 412,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 480,
+      "scroll": 480,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 600,
+      "scroll": 600,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 820,
+      "scroll": 820,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scroll": 2560,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 412,
+      "scroll": 412,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 480,
+      "scroll": 480,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 600,
+      "scroll": 600,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 820,
+      "scroll": 820,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scroll": 2560,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 412,
+      "scroll": 412,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 480,
+      "scroll": 480,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 600,
+      "scroll": 600,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 820,
+      "scroll": 820,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scroll": 2560,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/our-locations",
+      "passed": true
+    },
+    {
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "missing": 0,
+      "route": "/our-locations",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/our-locations",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/our-locations",
+      "passed": true
+    },
+    {
+      "width": 412,
+      "scroll": 412,
+      "h1": 1,
+      "missing": 0,
+      "route": "/our-locations",
+      "passed": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/our-locations",
+      "passed": true
+    },
+    {
+      "width": 480,
+      "scroll": 480,
+      "h1": 1,
+      "missing": 0,
+      "route": "/our-locations",
+      "passed": true
+    },
+    {
+      "width": 600,
+      "scroll": 600,
+      "h1": 1,
+      "missing": 0,
+      "route": "/our-locations",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/our-locations",
+      "passed": true
+    },
+    {
+      "width": 820,
+      "scroll": 820,
+      "h1": 1,
+      "missing": 0,
+      "route": "/our-locations",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/our-locations",
+      "passed": true
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "h1": 1,
+      "missing": 0,
+      "route": "/our-locations",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/our-locations",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/our-locations",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scroll": 2560,
+      "h1": 1,
+      "missing": 0,
+      "route": "/our-locations",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/site-map",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/site-map",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/privacy-policy",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/privacy-policy",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/terms-and-conditions",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/terms-and-conditions",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "missing": 0,
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 412,
+      "scroll": 412,
+      "h1": 1,
+      "missing": 0,
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 480,
+      "scroll": 480,
+      "h1": 1,
+      "missing": 0,
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 600,
+      "scroll": 600,
+      "h1": 1,
+      "missing": 0,
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 820,
+      "scroll": 820,
+      "h1": 1,
+      "missing": 0,
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "h1": 1,
+      "missing": 0,
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scroll": 2560,
+      "h1": 1,
+      "missing": 0,
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/search",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/search",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/human-dry-injection",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/human-dry-injection",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/veterinary-dry-injections",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/veterinary-dry-injections",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/third-party-pharma-manufacturing-in-india",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/third-party-pharma-manufacturing-in-india",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/private-label-pharmaceutical-manufacturing-in-india",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/private-label-pharmaceutical-manufacturing-in-india",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/pharma-contract-manufacturing-in-india",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/pharma-contract-manufacturing-in-india",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/pharma-exports-from-india",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/pharma-exports-from-india",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/pcd-pharma-franchise-in-india",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/pcd-pharma-franchise-in-india",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/dry-injection-manufacturing",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/dry-injection-manufacturing",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/generic-product-manufacturing",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/generic-product-manufacturing",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/injection-manufacturer-in-india",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/injection-manufacturer-in-india",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/veterinary-injection-manufacturing",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/veterinary-injection-manufacturing",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 360,
+      "scroll": 360,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 412,
+      "scroll": 412,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 480,
+      "scroll": 480,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 600,
+      "scroll": 600,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 820,
+      "scroll": 820,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scroll": 2560,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-250mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-250mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-1500mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-1500mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-1000mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-1000mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-for-injection-125mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-for-injection-125mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftiofur-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftiofur-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftazidime-pentahydrate-for-injection-1000mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftazidime-pentahydrate-for-injection-1000mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefotaxime-sodium-for-injection-1000mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefotaxime-sodium-for-injection-1000mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefotaxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefotaxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefoperazone-sodium-for-injection-1000mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefoperazone-sodium-for-injection-1000mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefazolin-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefazolin-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-for-injection-4000mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-for-injection-4000mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-for-injection-3000mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-for-injection-3000mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-for-injection-1000mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-for-injection-1000mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftiofur-sodium-for-injection-1000mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftiofur-sodium-for-injection-1000mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftazidime-pentahydrate-for-injection-2000mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftazidime-pentahydrate-for-injection-2000mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefazolin-for-injection-l000mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefazolin-for-injection-l000mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/third-party-pharma-manufacturing-vs-contract-manufacturing",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/third-party-pharma-manufacturing-vs-contract-manufacturing",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/the-role-of-lyophilization-in-modern-sterile-injectables",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/the-role-of-lyophilization-in-modern-sterile-injectables",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/human-veterinary-dry-injection-manufacturing-solutions",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/human-veterinary-dry-injection-manufacturing-solutions",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/common-antibiotics-available-as-dry-injections",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/common-antibiotics-available-as-dry-injections",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/lyophilization-process-freeze-dried-injection-manufacturing",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/lyophilization-process-freeze-dried-injection-manufacturing",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+      "passed": true
+    }
+  ]
+}

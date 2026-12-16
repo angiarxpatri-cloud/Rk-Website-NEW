@@ -1,0 +1,6 @@
+
+> rk-life-care@0.16.0 check:syntax
+> node scripts/check-syntax.cjs
+
+77 TypeScript/TSX source files parsed, 0 syntax errors
+exit=0

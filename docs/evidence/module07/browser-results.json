@@ -1,0 +1,442 @@
+{
+  "layouts": [
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/human-dry-injection",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/human-dry-injection",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/human-dry-injection",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/human-dry-injection",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/human-dry-injection",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/human-dry-injection",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/veterinary-dry-injections",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/veterinary-dry-injections",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/veterinary-dry-injections",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/veterinary-dry-injections",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/veterinary-dry-injections",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/veterinary-dry-injections",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/contact-us",
+      "passed": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "Detail cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "name": "Detail cefuroxime-sodium-for-injection-250mg",
+      "passed": true
+    },
+    {
+      "name": "Detail cefuroxime-sodium-for-injection-1500mg",
+      "passed": true
+    },
+    {
+      "name": "Detail cefuroxime-sodium-for-injection-1000mg",
+      "passed": true
+    },
+    {
+      "name": "Detail ceftriaxone-sodium-for-injection-125mg",
+      "passed": true
+    },
+    {
+      "name": "Detail ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "passed": true
+    },
+    {
+      "name": "Detail ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "passed": true
+    },
+    {
+      "name": "Detail ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "passed": true
+    },
+    {
+      "name": "Detail ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "passed": true
+    },
+    {
+      "name": "Detail ceftiofur-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "name": "Detail ceftazidime-pentahydrate-for-injection-1000mg",
+      "passed": true
+    },
+    {
+      "name": "Detail cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "passed": true
+    },
+    {
+      "name": "Detail cefotaxime-sodium-for-injection-1000mg",
+      "passed": true
+    },
+    {
+      "name": "Detail cefotaxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "name": "Detail cefoperazone-sodium-for-injection-1000mg",
+      "passed": true
+    },
+    {
+      "name": "Detail cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "passed": true
+    },
+    {
+      "name": "Detail cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "passed": true
+    },
+    {
+      "name": "Detail cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "passed": true
+    },
+    {
+      "name": "Detail cefazolin-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "name": "Detail cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "passed": true
+    },
+    {
+      "name": "Detail ceftriaxone-sodium-for-injection-4000mg",
+      "passed": true
+    },
+    {
+      "name": "Detail ceftriaxone-sodium-for-injection-3000mg",
+      "passed": true
+    },
+    {
+      "name": "Detail ceftriaxone-sodium-for-injection-1000mg",
+      "passed": true
+    },
+    {
+      "name": "Detail ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "passed": true
+    },
+    {
+      "name": "Detail ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "passed": true
+    },
+    {
+      "name": "Detail ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "passed": true
+    },
+    {
+      "name": "Detail ceftiofur-sodium-for-injection-1000mg",
+      "passed": true
+    },
+    {
+      "name": "Detail ceftazidime-pentahydrate-for-injection-2000mg",
+      "passed": true
+    },
+    {
+      "name": "Detail ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "passed": true
+    },
+    {
+      "name": "Detail cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "passed": true
+    },
+    {
+      "name": "Detail cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "passed": true
+    },
+    {
+      "name": "Detail cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "passed": true
+    },
+    {
+      "name": "Detail cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "passed": true
+    },
+    {
+      "name": "Detail cefazolin-for-injection-l000mg",
+      "passed": true
+    },
+    {
+      "name": "34 published records, 12 first page",
+      "passed": true
+    },
+    {
+      "name": "Veterinary category count",
+      "passed": true
+    },
+    {
+      "name": "Combined strength and category",
+      "passed": true
+    },
+    {
+      "name": "Exact strength search",
+      "passed": true
+    },
+    {
+      "name": "Empty search count",
+      "passed": true
+    },
+    {
+      "name": "Z\u2013A sorting",
+      "passed": true
+    },
+    {
+      "name": "Next page",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "scope": "Offline source fixtures and shared pure catalog matching; no React hydration, MongoDB, admin or GSAP runtime"
+}

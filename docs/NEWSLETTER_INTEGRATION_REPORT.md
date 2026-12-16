@@ -1,0 +1,2 @@
+# Newsletter integration status
+Not implemented or enabled. No confirmed consent policy, unsubscribe process, opt-in infrastructure or authorized newsletter delivery configuration was available. Do not reuse enquiry consent for marketing. No test or production subscription records created. Before release, obtain company approval and configure isolated test delivery, double opt-in/consent evidence, secure rate-limited storage, unsubscribe tokens and suppression rules; verify delivery and failure behavior. Existing enquiry notification infrastructure unchanged.

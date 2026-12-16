@@ -1,0 +1,353 @@
+{
+  "scope": "Public category listing titles versus source JSON only",
+  "human": 19,
+  "veterinary": 15,
+  "uniqueSlugs": 34,
+  "missingListingTitles": 0,
+  "recordsWithImage": 0,
+  "recordsWithStrength": 33,
+  "productionWrites": 0,
+  "detailPagesSampled": 4,
+  "rows": [
+    {
+      "slug": "cefuroxime-sodium-for-injection-500mg",
+      "name": "Cefuroxime Sodium for Injection 500mg",
+      "category": "human",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "sourceDetail": "https://rklifecare.com/product/cefuroxime-sodium-for-injection-500mg",
+      "listingComparison": "match",
+      "strengthField": "500mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "cefuroxime-sodium-for-injection-250mg",
+      "name": "Cefuroxime Sodium for Injection 250mg",
+      "category": "human",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "sourceDetail": "https://rklifecare.com/product/cefuroxime-sodium-for-injection-250mg",
+      "listingComparison": "match",
+      "strengthField": "250mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "cefuroxime-sodium-for-injection-1500mg",
+      "name": "Cefuroxime Sodium for Injection 1500mg",
+      "category": "human",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "sourceDetail": "https://rklifecare.com/product/cefuroxime-sodium-for-injection-1500mg",
+      "listingComparison": "match",
+      "strengthField": "1500mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "cefuroxime-sodium-for-injection-1000mg",
+      "name": "Cefuroxime Sodium for Injection 1000mg",
+      "category": "human",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "sourceDetail": "https://rklifecare.com/product/cefuroxime-sodium-for-injection-1000mg",
+      "listingComparison": "match",
+      "strengthField": "1000mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "ceftriaxone-sodium-for-injection-125mg",
+      "name": "Ceftriaxone Sodium for Injection 125mg",
+      "category": "human",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "sourceDetail": "https://rklifecare.com/product/ceftriaxone-sodium-for-injection-125mg",
+      "listingComparison": "match",
+      "strengthField": "125mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "name": "Ceftriaxone Sodium & Tazobactam Sodium for Injection 281.5mg",
+      "category": "human",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "sourceDetail": "https://rklifecare.com/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "listingComparison": "match",
+      "strengthField": "281.5mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "name": "Ceftriaxone Sodium and Sulbactam Sodium for Injection 1500mg",
+      "category": "human",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "sourceDetail": "https://rklifecare.com/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "listingComparison": "match",
+      "strengthField": "1500mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "name": "Ceftriaxone Sodium and Sulbactam Sodium for Injection 750mg",
+      "category": "human",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "sourceDetail": "https://rklifecare.com/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "listingComparison": "match",
+      "strengthField": "750mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "name": "Ceftriaxone Sodium and Sulbactam Sodium for Injection 187.5mg",
+      "category": "human",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "sourceDetail": "https://rklifecare.com/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "listingComparison": "match",
+      "strengthField": "187.5mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "ceftiofur-sodium-for-injection-500mg",
+      "name": "Ceftiofur Sodium For Injection 500mg",
+      "category": "human",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "sourceDetail": "https://rklifecare.com/product/ceftiofur-sodium-for-injection-500mg",
+      "listingComparison": "match",
+      "strengthField": "500mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "ceftazidime-pentahydrate-for-injection-1000mg",
+      "name": "Ceftazidime Pentahydrate for Injection 1000mg",
+      "category": "human",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "sourceDetail": "https://rklifecare.com/product/ceftazidime-pentahydrate-for-injection-1000mg",
+      "listingComparison": "match",
+      "strengthField": "1000mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "name": "Cefpirome Sulphate & Sulbactam for Injection 750mg",
+      "category": "human",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "sourceDetail": "https://rklifecare.com/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "listingComparison": "match",
+      "strengthField": "750mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "cefotaxime-sodium-for-injection-1000mg",
+      "name": "Cefotaxime Sodium for injection 1000mg",
+      "category": "human",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "sourceDetail": "https://rklifecare.com/product/cefotaxime-sodium-for-injection-1000mg",
+      "listingComparison": "match",
+      "strengthField": "1000mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "cefotaxime-sodium-for-injection-500mg",
+      "name": "Cefotaxime Sodium for injection 500mg",
+      "category": "human",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "sourceDetail": "https://rklifecare.com/product/cefotaxime-sodium-for-injection-500mg",
+      "listingComparison": "match",
+      "strengthField": "500mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "cefoperazone-sodium-for-injection-1000mg",
+      "name": "Cefoperazone Sodium for Injection 1000mg",
+      "category": "human",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "sourceDetail": "https://rklifecare.com/product/cefoperazone-sodium-for-injection-1000mg",
+      "listingComparison": "match",
+      "strengthField": "1000mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "name": "Cefepime Hydrochloride and Tazobactam Sodium for Injection 1125mg",
+      "category": "human",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "sourceDetail": "https://rklifecare.com/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "listingComparison": "match",
+      "strengthField": "1125mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "name": "Cefepime Hydrochloride and Tazobactam Sodium for Injection 281.25mg",
+      "category": "human",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "sourceDetail": "https://rklifecare.com/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "listingComparison": "match",
+      "strengthField": "281.25mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "name": "Cefepime Hydrochloride and Sulbactam Sodium For Injection USP 1500mg",
+      "category": "human",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "sourceDetail": "https://rklifecare.com/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "listingComparison": "match",
+      "strengthField": "1500mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "cefazolin-for-injection-500mg",
+      "name": "Cefazolin for Injection 500mg",
+      "category": "human",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "sourceDetail": "https://rklifecare.com/product/cefazolin-for-injection-500mg",
+      "listingComparison": "match",
+      "strengthField": "500mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "name": "Cefpirome Sulphate & Sulbacatam for injection 750mg",
+      "category": "veterinary",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "sourceDetail": "https://rklifecare.com/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "listingComparison": "match",
+      "strengthField": "750mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "ceftriaxone-sodium-for-injection-4000mg",
+      "name": "Ceftriaxone Sodium for Injection 4000mg",
+      "category": "veterinary",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "sourceDetail": "https://rklifecare.com/product/ceftriaxone-sodium-for-injection-4000mg",
+      "listingComparison": "match",
+      "strengthField": "4000mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "ceftriaxone-sodium-for-injection-3000mg",
+      "name": "Ceftriaxone Sodium for Injection 3000mg",
+      "category": "veterinary",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "sourceDetail": "https://rklifecare.com/product/ceftriaxone-sodium-for-injection-3000mg",
+      "listingComparison": "match",
+      "strengthField": "3000mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "ceftriaxone-sodium-for-injection-1000mg",
+      "name": "Ceftriaxone Sodium for Injection 1000mg",
+      "category": "veterinary",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "sourceDetail": "https://rklifecare.com/product/ceftriaxone-sodium-for-injection-1000mg",
+      "listingComparison": "match",
+      "strengthField": "1000mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "name": "Ceftriaxone Sodium and Tazobactam Sodium for Injection 2252mg",
+      "category": "veterinary",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "sourceDetail": "https://rklifecare.com/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "listingComparison": "match",
+      "strengthField": "2252mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "name": "Ceftriaxone Sodium and Tazobactam Sodium for Injection 1125mg",
+      "category": "veterinary",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "sourceDetail": "https://rklifecare.com/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "listingComparison": "match",
+      "strengthField": "1125mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "name": "Ceftriaxone Sodium and Tazobactam Sodium for Injection 562.5mg",
+      "category": "veterinary",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "sourceDetail": "https://rklifecare.com/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "listingComparison": "match",
+      "strengthField": "562.5mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "ceftiofur-sodium-for-injection-1000mg",
+      "name": "Ceftiofur Sodium For Injection 1000mg",
+      "category": "veterinary",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "sourceDetail": "https://rklifecare.com/product/ceftiofur-sodium-for-injection-1000mg",
+      "listingComparison": "match",
+      "strengthField": "1000mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "ceftazidime-pentahydrate-for-injection-2000mg",
+      "name": "Ceftazidime Pentahydrate for injection 2000mg",
+      "category": "veterinary",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "sourceDetail": "https://rklifecare.com/product/ceftazidime-pentahydrate-for-injection-2000mg",
+      "listingComparison": "match",
+      "strengthField": "2000mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "name": "Ceftazidime Pentahydrate and Tazobacatam for injection 1125mg",
+      "category": "veterinary",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "sourceDetail": "https://rklifecare.com/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "listingComparison": "match",
+      "strengthField": "1125mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "name": "Cefpirome Sulphate and Sulbacatam for injection 1500mg",
+      "category": "veterinary",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "sourceDetail": "https://rklifecare.com/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "listingComparison": "match",
+      "strengthField": "1500mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "name": "Cefotaxime Sodium & sulbactam for injection 1500mg",
+      "category": "veterinary",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "sourceDetail": "https://rklifecare.com/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "listingComparison": "match",
+      "strengthField": "1500mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "name": "Cefoperazone Sodium and Sulbactam Sodium for Injection 3000mg",
+      "category": "veterinary",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "sourceDetail": "https://rklifecare.com/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "listingComparison": "match",
+      "strengthField": "3000mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "name": "Cefoperazone Sodium and Sulbactam Sodium for Injection 1500mg",
+      "category": "veterinary",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "sourceDetail": "https://rklifecare.com/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "listingComparison": "match",
+      "strengthField": "1500mg",
+      "approvedPhoto": "unavailable"
+    },
+    {
+      "slug": "cefazolin-for-injection-l000mg",
+      "name": "Cefazolin for Injection l000mg",
+      "category": "veterinary",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "sourceDetail": "https://rklifecare.com/product/cefazolin-for-injection-l000mg",
+      "listingComparison": "match",
+      "strengthField": "",
+      "approvedPhoto": "unavailable"
+    }
+  ]
+}

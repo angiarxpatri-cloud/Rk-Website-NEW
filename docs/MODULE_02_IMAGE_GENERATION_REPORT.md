@@ -1,0 +1,35 @@
+# Module 02 — image production and replacement
+
+**Acceptance: BLOCKED / partial implementation.** Module 03 not started. This is the actual Module 01 source continuation, not a new site.
+
+## 1. Dependencies and baseline
+Read the Module 01 rules, master audit, brand, design, motion, image standards, tracker, manifest and regression report. Baseline: 736 files, 79 public images, 15 optimized AI files (four existing generated families), 39 known retired still hashes. No dependency lockfile or installed project packages. npm ping reproduced EAI_AGAIN. The image-generation tool was invoked for the new batch and returned an error; it instructed that no retry be made until a new request. No actual new generation output was produced. No images were extracted from the film; no stock photos or substitute SVGs were created. Original green logo and all existing public assets preserved byte-for-byte. No live production operations.
+
+## 2. Actual source work
+- CMS draft validation and publishing: reject known retired film paths and reserved AI campaign paths in image, facilityImage, seoImage, and certification URL fields. Admin editor shows an inline warning and disables conflicting draft saves. Existing role, authentication and publication checks retained.
+- Exact-byte media guard: 39 retired still hashes and 19 reserved hashes (15 deployed generated derivatives plus 4 previously generated PNG masters) checked at new uploads, public media serving, and publication of local uploaded images. New uploads record SHA-256; previously stored media need no migration for the serving guard because the file is inspected on access. Exact hashes cannot detect re-encoded/cropped copies. This is a conservative reservation policy, not a general administrator-managed placement registry or a claim of atomic uniqueness for arbitrary new uploads. External/renamed or opaque copies need review. No stored records changed.
+- SEO image policy excludes source-reserved AI and retired film paths. Original product and certificate content remains intact. Existing unknown copies outside local known fingerprints remain an open audit dependency.
+- New registry schema v2 includes placement ID, assigned component, generation/integration/optimization/verification statuses. Updated audit fails on missing/unregistered generated families, known retired refs and byte matches, exact duplicates, incorrect observed assignments, and missing local references. `npm run media:validate` checks the actual file library and last static audit. dHash candidates require manual review, and do not reliably identify crops or reformats.
+- `npm run media:cms-review` adds an isolated test/staging read-only inventory for draft/published assignments, unavailable or restricted uploads, repeated media IDs and unreferenced candidates. It requires .env.local and MongoDB; not executed against actual records. Full CMS placement editor and authorized per-placement dynamic assignment workflow are deferred; all four existing generated families remain source-controlled.
+- Removed redundant secondary banner image on each service detail body while preserving its hero, description, contact actions and routes; changed repeated body heading to “Discuss your requirements.” and created readable editorial content width. This reduces observed legacy route/section occurrences from 892 to 883, but the same 13 legacy families remain reused. Preserve existing non-video art until unique generated replacements can actually be provided. No new image-specific motion was added because generation failed; GSAP/R3F code retained.
+
+## 3. Asset inventory, provenance and optimization
+| Existing generated family | Unique approved source placement | Optimized master bytes |
+|---|---|---:|
+| hero-pharma-3d.webp | Homepage scientific campaign | 103424 |
+| human-pharmaceuticals.webp | Homepage human portfolio | 130292 |
+| corporate-film-poster.webp | Homepage corporate film | 159978 |
+| homepage-video-cover.webp | Homepage video fallback | 94322 |
+
+These four prior generated masters total 7,791,378 bytes as PNG files; their 15 existing optimized WebP variants total 932,650 bytes. The optimization happened in previous versions, not this module. All four source placements observed in 68 static snapshots. No newly generated images, no new image compression, no new transparent assets. Existing conceptual captions remain. Full new image production is blocked, including distinct home introduction, veterinary, manufacturing, laboratory, QA, services, global, contact, blogs and decorative assets. No claim that prior conceptual art represents actual facilities or products. See media manifest and replacement report.
+
+## 4. Audit and actual tests
+- 164/164 source regression tests (157 baseline + 7 new); 84 TS/TSX files syntax parsed with zero errors using global TypeScript. Semantic types are not verified.
+- 68 public source snapshots checked by media audit, 79 assets, 4 generated families, no unregistered generated assets, missing assigned families, observed AI placement violations, duplicate file hashes, missing local references, retired paths or exact retired hashes. Zero perceptual review candidates at dHash <=5; this is not proof of all visual uniqueness. 13 legacy reused families remain.
+- Chromium: 42/42 static layouts, 7 routes × 6 widths (375,390,768,1024,1440,1920), zero detected broken local images, missing alt attributes or horizontal document overflow; zero recorded page errors in static fixtures. Checked screenshots of homepage and contract service. No live accessibility, GSAP, 3D or dynamic CMS verification.
+- Original video checksum identical to uploaded file; full FFmpeg decoding of three MP4 files passes. Original 1920×1080 H264, 28.266 s, stereo AAC. Three standalone embedded-video Chromium play tests passed. Direct loopback navigation was refused by the browser; the application player and its controls were not retested in this module. No video frame extracted or saved for website use.
+- Lint and build fail due to missing eslint/Next.js; semantic TS fails due to missing modules; npm ping EAI_AGAIN; isolated CMS integration and media review cannot run because .env.local absent. Actual Next.js launch/build/production, current CMS duplicate data, image replacement, and full accessibility remain blocked.
+- All 736 baseline files retained, all 83 public assets and content/site.json in protected inventory unchanged (protected count includes content JSON). No server, database or live domain changes. Evidence: docs/evidence/module02; source screenshot paths docs/screenshots/module02.
+
+## 5. Readiness for Module 03
+Not VERIFIED. Required original imagery could not be generated; 13 legacy artwork families remain reused. Do not proceed automatically. Use new module02 baseline only for the implemented safeguards; complete image production and actual runtime verification before marking this phase verified. The generated asset archive is clearly identified as retained prior assets, not newly generated images. All 25-module rules continue to apply.

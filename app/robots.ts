@@ -1,0 +1,1 @@
+import type {MetadataRoute} from 'next';import {origin,indexingEnabled} from '../src/seo/policy.mjs';export const dynamic='force-dynamic';export default function robots():MetadataRoute.Robots{return indexingEnabled()?{rules:{userAgent:'*',allow:['/','/api/media/'],disallow:['/api/']},sitemap:origin()+'/sitemap.xml'}:{rules:{userAgent:'*',disallow:'/'} }}

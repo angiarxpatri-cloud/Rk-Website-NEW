@@ -1,0 +1,21 @@
+{
+  "engine": "Chromium offline source snapshot; no Next.js runtime or real backend",
+  "routes": 68,
+  "layout_checks": 202,
+  "passed": 202,
+  "failed": [],
+  "errors": [],
+  "preview_interactions": {
+    "next_slide": true,
+    "previous_slide": true,
+    "mobile_menu": true,
+    "gallery_scroll": true,
+    "gallery_open": true,
+    "gallery_next": true,
+    "gallery_previous": true,
+    "gallery_close": true,
+    "chapter_navigation": true,
+    "science_selection": true,
+    "science_reset": true
+  }
+}

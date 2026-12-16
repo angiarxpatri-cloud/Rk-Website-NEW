@@ -1,0 +1,6 @@
+# Core Web Vitals and accessibility
+Target good field thresholds at 75th percentile: LCP <=2.5s; INP <=200ms; CLS <=0.1. Reference https://web.dev/articles/vitals . No Lighthouse, CrUX or live browser results collected for V6: dependencies and deployed runtime unavailable. Prior V3 offline preview tests are not V6 evidence. Retained dynamic Three.js imports, viewport visibility checks, reduced-motion behavior and static fallback. Fixed SourceImage failure reset when URL changes. No new original media downloaded or image conversions performed. Source imagery still requires local migration and verified dimensions. Important text is server-rendered by existing React architecture, but actual generated HTML needs verification.
+After install, audit mobile/desktop with Lighthouse (lab) and PageSpeed Insights/CrUX or Search Console (field). Check desktop and mobile at 320, 375, 430, 768, 1024, 1440, 1920 and 3840 CSS px; keyboard navigation, focus, form errors, screen-reader headings, no overflow; measure hero LCP element, WebGL load/INP, reserved image dimensions and long tasks. Use real metrics, not a promised performance score.
+
+## V7
+No runtime measurements available. See performance-audit.md for actual source settings and repeatable staging measurements.

@@ -1,0 +1,11 @@
+{'scope': 'directory offline adapter', 'width': 320, 'hidden_on_search': True, 'selection_visible': True, 'hidden_on_empty_filter': True, 'passed': True}
+{'scope': 'directory offline adapter', 'width': 375, 'hidden_on_search': True, 'selection_visible': True, 'hidden_on_empty_filter': True, 'passed': True}
+{'scope': 'directory offline adapter', 'width': 390, 'hidden_on_search': True, 'selection_visible': True, 'hidden_on_empty_filter': True, 'passed': True}
+{'scope': 'directory offline adapter', 'width': 768, 'hidden_on_search': True, 'selection_visible': True, 'hidden_on_empty_filter': True, 'passed': True}
+{'scope': 'directory offline adapter', 'width': 1024, 'hidden_on_search': True, 'selection_visible': True, 'hidden_on_empty_filter': True, 'passed': True}
+{'scope': 'directory offline adapter', 'width': 1440, 'hidden_on_search': True, 'selection_visible': True, 'hidden_on_empty_filter': True, 'passed': True}
+{'scope': 'directory offline adapter', 'width': 1920, 'hidden_on_search': True, 'selection_visible': True, 'hidden_on_empty_filter': True, 'passed': True}
+{'scope': 'directory offline adapter', 'width': 2560, 'hidden_on_search': True, 'selection_visible': True, 'hidden_on_empty_filter': True, 'passed': True}
+{'scope': 'offline admin draft coordinate preview', 'width': 390, 'passed': True}
+{'scope': 'offline admin draft coordinate preview', 'width': 1440, 'passed': True}
+PASS 10 / 10 Errors [] WebGL {'webgl1': False, 'webgl2': False}

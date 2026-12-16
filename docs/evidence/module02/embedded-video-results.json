@@ -1,0 +1,23 @@
+[
+  {
+    "width": 1920,
+    "height": 1080,
+    "time": 0.114947,
+    "file": "facility-story.mp4",
+    "passed": true
+  },
+  {
+    "width": 1280,
+    "height": 720,
+    "time": 0.121518,
+    "file": "facility-hero.mp4",
+    "passed": true
+  },
+  {
+    "width": 640,
+    "height": 360,
+    "time": 0.119004,
+    "file": "facility-mobile.mp4",
+    "passed": true
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "check": "registry",
+    "command": "npm ping --fetch-retries=0 --fetch-timeout=6000",
+    "exit": 1,
+    "evidence": "registry.txt"
+  },
+  {
+    "check": "clean-install",
+    "command": "npm ci --offline --ignore-scripts",
+    "exit": 1,
+    "evidence": "clean-install.txt"
+  },
+  {
+    "check": "audit",
+    "command": "npm audit --offline --audit-level=high",
+    "exit": 1,
+    "evidence": "audit.txt"
+  },
+  {
+    "check": "lint",
+    "command": "npm run lint",
+    "exit": 127,
+    "evidence": "lint.txt"
+  },
+  {
+    "check": "typecheck",
+    "command": "npm run typecheck",
+    "exit": 2,
+    "evidence": "typecheck.txt"
+  },
+  {
+    "check": "build",
+    "command": "npm run build",
+    "exit": 127,
+    "evidence": "build.txt"
+  },
+  {
+    "check": "syntax",
+    "command": "npm run check:syntax",
+    "exit": 0,
+    "evidence": "syntax.txt"
+  },
+  {
+    "check": "routes",
+    "command": "npm run qa:inventory",
+    "exit": 0,
+    "evidence": "routes.txt"
+  },
+  {
+    "check": "seo",
+    "command": "npm run seo:inventory",
+    "exit": 0,
+    "evidence": "seo.txt"
+  },
+  {
+    "check": "seed-dry-run",
+    "command": "node scripts/cms-seed.mjs",
+    "exit": 0,
+    "evidence": "seed-dry-run.txt"
+  },
+  {
+    "check": "browser",
+    "command": "npm run test:e2e -- --url=http://127.0.0.1:3100",
+    "exit": 1,
+    "evidence": "browser.txt"
+  },
+  {
+    "check": "database",
+    "command": "node --test tests/integration/mongo.test.mjs",
+    "exit": 1,
+    "evidence": "database.txt"
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "scope": "Standalone native Chromium video playback; no React or live app",
+  "checks": [
+    {
+      "played": true,
+      "paused": true,
+      "width": 1920,
+      "height": 1080,
+      "duration": 28.266,
+      "muted": false,
+      "name": "facility-story.mp4",
+      "passed": true
+    },
+    {
+      "played": true,
+      "paused": true,
+      "width": 1280,
+      "height": 720,
+      "duration": 28.25,
+      "muted": true,
+      "name": "facility-hero.mp4",
+      "passed": true
+    },
+    {
+      "played": true,
+      "paused": true,
+      "width": 640,
+      "height": 360,
+      "duration": 28.25,
+      "muted": true,
+      "name": "facility-mobile.mp4",
+      "passed": true
+    }
+  ]
+}

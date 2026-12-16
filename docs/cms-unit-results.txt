@@ -1,0 +1,170 @@
+
+> rk-life-care@0.4.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: six named roles and no privilege for unknown roles
+ok 1 - six named roles and no privilege for unknown roles
+  ---
+  duration_ms: 1.347471
+  type: 'test'
+  ...
+# Subtest: editors cannot approve, publish or access customer data
+ok 2 - editors cannot approve, publish or access customer data
+  ---
+  duration_ms: 0.375878
+  type: 'test'
+  ...
+# Subtest: compliance approves but cannot publish
+ok 3 - compliance approves but cannot publish
+  ---
+  duration_ms: 0.196421
+  type: 'test'
+  ...
+# Subtest: sales and viewer privilege restrictions
+ok 4 - sales and viewer privilege restrictions
+  ---
+  duration_ms: 0.361507
+  type: 'test'
+  ...
+# Subtest: workflow prevents direct publication and sensitive self-approval
+ok 5 - workflow prevents direct publication and sensitive self-approval
+  ---
+  duration_ms: 0.190373
+  type: 'test'
+  ...
+# Subtest: unsafe URL schemes and admin links rejected
+ok 6 - unsafe URL schemes and admin links rejected
+  ---
+  duration_ms: 0.439193
+  type: 'test'
+  ...
+# Subtest: CSV protects formula cells and quotes
+ok 7 - CSV protects formula cells and quotes
+  ---
+  duration_ms: 0.442277
+  type: 'test'
+  ...
+# Subtest: dry run inventories all existing source product and blog records
+ok 8 - dry run inventories all existing source product and blog records
+  ---
+  duration_ms: 33.465694
+  type: 'test'
+  ...
+# Subtest: public query projects published values only and seed preserves existing records
+ok 9 - public query projects published values only and seed preserves existing records
+  ---
+  duration_ms: 0.76063
+  type: 'test'
+  ...
+# Subtest: session cookie security and database-side expiration checks present
+ok 10 - session cookie security and database-side expiration checks present
+  ---
+  duration_ms: 0.449798
+  type: 'test'
+  ...
+# Subtest: admin routes independently check identity and module permissions
+ok 11 - admin routes independently check identity and module permissions
+  ---
+  duration_ms: 1.139713
+  type: 'test'
+  ...
+# Subtest: 34 source product listings have unique names and route slugs
+ok 12 - 34 source product listings have unique names and route slugs
+  ---
+  duration_ms: 1.093934
+  type: 'test'
+  ...
+# Subtest: all source URLs use company HTTPS domain
+ok 13 - all source URLs use company HTTPS domain
+  ---
+  duration_ms: 0.445292
+  type: 'test'
+  ...
+# Subtest: 9 original service/manufacturing routes are unique
+ok 14 - 9 original service/manufacturing routes are unique
+  ---
+  duration_ms: 0.238094
+  type: 'test'
+  ...
+# Subtest: expired registration explicitly flagged
+ok 15 - expired registration explicitly flagged
+  ---
+  duration_ms: 0.469177
+  type: 'test'
+  ...
+# Subtest: human and veterinary source counts and exact product URLs
+ok 16 - human and veterinary source counts and exact product URLs
+  ---
+  duration_ms: 1.259441
+  type: 'test'
+  ...
+# Subtest: similar source names remain distinct and ambiguous label not normalized
+ok 17 - similar source names remain distinct and ambiguous label not normalized
+  ---
+  duration_ms: 0.300437
+  type: 'test'
+  ...
+# Subtest: product categories and related rail are connected
+ok 18 - product categories and related rail are connected
+  ---
+  duration_ms: 0.672008
+  type: 'test'
+  ...
+# Subtest: nine distinct blog summaries include source, date and author; no full migration claim
+ok 19 - nine distinct blog summaries include source, date and author; no full migration claim
+  ---
+  duration_ms: 0.248709
+  type: 'test'
+  ...
+# Subtest: certificates include nine source entries and graphics distinguished from documents
+ok 20 - certificates include nine source entries and graphics distinguished from documents
+  ---
+  duration_ms: 0.266886
+  type: 'test'
+  ...
+# Subtest: inventory statuses are valid and source URLs unique
+ok 21 - inventory statuses are valid and source URLs unique
+  ---
+  duration_ms: 0.272324
+  type: 'test'
+  ...
+# Subtest: central contact links are used by key components
+ok 22 - central contact links are used by key components
+  ---
+  duration_ms: 0.561864
+  type: 'test'
+  ...
+# Subtest: 3D scenes are dynamically loaded and support static fallback
+ok 23 - 3D scenes are dynamically loaded and support static fallback
+  ---
+  duration_ms: 1.322885
+  type: 'test'
+  ...
+# Subtest: source image mismatch is quarantined in presentation
+ok 24 - source image mismatch is quarantined in presentation
+  ---
+  duration_ms: 0.230232
+  type: 'test'
+  ...
+# Subtest: enquiry endpoint retains disabled default and actual write
+ok 25 - enquiry endpoint retains disabled default and actual write
+  ---
+  duration_ms: 1.121105
+  type: 'test'
+  ...
+# Subtest: motion teardown present
+ok 26 - motion teardown present
+  ---
+  duration_ms: 0.343179
+  type: 'test'
+  ...
+1..26
+# tests 26
+# suites 0
+# pass 26
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 137.962595

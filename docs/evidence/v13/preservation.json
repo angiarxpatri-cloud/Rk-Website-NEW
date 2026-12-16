@@ -1,0 +1,31 @@
+{
+  "baseline_files": 310,
+  "missing": [],
+  "modified": [
+    "app/(public)/[...slug]/page.tsx",
+    "app/(public)/brand.css",
+    "app/(public)/layout.tsx",
+    "app/(public)/page.tsx",
+    "components/EditorialImage.tsx",
+    "components/Manufacturing.tsx",
+    "components/Motion.tsx",
+    "docs/screenshots/about-us-desktop.png",
+    "docs/screenshots/blog-desktop.png",
+    "docs/screenshots/certificate-desktop.png",
+    "docs/screenshots/contact-us-desktop.png",
+    "docs/screenshots/home-desktop.png",
+    "docs/screenshots/home-mobile.png",
+    "docs/screenshots/human-dry-injection-desktop.png",
+    "docs/screenshots/manufacturing-desktop.png",
+    "docs/screenshots/pharma-exports-from-india-desktop.png",
+    "docs/screenshots/product-cefuroxime-sodium-for-injection-500mg-desktop.png",
+    "docs/screenshots/products-desktop.png",
+    "docs/screenshots/services-desktop.png",
+    "docs/visual-test-results.json",
+    "package.json",
+    "scripts/design-snapshot.cjs",
+    "scripts/visual-snapshot-test.py"
+  ],
+  "protected_files": 58,
+  "protected_changed": []
+}

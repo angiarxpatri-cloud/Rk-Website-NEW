@@ -1,0 +1,2 @@
+# Editorial SEO audit
+Static inventory 78 unique routes, 58 eligible, 20 excluded; zero missing/duplicate titles, descriptions or canonicals. New /news and six /blog/category/* pages; noindex if no qualifying full published article. Existing summary detail routes remain noindex. Canonical sharing uses configured site origin. BlogPosting structured data only for full text as before; live schema validator and sitemap endpoint unverified. No social artwork generated. Source inventory: docs/page-seo-inventory.csv and docs/seo-inventory-results.json.

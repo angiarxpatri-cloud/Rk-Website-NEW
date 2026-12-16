@@ -1,0 +1,86 @@
+[
+  {
+    "file": "/images/facility/aerial-front.webp",
+    "timestamp_seconds": 1.25,
+    "source": "User-provided facility-story(1).mp4",
+    "type": "frame extracted from supplied footage",
+    "publication_permission": "Company to confirm rights including soundtrack and employee appearances"
+  },
+  {
+    "file": "/images/facility/vial-conveyor.webp",
+    "timestamp_seconds": 3.15,
+    "source": "User-provided facility-story(1).mp4",
+    "type": "frame extracted from supplied footage",
+    "publication_permission": "Company to confirm rights including soundtrack and employee appearances"
+  },
+  {
+    "file": "/images/facility/production-machinery.webp",
+    "timestamp_seconds": 5.15,
+    "source": "User-provided facility-story(1).mp4",
+    "type": "frame extracted from supplied footage",
+    "publication_permission": "Company to confirm rights including soundtrack and employee appearances"
+  },
+  {
+    "file": "/images/facility/gloved-handling.webp",
+    "timestamp_seconds": 7.2,
+    "source": "User-provided facility-story(1).mp4",
+    "type": "frame extracted from supplied footage",
+    "publication_permission": "Company to confirm rights including soundtrack and employee appearances"
+  },
+  {
+    "file": "/images/facility/vial-line.webp",
+    "timestamp_seconds": 10.15,
+    "source": "User-provided facility-story(1).mp4",
+    "type": "frame extracted from supplied footage",
+    "publication_permission": "Company to confirm rights including soundtrack and employee appearances"
+  },
+  {
+    "file": "/images/facility/machine-detail.webp",
+    "timestamp_seconds": 12.1,
+    "source": "User-provided facility-story(1).mp4",
+    "type": "frame extracted from supplied footage",
+    "publication_permission": "Company to confirm rights including soundtrack and employee appearances"
+  },
+  {
+    "file": "/images/facility/capping-equipment.webp",
+    "timestamp_seconds": 14.4,
+    "source": "User-provided facility-story(1).mp4",
+    "type": "frame extracted from supplied footage",
+    "publication_permission": "Company to confirm rights including soundtrack and employee appearances"
+  },
+  {
+    "file": "/images/facility/production-floor.webp",
+    "timestamp_seconds": 17.3,
+    "source": "User-provided facility-story(1).mp4",
+    "type": "frame extracted from supplied footage",
+    "publication_permission": "Company to confirm rights including soundtrack and employee appearances"
+  },
+  {
+    "file": "/images/facility/cleanroom-team.webp",
+    "timestamp_seconds": 19.2,
+    "source": "User-provided facility-story(1).mp4",
+    "type": "frame extracted from supplied footage",
+    "publication_permission": "Company to confirm rights including soundtrack and employee appearances"
+  },
+  {
+    "file": "/images/facility/cleanroom-machinery.webp",
+    "timestamp_seconds": 21.5,
+    "source": "User-provided facility-story(1).mp4",
+    "type": "frame extracted from supplied footage",
+    "publication_permission": "Company to confirm rights including soundtrack and employee appearances"
+  },
+  {
+    "file": "/images/facility/equipment-overview.webp",
+    "timestamp_seconds": 24.1,
+    "source": "User-provided facility-story(1).mp4",
+    "type": "frame extracted from supplied footage",
+    "publication_permission": "Company to confirm rights including soundtrack and employee appearances"
+  },
+  {
+    "file": "/images/facility/aerial-rear.webp",
+    "timestamp_seconds": 26.15,
+    "source": "User-provided facility-story(1).mp4",
+    "type": "frame extracted from supplied footage",
+    "publication_permission": "Company to confirm rights including soundtrack and employee appearances"
+  }
+]

@@ -1,0 +1,298 @@
+{
+  "layouts": [
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/infrastructure",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/dry-injection-manufacturing",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/dry-injection-manufacturing",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/generic-product-manufacturing",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/generic-product-manufacturing",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/injection-manufacturer-in-india",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/injection-manufacturer-in-india",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/veterinary-injection-manufacturing",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/veterinary-injection-manufacturing",
+      "passed": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "/manufacturing all routes and anchors present",
+      "passed": true,
+      "missing": [],
+      "anchors": []
+    },
+    {
+      "name": "/manufacturing no borrowed content images",
+      "passed": true
+    },
+    {
+      "name": "/infrastructure all routes and anchors present",
+      "passed": true,
+      "missing": [],
+      "anchors": []
+    },
+    {
+      "name": "/infrastructure no borrowed content images",
+      "passed": true
+    },
+    {
+      "name": "/dry-injection-manufacturing all routes and anchors present",
+      "passed": true,
+      "missing": [],
+      "anchors": []
+    },
+    {
+      "name": "/dry-injection-manufacturing no borrowed content images",
+      "passed": true
+    },
+    {
+      "name": "/generic-product-manufacturing all routes and anchors present",
+      "passed": true,
+      "missing": [],
+      "anchors": []
+    },
+    {
+      "name": "/generic-product-manufacturing no borrowed content images",
+      "passed": true
+    },
+    {
+      "name": "/injection-manufacturer-in-india all routes and anchors present",
+      "passed": true,
+      "missing": [],
+      "anchors": []
+    },
+    {
+      "name": "/injection-manufacturer-in-india no borrowed content images",
+      "passed": true
+    },
+    {
+      "name": "/veterinary-injection-manufacturing all routes and anchors present",
+      "passed": true,
+      "missing": [],
+      "anchors": []
+    },
+    {
+      "name": "/veterinary-injection-manufacturing no borrowed content images",
+      "passed": true
+    },
+    {
+      "name": "Chapter anchor navigation",
+      "passed": true
+    },
+    {
+      "name": "Readable film link on dark panel",
+      "passed": true
+    },
+    {
+      "name": "Native film disclosure opens",
+      "passed": true
+    },
+    {
+      "name": "Film controls no autoplay or poster",
+      "passed": true
+    },
+    {
+      "name": "Native film disclosure closes",
+      "passed": true
+    },
+    {
+      "name": "No unauthorized facility photos",
+      "passed": true
+    },
+    {
+      "name": "Text 3D fallback",
+      "passed": true
+    },
+    {
+      "name": "Published capability choices",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "scope": "Offline source fixtures and native interactions; no React hydration, GSAP, WebGL or MongoDB"
+}

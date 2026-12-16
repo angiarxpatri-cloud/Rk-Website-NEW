@@ -1,0 +1,55 @@
+/global-presence 320 True
+/global-presence 375 True
+/global-presence 390 True
+/global-presence 768 True
+/global-presence 1024 True
+/global-presence 1440 True
+/global-presence 1920 True
+/global-presence 2560 True
+/pharma-exports-from-india 320 True
+/pharma-exports-from-india 375 True
+/pharma-exports-from-india 390 True
+/pharma-exports-from-india 768 True
+/pharma-exports-from-india 1024 True
+/pharma-exports-from-india 1440 True
+/pharma-exports-from-india 1920 True
+/pharma-exports-from-india 2560 True
+/contact-us 320 True
+/contact-us 375 True
+/contact-us 390 True
+/contact-us 768 True
+/contact-us 1024 True
+/contact-us 1440 True
+/contact-us 1920 True
+/contact-us 2560 True
+/ 320 True
+/ 375 True
+/ 390 True
+/ 768 True
+/ 1024 True
+/ 1440 True
+/ 1920 True
+/ 2560 True
+Hero CTA contrast True
+Baseline company references only True
+Explicit no verified markets notice True
+City search True
+Keyboard selection True
+Selected reference not an export market True
+Business CTA not mislabeled as verified export market True
+Search by country name True
+No fabricated markets True
+Company relationship filter True
+Reduced motion globe alternative stays visible True
+Globe technical texture poster decoded True
+Business journey disclosure True
+Business journey collapse True
+Mobile location selection accessible True
+Export destination prefill True
+Export type prefill True
+Searchable contact country True
+Contact country independent of editable destination True
+Destination hidden for unrelated enquiry types True
+Quotation destination prefill True
+{'webgl1': False, 'webgl2': False, 'scope': 'Headless browser capability probe only; no runtime GPU metrics'}
+RESULT 32 32 21 21 errors []

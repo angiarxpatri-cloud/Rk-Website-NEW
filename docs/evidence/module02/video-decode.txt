@@ -1,0 +1,71 @@
+--- public/videos/facility-hero.mp4 ---
+{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+        }
+    ],
+    "format": {
+        "duration": "28.250000",
+        "size": "5345413"
+    }
+}
+Full decode: PASS
+--- public/videos/facility-mobile.mp4 ---
+{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 640,
+            "height": 360
+        }
+    ],
+    "format": {
+        "duration": "28.250000",
+        "size": "922618"
+    }
+}
+Full decode: PASS
+--- public/videos/facility-story.mp4 ---
+{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+        },
+        {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "channels": 2
+        }
+    ],
+    "format": {
+        "duration": "28.266000",
+        "size": "9743150"
+    }
+}
+Full decode: PASS

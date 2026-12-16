@@ -1,0 +1,3 @@
+# Cross-device test matrix
+
+Headless Chromium viewport emulation, reduced motion for layout checks. 80 routes at 320,390,834,1440,3840; 17 representative routes at all 19 requested widths (320,360,375,390,393,412,430,480,600,768,820,834,1024,1280,1366,1440,1920,2560,3840) plus 844×390,1024×768,1194×834. Total 689 public checks; 12 admin fixture checks across two product-management layouts. All passed. Exact route and height in `evidence/module18/after-browser.json`. Physical devices and named phone model emulation not independently tested; no Safari/Firefox/Edge. Interaction check used Chromium touch emulation and portrait/landscape resize.

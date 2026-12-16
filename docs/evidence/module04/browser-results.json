@@ -1,0 +1,390 @@
+{
+  "layouts": [
+    {
+      "width": 375,
+      "scroll": 375,
+      "stage": [
+        20,
+        177.5,
+        355,
+        365.9375,
+        335,
+        188.4375
+      ],
+      "headline": [
+        20,
+        440.9375,
+        355,
+        549.078125,
+        335,
+        108.140625
+      ],
+      "imageDecoded": true,
+      "objectFit": "contain",
+      "copyWidth": 335,
+      "copyClient": 335,
+      "cta": [
+        [
+          20,
+          642.578125,
+          355,
+          690.578125,
+          335,
+          48
+        ],
+        [
+          20,
+          698.578125,
+          355,
+          746.578125,
+          335,
+          48
+        ]
+      ],
+      "links": [
+        "/products",
+        "/manufacturing"
+      ],
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "stage": [
+        20,
+        177.5,
+        370,
+        374.375,
+        350,
+        196.875
+      ],
+      "headline": [
+        20,
+        434.375,
+        370,
+        544.015625,
+        350,
+        109.640625
+      ],
+      "imageDecoded": true,
+      "objectFit": "contain",
+      "copyWidth": 350,
+      "copyClient": 350,
+      "cta": [
+        [
+          20,
+          637.515625,
+          370,
+          685.515625,
+          350,
+          48
+        ],
+        [
+          20,
+          693.515625,
+          370,
+          741.515625,
+          350,
+          48
+        ]
+      ],
+      "links": [
+        "/products",
+        "/manufacturing"
+      ],
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "stage": [
+        396.5,
+        328.8125,
+        736,
+        519.78125,
+        339.5,
+        190.96875
+      ],
+      "headline": [
+        32,
+        241,
+        371.5,
+        354.859375,
+        339.5,
+        113.859375
+      ],
+      "imageDecoded": true,
+      "objectFit": "contain",
+      "copyWidth": 340,
+      "copyClient": 340,
+      "cta": [
+        [
+          32,
+          474.109375,
+          233.546875,
+          522.109375,
+          201.546875,
+          48
+        ],
+        [
+          32,
+          532.109375,
+          258.140625,
+          580.109375,
+          226.140625,
+          48
+        ]
+      ],
+      "links": [
+        "/products",
+        "/manufacturing"
+      ],
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "stage": [
+        524.5,
+        270.453125,
+        992,
+        533.421875,
+        467.5,
+        262.96875
+      ],
+      "headline": [
+        32,
+        241,
+        485.828125,
+        392.875,
+        453.828125,
+        151.875
+      ],
+      "imageDecoded": true,
+      "objectFit": "contain",
+      "copyWidth": 454,
+      "copyClient": 454,
+      "cta": [
+        [
+          32,
+          487.375,
+          233.546875,
+          535.375,
+          201.546875,
+          48
+        ],
+        [
+          243.546875,
+          487.375,
+          469.6875,
+          535.375,
+          226.140625,
+          48
+        ]
+      ],
+      "links": [
+        "/products",
+        "/manufacturing"
+      ],
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "stage": [
+        663.78125,
+        309.25,
+        1390,
+        717.734375,
+        726.21875,
+        408.484375
+      ],
+      "headline": [
+        50,
+        322.84375,
+        620.59375,
+        527.5,
+        570.59375,
+        204.65625
+      ],
+      "imageDecoded": true,
+      "objectFit": "contain",
+      "copyWidth": 571,
+      "copyClient": 571,
+      "cta": [
+        [
+          50,
+          627.15625,
+          251.546875,
+          675.15625,
+          201.546875,
+          48
+        ],
+        [
+          261.546875,
+          627.15625,
+          487.6875,
+          675.15625,
+          226.140625,
+          48
+        ]
+      ],
+      "links": [
+        "/products",
+        "/manufacturing"
+      ],
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "stage": [
+        895.15625,
+        282.921875,
+        1715,
+        744.078125,
+        819.84375,
+        461.15625
+      ],
+      "headline": [
+        205,
+        302.3125,
+        849.15625,
+        543.296875,
+        644.15625,
+        240.984375
+      ],
+      "imageDecoded": true,
+      "objectFit": "contain",
+      "copyWidth": 644,
+      "copyClient": 644,
+      "cta": [
+        [
+          205,
+          647.671875,
+          406.546875,
+          695.671875,
+          201.546875,
+          48
+        ],
+        [
+          416.546875,
+          647.671875,
+          642.6875,
+          695.671875,
+          226.140625,
+          48
+        ]
+      ],
+      "links": [
+        "/products",
+        "/manufacturing"
+      ],
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scroll": 2560,
+      "stage": [
+        1215.15625,
+        282.921875,
+        2035,
+        744.078125,
+        819.84375,
+        461.15625
+      ],
+      "headline": [
+        525,
+        302.3125,
+        1169.15625,
+        543.296875,
+        644.15625,
+        240.984375
+      ],
+      "imageDecoded": true,
+      "objectFit": "contain",
+      "copyWidth": 644,
+      "copyClient": 644,
+      "cta": [
+        [
+          525,
+          647.671875,
+          726.546875,
+          695.671875,
+          201.546875,
+          48
+        ],
+        [
+          736.546875,
+          647.671875,
+          962.6875,
+          695.671875,
+          226.140625,
+          48
+        ]
+      ],
+      "links": [
+        "/products",
+        "/manufacturing"
+      ],
+      "passed": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "One H1",
+      "passed": true
+    },
+    {
+      "name": "Film and 3D anchors",
+      "passed": true
+    },
+    {
+      "name": "One vial viewer",
+      "passed": true
+    },
+    {
+      "name": "Deferred video",
+      "passed": true
+    },
+    {
+      "name": "Mute loop inline flags",
+      "passed": true
+    },
+    {
+      "name": "facility-mobile.mp4",
+      "passed": true,
+      "details": {
+        "ok": true,
+        "paused": true,
+        "width": 640,
+        "height": 360,
+        "duration": 28.25
+      }
+    },
+    {
+      "name": "facility-hero.mp4",
+      "passed": true,
+      "details": {
+        "ok": true,
+        "paused": true,
+        "width": 1280,
+        "height": 720,
+        "duration": 28.25
+      }
+    },
+    {
+      "name": "facility-story.mp4",
+      "passed": true,
+      "details": {
+        "ok": true,
+        "paused": true,
+        "width": 1920,
+        "height": 1080,
+        "duration": 28.266
+      }
+    }
+  ],
+  "pageErrors": [],
+  "scope": "Offline static source markup and standalone native media playback; no live React, GSAP, CMS, WebGL"
+}

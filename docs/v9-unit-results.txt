@@ -1,0 +1,560 @@
+
+> rk-life-care@0.9.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: environment isolation refuses HRMS and production database in development
+ok 1 - environment isolation refuses HRMS and production database in development
+  ---
+  duration_ms: 1.679576
+  type: 'test'
+  ...
+# Subtest: storage refuses application directory and descendants
+ok 2 - storage refuses application directory and descendants
+  ---
+  duration_ms: 0.30316
+  type: 'test'
+  ...
+# Subtest: enquiry stores no honeypot or request identifier; notification jobs embedded
+ok 3 - enquiry stores no honeypot or request identifier; notification jobs embedded
+  ---
+  duration_ms: 2.550492
+  type: 'test'
+  ...
+# Subtest: disabled SMTP queues no deliveries
+ok 4 - disabled SMTP queues no deliveries
+  ---
+  duration_ms: 0.522617
+  type: 'test'
+  ...
+# Subtest: retry timing bounded and attempts terminal
+ok 5 - retry timing bounded and attempts terminal
+  ---
+  duration_ms: 0.392193
+  type: 'test'
+  ...
+# Subtest: all nonproduction mail routes only to test recipient
+ok 6 - all nonproduction mail routes only to test recipient
+  ---
+  duration_ms: 0.281088
+  type: 'test'
+  ...
+# Subtest: SMTP rejects insecure ports or missing test override
+ok 7 - SMTP rejects insecure ports or missing test override
+  ---
+  duration_ms: 0.469778
+  type: 'test'
+  ...
+# Subtest: quotation arithmetic exact integer units and explicit approval separation
+ok 8 - quotation arithmetic exact integer units and explicit approval separation
+  ---
+  duration_ms: 0.308329
+  type: 'test'
+  ...
+# Subtest: follow-up reminders only for assigned open overdue leads
+ok 9 - follow-up reminders only for assigned open overdue leads
+  ---
+  duration_ms: 0.462597
+  type: 'test'
+  ...
+# Subtest: ranked search prioritizes title and honors category
+ok 10 - ranked search prioritizes title and honors category
+  ---
+  duration_ms: 0.703466
+  type: 'test'
+  ...
+# Subtest: worker claim uses atomic conditional update, explicit uncertainty and no fake acceptance
+ok 11 - worker claim uses atomic conditional update, explicit uncertainty and no fake acceptance
+  ---
+  duration_ms: 1.400372
+  type: 'test'
+  ...
+# Subtest: new admin notification roles do not allow viewer or editor customer access
+ok 12 - new admin notification roles do not allow viewer or editor customer access
+  ---
+  duration_ms: 17.595421
+  type: 'test'
+  ...
+# Subtest: six named roles and no privilege for unknown roles
+ok 13 - six named roles and no privilege for unknown roles
+  ---
+  duration_ms: 0.885917
+  type: 'test'
+  ...
+# Subtest: editors cannot approve, publish or access customer data
+ok 14 - editors cannot approve, publish or access customer data
+  ---
+  duration_ms: 0.382279
+  type: 'test'
+  ...
+# Subtest: compliance approves but cannot publish
+ok 15 - compliance approves but cannot publish
+  ---
+  duration_ms: 0.220527
+  type: 'test'
+  ...
+# Subtest: sales and viewer privilege restrictions
+ok 16 - sales and viewer privilege restrictions
+  ---
+  duration_ms: 0.527545
+  type: 'test'
+  ...
+# Subtest: workflow prevents direct publication and sensitive self-approval
+ok 17 - workflow prevents direct publication and sensitive self-approval
+  ---
+  duration_ms: 0.174639
+  type: 'test'
+  ...
+# Subtest: unsafe URL schemes and admin links rejected
+ok 18 - unsafe URL schemes and admin links rejected
+  ---
+  duration_ms: 3.163773
+  type: 'test'
+  ...
+# Subtest: CSV protects formula cells and quotes
+ok 19 - CSV protects formula cells and quotes
+  ---
+  duration_ms: 2.955794
+  type: 'test'
+  ...
+# Subtest: dry run inventories all existing source product and blog records
+ok 20 - dry run inventories all existing source product and blog records
+  ---
+  duration_ms: 102.358283
+  type: 'test'
+  ...
+# Subtest: public query projects published values only and seed preserves existing records
+ok 21 - public query projects published values only and seed preserves existing records
+  ---
+  duration_ms: 4.804883
+  type: 'test'
+  ...
+# Subtest: session cookie security and database-side expiration checks present
+ok 22 - session cookie security and database-side expiration checks present
+  ---
+  duration_ms: 7.646827
+  type: 'test'
+  ...
+# Subtest: admin routes independently check identity and module permissions
+ok 23 - admin routes independently check identity and module permissions
+  ---
+  duration_ms: 0.838457
+  type: 'test'
+  ...
+# Subtest: 34 source product listings have unique names and route slugs
+ok 24 - 34 source product listings have unique names and route slugs
+  ---
+  duration_ms: 0.902591
+  type: 'test'
+  ...
+# Subtest: all source URLs use company HTTPS domain
+ok 25 - all source URLs use company HTTPS domain
+  ---
+  duration_ms: 0.611109
+  type: 'test'
+  ...
+# Subtest: 9 original service/manufacturing routes are unique
+ok 26 - 9 original service/manufacturing routes are unique
+  ---
+  duration_ms: 0.215731
+  type: 'test'
+  ...
+# Subtest: expired registration explicitly flagged
+ok 27 - expired registration explicitly flagged
+  ---
+  duration_ms: 0.372384
+  type: 'test'
+  ...
+# Subtest: valid isolated staging config
+ok 28 - valid isolated staging config
+  ---
+  duration_ms: 1.989838
+  type: 'test'
+  ...
+# Subtest: deployment rejects productionDb
+ok 29 - deployment rejects productionDb
+  ---
+  duration_ms: 0.415688
+  type: 'test'
+  ...
+# Subtest: deployment rejects wrongUri
+ok 30 - deployment rejects wrongUri
+  ---
+  duration_ms: 0.160649
+  type: 'test'
+  ...
+# Subtest: deployment rejects publicMongo
+ok 31 - deployment rejects publicMongo
+  ---
+  duration_ms: 0.145447
+  type: 'test'
+  ...
+# Subtest: deployment rejects indexing
+ok 32 - deployment rejects indexing
+  ---
+  duration_ms: 0.180108
+  type: 'test'
+  ...
+# Subtest: deployment rejects smtp
+ok 33 - deployment rejects smtp
+  ---
+  duration_ms: 0.176603
+  type: 'test'
+  ...
+# Subtest: deployment rejects origin
+ok 34 - deployment rejects origin
+  ---
+  duration_ms: 0.148591
+  type: 'test'
+  ...
+# Subtest: deployment rejects productionHost
+ok 35 - deployment rejects productionHost
+  ---
+  duration_ms: 0.153388
+  type: 'test'
+  ...
+# Subtest: deployment rejects storage
+ok 36 - deployment rejects storage
+  ---
+  duration_ms: 0.493874
+  type: 'test'
+  ...
+# Subtest: deployment rejects bootstrap
+ok 37 - deployment rejects bootstrap
+  ---
+  duration_ms: 0.73361
+  type: 'test'
+  ...
+# Subtest: deployment rejects fileFallback
+ok 38 - deployment rejects fileFallback
+  ---
+  duration_ms: 0.296961
+  type: 'test'
+  ...
+# Subtest: human and veterinary source counts and exact product URLs
+ok 39 - human and veterinary source counts and exact product URLs
+  ---
+  duration_ms: 1.174405
+  type: 'test'
+  ...
+# Subtest: similar source names remain distinct and ambiguous label not normalized
+ok 40 - similar source names remain distinct and ambiguous label not normalized
+  ---
+  duration_ms: 0.305324
+  type: 'test'
+  ...
+# Subtest: product categories and related rail are connected
+ok 41 - product categories and related rail are connected
+  ---
+  duration_ms: 1.622001
+  type: 'test'
+  ...
+# Subtest: nine distinct blog summaries include source, date and author; no full migration claim
+ok 42 - nine distinct blog summaries include source, date and author; no full migration claim
+  ---
+  duration_ms: 0.275259
+  type: 'test'
+  ...
+# Subtest: certificates include nine source entries and graphics distinguished from documents
+ok 43 - certificates include nine source entries and graphics distinguished from documents
+  ---
+  duration_ms: 0.26241
+  type: 'test'
+  ...
+# Subtest: inventory statuses are valid and source URLs unique
+ok 44 - inventory statuses are valid and source URLs unique
+  ---
+  duration_ms: 0.26195
+  type: 'test'
+  ...
+# Subtest: central contact links are used by key components
+ok 45 - central contact links are used by key components
+  ---
+  duration_ms: 1.082279
+  type: 'test'
+  ...
+# Subtest: published path registry includes original products and excludes unavailable careers/legal pages
+ok 46 - published path registry includes original products and excludes unavailable careers/legal pages
+  ---
+  duration_ms: 2.019051
+  type: 'test'
+  ...
+# Subtest: navigation rejects archived aliases and same-domain missing URLs
+ok 47 - navigation rejects archived aliases and same-domain missing URLs
+  ---
+  duration_ms: 1.286397
+  type: 'test'
+  ...
+# Subtest: orphan submenu and archived navigation are filtered
+ok 48 - orphan submenu and archived navigation are filtered
+  ---
+  duration_ms: 1.088539
+  type: 'test'
+  ...
+# Subtest: switching enquiry from service to product clears service
+ok 49 - switching enquiry from service to product clears service
+  ---
+  duration_ms: 1.861006
+  type: 'test'
+  ...
+# Subtest: switching product enquiry to other clears product and interest
+ok 50 - switching product enquiry to other clears product and interest
+  ---
+  duration_ms: 0.149192
+  type: 'test'
+  ...
+# Subtest: quotation preserves prefilled service
+ok 51 - quotation preserves prefilled service
+  ---
+  duration_ms: 0.106899
+  type: 'test'
+  ...
+# Subtest: catalog filters all original categories and strength fields
+ok 52 - catalog filters all original categories and strength fields
+  ---
+  duration_ms: 0.493994
+  type: 'test'
+  ...
+# Subtest: catalog sorting does not mutate input
+ok 53 - catalog sorting does not mutate input
+  ---
+  duration_ms: 33.356047
+  type: 'test'
+  ...
+# Subtest: pagination clamps empty and reduced result sets
+ok 54 - pagination clamps empty and reduced result sets
+  ---
+  duration_ms: 0.63188
+  type: 'test'
+  ...
+# Subtest: idempotency keys reused only on unchanged retries
+ok 55 - idempotency keys reused only on unchanged retries
+  ---
+  duration_ms: 1.877371
+  type: 'test'
+  ...
+# Subtest: legacy CRM rows support optimistic revision 0 and subsequent writes require exact version
+ok 56 - legacy CRM rows support optimistic revision 0 and subsequent writes require exact version
+  ---
+  duration_ms: 8.387989
+  type: 'test'
+  ...
+# Subtest: local certificate image serving is limited to verified unexpired publication
+ok 57 - local certificate image serving is limited to verified unexpired publication
+  ---
+  duration_ms: 0.75001
+  type: 'test'
+  ...
+# Subtest: public and admin recovery components do not display raw errors
+ok 58 - public and admin recovery components do not display raw errors
+  ---
+  duration_ms: 0.453224
+  type: 'test'
+  ...
+# Subtest: session absolute and idle boundaries are exclusive; legacy and future timestamps fail closed
+ok 59 - session absolute and idle boundaries are exclusive; legacy and future timestamps fail closed
+  ---
+  duration_ms: 1.95745
+  type: 'test'
+  ...
+# Subtest: session revocation stamp and background polling guard wired into server source
+ok 60 - session revocation stamp and background polling guard wired into server source
+  ---
+  duration_ms: 0.77335
+  type: 'test'
+  ...
+# Subtest: unknown actions deny even super administrator
+ok 61 - unknown actions deny even super administrator
+  ---
+  duration_ms: 0.389429
+  type: 'test'
+  ...
+# Subtest: strict JSON media type accepts JSON and UTF-8 only
+ok 62 - strict JSON media type accepts JSON and UTF-8 only
+  ---
+  duration_ms: 0.442788
+  type: 'test'
+  ...
+# Subtest: declared request body size must be a bounded decimal integer
+ok 63 - declared request body size must be a bounded decimal integer
+  ---
+  duration_ms: 2.060743
+  type: 'test'
+  ...
+# Subtest: CMS URL normalization rejects ambiguous and protected paths
+ok 64 - CMS URL normalization rejects ambiguous and protected paths
+  ---
+  duration_ms: 0.782384
+  type: 'test'
+  ...
+# Subtest: private paths declare no-store and noindex
+ok 65 - private paths declare no-store and noindex
+  ---
+  duration_ms: 0.317622
+  type: 'test'
+  ...
+# Subtest: CSP production excludes unsafe-eval and optional analytics hosts unless configured
+ok 66 - CSP production excludes unsafe-eval and optional analytics hosts unless configured
+  ---
+  duration_ms: 0.525882
+  type: 'test'
+  ...
+# Subtest: upload header and dimension checks reject malformed or oversized images
+ok 67 - upload header and dimension checks reject malformed or oversized images
+  ---
+  duration_ms: 2.436252
+  type: 'test'
+  ...
+# Subtest: PDF envelope checked; unsafe formats and invalid JPEG headers refused
+ok 68 - PDF envelope checked; unsafe formats and invalid JPEG headers refused
+  ---
+  duration_ms: 0.905676
+  type: 'test'
+  ...
+# Subtest: private asset reader enforces exact size, UUID and rejects symlink
+ok 69 - private asset reader enforces exact size, UUID and rejects symlink
+  ---
+  duration_ms: 72.368001
+  type: 'test'
+  ...
+# Subtest: private storage rejects application directory
+ok 70 - private storage rejects application directory
+  ---
+  duration_ms: 0.419163
+  type: 'test'
+  ...
+# Subtest: production requires database-backed enquiries and same-origin configuration
+ok 71 - production requires database-backed enquiries and same-origin configuration
+  ---
+  duration_ms: 0.421056
+  type: 'test'
+  ...
+# Subtest: user administration reauth and strict route arity wired
+ok 72 - user administration reauth and strict route arity wired
+  ---
+  duration_ms: 0.323601
+  type: 'test'
+  ...
+# Subtest: WebGL suspends outside viewport and hidden tabs, has context-loss fallback
+ok 73 - WebGL suspends outside viewport and hidden tabs, has context-loss fallback
+  ---
+  duration_ms: 0.500655
+  type: 'test'
+  ...
+# Subtest: production indexing requires explicit opt in and canonical domain
+ok 74 - production indexing requires explicit opt in and canonical domain
+  ---
+  duration_ms: 1.813225
+  type: 'test'
+  ...
+# Subtest: canonical origins reject credentials, paths and query strings
+ok 75 - canonical origins reject credentials, paths and query strings
+  ---
+  duration_ms: 0.974579
+  type: 'test'
+  ...
+# Subtest: all 34 product fallbacks are unique and factual listing based
+ok 76 - all 34 product fallbacks are unique and factual listing based
+  ---
+  duration_ms: 6.211854
+  type: 'test'
+  ...
+# Subtest: brand suffix is not duplicated
+ok 77 - brand suffix is not duplicated
+  ---
+  duration_ms: 0.145166
+  type: 'test'
+  ...
+# Subtest: published service metadata survives transformation and noindex
+ok 78 - published service metadata survives transformation and noindex
+  ---
+  duration_ms: 0.214078
+  type: 'test'
+  ...
+# Subtest: unpublished summary articles, search and draft legal pages excluded
+ok 79 - unpublished summary articles, search and draft legal pages excluded
+  ---
+  duration_ms: 0.246756
+  type: 'test'
+  ...
+# Subtest: full article appears in sitemap unless explicitly noindexed
+ok 80 - full article appears in sitemap unless explicitly noindexed
+  ---
+  duration_ms: 0.353135
+  type: 'test'
+  ...
+# Subtest: empty categories excluded and category route mapping stable
+ok 81 - empty categories excluded and category route mapping stable
+  ---
+  duration_ms: 0.179547
+  type: 'test'
+  ...
+# Subtest: source sitemap and metadata policy agree with distinct routes
+ok 82 - source sitemap and metadata policy agree with distinct routes
+  ---
+  duration_ms: 1.107266
+  type: 'test'
+  ...
+# Subtest: metadata inventory contains no missing or duplicate title descriptions or canonicals
+ok 83 - metadata inventory contains no missing or duplicate title descriptions or canonicals
+  ---
+  duration_ms: 5.187121
+  type: 'test'
+  ...
+# Subtest: schema JSON cannot break out of script tag
+ok 84 - schema JSON cannot break out of script tag
+  ---
+  duration_ms: 0.541154
+  type: 'test'
+  ...
+# Subtest: social images reject unsafe and private admin URLs
+ok 85 - social images reject unsafe and private admin URLs
+  ---
+  duration_ms: 0.880729
+  type: 'test'
+  ...
+# Subtest: redirects permanent, unique, one hop, no loops
+ok 86 - redirects permanent, unique, one hop, no loops
+  ---
+  duration_ms: 4.76335
+  type: 'test'
+  ...
+# Subtest: analytics opt-in and conversion success are guarded in source
+ok 87 - analytics opt-in and conversion success are guarded in source
+  ---
+  duration_ms: 1.133935
+  type: 'test'
+  ...
+# Subtest: 3D scenes are dynamically loaded and support static fallback
+ok 88 - 3D scenes are dynamically loaded and support static fallback
+  ---
+  duration_ms: 2.093131
+  type: 'test'
+  ...
+# Subtest: source image mismatch is quarantined in presentation
+ok 89 - source image mismatch is quarantined in presentation
+  ---
+  duration_ms: 0.517609
+  type: 'test'
+  ...
+# Subtest: enquiry endpoint retains disabled default and actual write
+ok 90 - enquiry endpoint retains disabled default and actual write
+  ---
+  duration_ms: 1.467622
+  type: 'test'
+  ...
+# Subtest: motion teardown present
+ok 91 - motion teardown present
+  ---
+  duration_ms: 0.508966
+  type: 'test'
+  ...
+1..91
+# tests 91
+# suites 0
+# pass 91
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 518.714117

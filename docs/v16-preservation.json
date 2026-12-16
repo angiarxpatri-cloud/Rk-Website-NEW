@@ -1,0 +1,20 @@
+{
+  "baseline_count": 447,
+  "missing": [],
+  "changed": [
+    "app/(public)/[...slug]/page.tsx",
+    "app/(public)/brand.css",
+    "app/(public)/layout.tsx",
+    "app/(public)/page.tsx",
+    "components/EditorialImage.tsx",
+    "components/Manufacturing.tsx",
+    "components/Motion.tsx",
+    "package.json",
+    "scripts/design-snapshot.cjs",
+    "tests/v13-visual.test.mjs",
+    "tests/v14-creative.test.mjs"
+  ],
+  "protected_count": 74,
+  "changed_protected": [],
+  "master_byte_identical": true
+}

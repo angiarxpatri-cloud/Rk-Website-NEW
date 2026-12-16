@@ -1,0 +1,33 @@
+{
+  "scope": "Offline source-rendered layout with simulated publication state; no authentication or database execution",
+  "layouts": [
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "categoryFilter": true,
+      "name": "list",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "categoryFilter": true,
+      "name": "list",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "categoryFilter": true,
+      "name": "edit",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "categoryFilter": true,
+      "name": "edit",
+      "passed": true
+    }
+  ]
+}

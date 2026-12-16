@@ -1,0 +1,65 @@
+{
+  "master": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "28.266000",
+      "size": "9743150"
+    },
+    "sha256": "d2a06b8ab3e5cd33558e31d4a529225111c6e469929f977f756c80b79bd6c9c3",
+    "file": "facility-story.mp4"
+  },
+  "desktop": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "format": {
+      "duration": "28.250000",
+      "size": "5345413"
+    },
+    "sha256": "21a7878fdaf398663e89a7533bc8974a3751d5f44d939a867b7a4bf11b1a9e72",
+    "file": "facility-hero.mp4"
+  },
+  "mobile": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 640,
+        "height": 360,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "format": {
+      "duration": "28.250000",
+      "size": "1353314"
+    },
+    "sha256": "b106cd70555dccc6efad58198348d8475c5efb9d655b756a529f0b216ccdf9f1",
+    "file": "facility-mobile.mp4"
+  }
+}

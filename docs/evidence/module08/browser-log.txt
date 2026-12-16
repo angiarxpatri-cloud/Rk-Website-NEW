@@ -1,0 +1,43 @@
+/manufacturing 375 True
+/manufacturing 390 True
+/manufacturing 768 True
+/manufacturing 1024 True
+/manufacturing 1440 True
+/manufacturing 1920 True
+/manufacturing 2560 True
+/infrastructure 375 True
+/infrastructure 390 True
+/infrastructure 768 True
+/infrastructure 1024 True
+/infrastructure 1440 True
+/infrastructure 1920 True
+/infrastructure 2560 True
+/dry-injection-manufacturing 390 True
+/dry-injection-manufacturing 1440 True
+/generic-product-manufacturing 390 True
+/generic-product-manufacturing 1440 True
+/injection-manufacturer-in-india 390 True
+/injection-manufacturer-in-india 1440 True
+/veterinary-injection-manufacturing 390 True
+/veterinary-injection-manufacturing 1440 True
+/manufacturing all routes and anchors present True
+/manufacturing no borrowed content images True
+/infrastructure all routes and anchors present True
+/infrastructure no borrowed content images True
+/dry-injection-manufacturing all routes and anchors present True
+/dry-injection-manufacturing no borrowed content images True
+/generic-product-manufacturing all routes and anchors present True
+/generic-product-manufacturing no borrowed content images True
+/injection-manufacturer-in-india all routes and anchors present True
+/injection-manufacturer-in-india no borrowed content images True
+/veterinary-injection-manufacturing all routes and anchors present True
+/veterinary-injection-manufacturing no borrowed content images True
+Chapter anchor navigation True
+Readable film link on dark panel True
+Native film disclosure opens True
+Film controls no autoplay or poster True
+Native film disclosure closes True
+No unauthorized facility photos True
+Text 3D fallback True
+Published capability choices True
+RESULT 22 22 20 20 errors []

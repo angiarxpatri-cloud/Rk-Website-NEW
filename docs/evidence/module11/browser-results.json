@@ -1,0 +1,863 @@
+{
+  "layouts": [
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "viewers": [
+        {
+          "preset": "home",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 347,
+          "broken": false
+        },
+        {
+          "preset": "molecule",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 347,
+          "broken": false
+        },
+        {
+          "preset": "globe",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 347,
+          "broken": false
+        }
+      ],
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "viewers": [
+        {
+          "preset": "home",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 362,
+          "broken": false
+        },
+        {
+          "preset": "molecule",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 362,
+          "broken": false
+        },
+        {
+          "preset": "globe",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 362,
+          "broken": false
+        }
+      ],
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "viewers": [
+        {
+          "preset": "home",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 328.96875,
+          "broken": false
+        },
+        {
+          "preset": "molecule",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 328.96875,
+          "broken": false
+        },
+        {
+          "preset": "globe",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 328.96875,
+          "broken": false
+        }
+      ],
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "viewers": [
+        {
+          "preset": "home",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 449.28125,
+          "broken": false
+        },
+        {
+          "preset": "molecule",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 449.28125,
+          "broken": false
+        },
+        {
+          "preset": "globe",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 449.28125,
+          "broken": false
+        }
+      ],
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "viewers": [
+        {
+          "preset": "home",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 626.8125,
+          "broken": false
+        },
+        {
+          "preset": "molecule",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 626.8125,
+          "broken": false
+        },
+        {
+          "preset": "globe",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 626.8125,
+          "broken": false
+        }
+      ],
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "viewers": [
+        {
+          "preset": "home",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 662.5,
+          "broken": false
+        },
+        {
+          "preset": "molecule",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 662.5,
+          "broken": false
+        },
+        {
+          "preset": "globe",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 662.5,
+          "broken": false
+        }
+      ],
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "viewers": [
+        {
+          "preset": "home",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 662.5,
+          "broken": false
+        },
+        {
+          "preset": "molecule",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 662.5,
+          "broken": false
+        },
+        {
+          "preset": "globe",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 662.5,
+          "broken": false
+        }
+      ],
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "viewers": [
+        {
+          "preset": "about",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 347,
+          "broken": false
+        }
+      ],
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "viewers": [
+        {
+          "preset": "about",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 362,
+          "broken": false
+        }
+      ],
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "viewers": [
+        {
+          "preset": "about",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 704,
+          "broken": false
+        }
+      ],
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "viewers": [
+        {
+          "preset": "about",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 494.21875,
+          "broken": false
+        }
+      ],
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "viewers": [
+        {
+          "preset": "about",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 689.5,
+          "broken": false
+        }
+      ],
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "viewers": [
+        {
+          "preset": "about",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 735.90625,
+          "broken": false
+        }
+      ],
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "viewers": [
+        {
+          "preset": "about",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 735.90625,
+          "broken": false
+        }
+      ],
+      "route": "/about-us",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "viewers": [
+        {
+          "preset": "product",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 347,
+          "broken": false
+        }
+      ],
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "viewers": [
+        {
+          "preset": "product",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 362,
+          "broken": false
+        }
+      ],
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "viewers": [
+        {
+          "preset": "product",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 328.96875,
+          "broken": false
+        }
+      ],
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "viewers": [
+        {
+          "preset": "product",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 449.28125,
+          "broken": false
+        }
+      ],
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "viewers": [
+        {
+          "preset": "product",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 626.8125,
+          "broken": false
+        }
+      ],
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "viewers": [
+        {
+          "preset": "product",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 662.5,
+          "broken": false
+        }
+      ],
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "viewers": [
+        {
+          "preset": "product",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 662.5,
+          "broken": false
+        }
+      ],
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "viewers": [
+        {
+          "preset": "industrial",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 347,
+          "broken": false
+        }
+      ],
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "viewers": [
+        {
+          "preset": "industrial",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 362,
+          "broken": false
+        }
+      ],
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "viewers": [
+        {
+          "preset": "industrial",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 328.96875,
+          "broken": false
+        }
+      ],
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "viewers": [
+        {
+          "preset": "industrial",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 449.28125,
+          "broken": false
+        }
+      ],
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "viewers": [
+        {
+          "preset": "industrial",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 626.8125,
+          "broken": false
+        }
+      ],
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "viewers": [
+        {
+          "preset": "industrial",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 659,
+          "broken": false
+        }
+      ],
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "viewers": [
+        {
+          "preset": "industrial",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 659,
+          "broken": false
+        }
+      ],
+      "route": "/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "viewers": [
+        {
+          "preset": "business",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 347,
+          "broken": false
+        }
+      ],
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "viewers": [
+        {
+          "preset": "business",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 362,
+          "broken": false
+        }
+      ],
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "viewers": [
+        {
+          "preset": "business",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 704,
+          "broken": false
+        }
+      ],
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "viewers": [
+        {
+          "preset": "business",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 363.53125,
+          "broken": false
+        }
+      ],
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "viewers": [
+        {
+          "preset": "business",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 507.203125,
+          "broken": false
+        }
+      ],
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "viewers": [
+        {
+          "preset": "business",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 533.609375,
+          "broken": false
+        }
+      ],
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "viewers": [
+        {
+          "preset": "business",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 533.609375,
+          "broken": false
+        }
+      ],
+      "route": "/services",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "viewers": [
+        {
+          "preset": "quality",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 347,
+          "broken": false
+        }
+      ],
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "viewers": [
+        {
+          "preset": "quality",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 362,
+          "broken": false
+        }
+      ],
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "viewers": [
+        {
+          "preset": "quality",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 279.96875,
+          "broken": false
+        }
+      ],
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "viewers": [
+        {
+          "preset": "quality",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 382.375,
+          "broken": false
+        }
+      ],
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "viewers": [
+        {
+          "preset": "quality",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 533.453125,
+          "broken": false
+        }
+      ],
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "viewers": [
+        {
+          "preset": "quality",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 565.96875,
+          "broken": false
+        }
+      ],
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "viewers": [
+        {
+          "preset": "quality",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 565.96875,
+          "broken": false
+        }
+      ],
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "viewers": [
+        {
+          "preset": "product",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 305,
+          "broken": false
+        }
+      ],
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "viewers": [
+        {
+          "preset": "product",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 320,
+          "broken": false
+        }
+      ],
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "viewers": [
+        {
+          "preset": "product",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 662,
+          "broken": false
+        }
+      ],
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "viewers": [
+        {
+          "preset": "product",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 780,
+          "broken": false
+        }
+      ],
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "viewers": [
+        {
+          "preset": "product",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 780,
+          "broken": false
+        }
+      ],
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "viewers": [
+        {
+          "preset": "product",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 780,
+          "broken": false
+        }
+      ],
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "viewers": [
+        {
+          "preset": "product",
+          "controlsHidden": true,
+          "fallbackVisible": true,
+          "width": 780,
+          "broken": false
+        }
+      ],
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "passed": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "All selected route layouts have no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "All 8 scene presets appear in source fixtures",
+      "passed": true
+    },
+    {
+      "name": "Reduced motion stays static",
+      "passed": true
+    },
+    {
+      "name": "WebGL unavailable keeps visible fallback",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "capabilities": {
+    "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/144.0.0.0 Safari/537.36",
+    "webgl2": false,
+    "webgl1": false,
+    "cores": 5
+  },
+  "scope": "Offline source JSX and independent native preview adapter; no live R3F or GSAP"
+}

@@ -1,0 +1,23 @@
+{
+  "baselineFiles": 1415,
+  "missing": [],
+  "modified": [
+    "app/(public)/brand.css",
+    "app/admin/admin.css",
+    "app/layout.tsx",
+    "components/Catalog.tsx",
+    "components/CorporateFilm.tsx",
+    "components/FacilityHero.tsx",
+    "components/Header.tsx",
+    "components/VisualZoom.tsx",
+    "components/admin/ContentEditor.tsx",
+    "components/admin/Operations.tsx",
+    "components/admin/SeoAudit.tsx",
+    "docs/media-asset-manifest.json",
+    "package.json",
+    "scripts/design-snapshot.cjs",
+    "scripts/v17-preview-interactions.js"
+  ],
+  "protectedFiles": 84,
+  "protectedModified": []
+}

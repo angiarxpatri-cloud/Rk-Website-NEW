@@ -1,0 +1,202 @@
+{
+  "version": "module13-refinement",
+  "newGeneratedImages": 0,
+  "externalModelFiles": 0,
+  "assetLicensing": "Project-original procedural code; existing dependency licenses apply. Geographic attribution retained in v18-3d-asset-inventory.csv.",
+  "assets": [
+    {
+      "id": "studio-policy",
+      "path": "src/visualization/studio-policy.mjs",
+      "bytes": 3475,
+      "sha256": "61ee943fd0125aab290bf83c7e9e514676485544f9ddced338f0065d8dc30a08",
+      "source": "Project-original procedural asset/source",
+      "intendedScene": "shared or retained fallback",
+      "runtimeVerified": false,
+      "geometry": "see source",
+      "fallback": "text alternative for dedicated scene; shared resources not scenes"
+    },
+    {
+      "id": "scene-policy",
+      "path": "src/visualization/scene-policy.mjs",
+      "bytes": 2434,
+      "sha256": "7d296ea5782efbb81a9828beff39b98d7e3d116576d1085fe6e0fe6ce0c830c1",
+      "source": "Project-original procedural asset/source",
+      "intendedScene": "shared or retained fallback",
+      "runtimeVerified": false,
+      "geometry": "see source",
+      "fallback": "text alternative for dedicated scene; shared resources not scenes"
+    },
+    {
+      "id": "VialScene",
+      "path": "components/VialScene.tsx",
+      "bytes": 3126,
+      "sha256": "f9f69747177ea7860a6c2fb475400224893793ad22d57d3af01cf7ca5e7778bf",
+      "source": "Project-original procedural asset/source",
+      "intendedScene": "home/product",
+      "runtimeVerified": false,
+      "geometry": "32 point hollow lathe with 32/48 radial segments",
+      "fallback": "home /visuals/studio-glass.webp; product textual"
+    },
+    {
+      "id": "MolecularScene",
+      "path": "components/MolecularScene.tsx",
+      "bytes": 2270,
+      "sha256": "49526c62a45be59d73851270f0a2430cbd20b6176a6c84fae15511e9851dae26",
+      "source": "Project-original procedural asset/source",
+      "intendedScene": "molecule/about",
+      "runtimeVerified": false,
+      "geometry": "see source",
+      "fallback": "home /visuals/molecular-study.webp; about textual"
+    },
+    {
+      "id": "IndustrialScene",
+      "path": "components/IndustrialScene.tsx",
+      "bytes": 1867,
+      "sha256": "b330890f13fd03f52ad9f19b5df59446c286ab4d02253fb5c409c4660037a2d1",
+      "source": "Project-original procedural asset/source",
+      "intendedScene": "industrial",
+      "runtimeVerified": false,
+      "geometry": "see source",
+      "fallback": "text alternative for dedicated scene; shared resources not scenes"
+    },
+    {
+      "id": "BusinessScene",
+      "path": "components/BusinessScene.tsx",
+      "bytes": 1712,
+      "sha256": "036f852e690087e675f16a58afc9376875bd2e301ad697b5f9d7d8974053c002",
+      "source": "Project-original procedural asset/source",
+      "intendedScene": "business",
+      "runtimeVerified": false,
+      "geometry": "see source",
+      "fallback": "text alternative for dedicated scene; shared resources not scenes"
+    },
+    {
+      "id": "QualityScene",
+      "path": "components/QualityScene.tsx",
+      "bytes": 1696,
+      "sha256": "1dcc7b78f0da68b5364234b314dd18ba7040c47d546f4868ea01105d6b2e9ca3",
+      "source": "Project-original procedural asset/source",
+      "intendedScene": "quality",
+      "runtimeVerified": false,
+      "geometry": "see source",
+      "fallback": "text alternative for dedicated scene; shared resources not scenes"
+    },
+    {
+      "id": "GlobeScene",
+      "path": "components/GlobeScene.tsx",
+      "bytes": 2017,
+      "sha256": "497c29b0b996572f7df7f35514020ef73014d5ebc0af172a08775cddfa8589e1",
+      "source": "Project-original procedural asset/source",
+      "intendedScene": "globe",
+      "runtimeVerified": false,
+      "geometry": "see source",
+      "fallback": "/3d/globe-poster.webp"
+    },
+    {
+      "id": "SceneLighting",
+      "path": "components/SceneLighting.tsx",
+      "bytes": 1172,
+      "sha256": "4c661d9deeae4e233cfd6108457679d796c285f0ea7049cef040a188d206d095",
+      "source": "Project-original procedural asset/source",
+      "intendedScene": "shared or retained fallback",
+      "runtimeVerified": false,
+      "geometry": "see source",
+      "fallback": "text alternative for dedicated scene; shared resources not scenes"
+    },
+    {
+      "id": "SceneMotion",
+      "path": "components/SceneMotion.tsx",
+      "bytes": 3429,
+      "sha256": "de11d54874063ac4d3996920680892ed7e7a9f6210aef5445306a2441f30adb2",
+      "source": "Project-original procedural asset/source",
+      "intendedScene": "shared or retained fallback",
+      "runtimeVerified": false,
+      "geometry": "see source",
+      "fallback": "text alternative for dedicated scene; shared resources not scenes"
+    },
+    {
+      "id": "SceneFrame",
+      "path": "components/SceneFrame.tsx",
+      "bytes": 9855,
+      "sha256": "63313a0a005e88a43515fff2871a90fb293bcc956c203ea57bdffb080e313942",
+      "source": "Project-original procedural asset/source",
+      "intendedScene": "shared or retained fallback",
+      "runtimeVerified": false,
+      "geometry": "see source",
+      "fallback": "text alternative for dedicated scene; shared resources not scenes"
+    },
+    {
+      "id": "earth-land",
+      "path": "public/3d/earth-land.webp",
+      "bytes": 24368,
+      "sha256": "e5db7acbcd5e2a0446953a79c8de055ba72638b90090b48b32a1899ffd48b3c3",
+      "source": "Retained Natural Earth derived public-domain geographic asset; see v18 inventory",
+      "intendedScene": "shared or retained fallback",
+      "runtimeVerified": false,
+      "geometry": "see source",
+      "fallback": "text alternative for dedicated scene; shared resources not scenes"
+    },
+    {
+      "id": "globe-poster",
+      "path": "public/3d/globe-poster.webp",
+      "bytes": 20506,
+      "sha256": "2e5f8e569776e626b9a999fe8f0fba4a6737f2bcd4a0311f7b9ea20d4c8485e0",
+      "source": "Retained Natural Earth derived public-domain geographic asset; see v18 inventory",
+      "intendedScene": "shared or retained fallback",
+      "runtimeVerified": false,
+      "geometry": "see source",
+      "fallback": "text alternative for dedicated scene; shared resources not scenes"
+    },
+    {
+      "id": "studio-glass",
+      "path": "public/visuals/studio-glass.webp",
+      "bytes": 21494,
+      "sha256": "fa5fe26e49fc5bc2a7545560d91c83899bb85f521406b2acf8f447967519d961",
+      "source": "Project-original procedural asset/source",
+      "intendedScene": "shared or retained fallback",
+      "runtimeVerified": false,
+      "geometry": "see source",
+      "fallback": "text alternative for dedicated scene; shared resources not scenes"
+    },
+    {
+      "id": "molecular-study",
+      "path": "public/visuals/molecular-study.webp",
+      "bytes": 29096,
+      "sha256": "074f7af7734ca884e1c9c70c589512d80710ced6686c1bc7122914ccdbabfe17",
+      "source": "Project-original procedural asset/source",
+      "intendedScene": "shared or retained fallback",
+      "runtimeVerified": false,
+      "geometry": "see source",
+      "fallback": "text alternative for dedicated scene; shared resources not scenes"
+    },
+    {
+      "id": "components-Globe.tsx",
+      "path": "components/Globe.tsx",
+      "bytes": 3661,
+      "sha256": "f44623a4bbb5dfa16c5d3322914da71f1d8d99e49e0291fd505395af3dfa4abd",
+      "source": "Project-original procedural code",
+      "intendedScene": "Global directory and globe focus policy",
+      "runtimeVerified": false
+    },
+    {
+      "id": "src-global-policy.mjs",
+      "path": "src/global-policy.mjs",
+      "bytes": 6017,
+      "sha256": "b311e3a6cb22b27767bce0f04eb5a48a3b8dea0af34b76d5e24c01469363efaf",
+      "source": "Project-original procedural code",
+      "intendedScene": "Global directory and globe focus policy",
+      "runtimeVerified": false
+    },
+    {
+      "id": "private-coordinate-preview",
+      "path": "components/admin/MarketCoordinatePreview.tsx",
+      "bytes": 1396,
+      "sha256": "73b1a2bca39cf2d31898b9b4ed7ceec58263ed987947523e99f184d99b81b38f",
+      "source": "Project-original admin UI, existing Natural Earth technical texture",
+      "intendedScene": "Private draft map only; not a WebGL scene",
+      "runtimeVerified": false,
+      "geometry": "North-up equirectangular projection; no political boundaries",
+      "fallback": "Text coordinates and publication warning"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "results": [
+    {
+      "version": "before",
+      "width": 390,
+      "scroll": 390,
+      "heroImage": 1157,
+      "complete": true,
+      "passed": true
+    },
+    {
+      "version": "before",
+      "width": 768,
+      "scroll": 768,
+      "heroImage": 1439,
+      "complete": true,
+      "passed": true
+    },
+    {
+      "version": "before",
+      "width": 1440,
+      "scroll": 1440,
+      "heroImage": 1350,
+      "complete": true,
+      "passed": true
+    },
+    {
+      "version": "before",
+      "width": 1920,
+      "scroll": 1920,
+      "heroImage": 1406,
+      "complete": true,
+      "passed": true
+    },
+    {
+      "version": "after",
+      "width": 390,
+      "scroll": 390,
+      "heroImage": 720,
+      "complete": true,
+      "passed": true
+    },
+    {
+      "version": "after",
+      "width": 768,
+      "scroll": 768,
+      "heroImage": 1439,
+      "complete": true,
+      "passed": true
+    },
+    {
+      "version": "after",
+      "width": 1440,
+      "scroll": 1440,
+      "heroImage": 1350,
+      "complete": true,
+      "passed": true
+    },
+    {
+      "version": "after",
+      "width": 1920,
+      "scroll": 1920,
+      "heroImage": 1406,
+      "complete": true,
+      "passed": true
+    },
+    {
+      "version": "after",
+      "route": "/about-us",
+      "images": 4,
+      "missing": 0,
+      "overflow": false,
+      "passed": true
+    },
+    {
+      "version": "after",
+      "route": "/manufacturing",
+      "images": 13,
+      "missing": 0,
+      "overflow": false,
+      "passed": true
+    },
+    {
+      "version": "after",
+      "route": "/services",
+      "images": 8,
+      "missing": 0,
+      "overflow": false,
+      "passed": true
+    },
+    {
+      "version": "after",
+      "route": "/products",
+      "images": 15,
+      "missing": 0,
+      "overflow": false,
+      "passed": true
+    },
+    {
+      "version": "after",
+      "route": "/certificate",
+      "images": 3,
+      "missing": 0,
+      "overflow": false,
+      "passed": true
+    },
+    {
+      "version": "after",
+      "route": "/contact-us",
+      "images": 3,
+      "missing": 0,
+      "overflow": false,
+      "passed": true
+    },
+    {
+      "version": "after",
+      "route": "/blog",
+      "images": 9,
+      "missing": 0,
+      "overflow": false,
+      "passed": true
+    },
+    {
+      "version": "after",
+      "route": "/pharma-exports-from-india",
+      "images": 5,
+      "missing": 0,
+      "overflow": false,
+      "passed": true
+    },
+    {
+      "version": "after",
+      "route": "/pharma-contract-manufacturing-in-india",
+      "images": 4,
+      "missing": 0,
+      "overflow": false,
+      "passed": true
+    },
+    {
+      "version": "after",
+      "route": "/private-label-pharmaceutical-manufacturing-in-india",
+      "images": 4,
+      "missing": 0,
+      "overflow": false,
+      "passed": true
+    },
+    {
+      "version": "after",
+      "route": "/infrastructure",
+      "images": 9,
+      "missing": 0,
+      "overflow": false,
+      "passed": true
+    }
+  ],
+  "pageErrors": []
+}

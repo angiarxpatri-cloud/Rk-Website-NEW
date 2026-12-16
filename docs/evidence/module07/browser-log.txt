@@ -1,0 +1,72 @@
+/products 375 True
+/products 390 True
+/products 768 True
+/products 1024 True
+/products 1440 True
+/products 1920 True
+/human-dry-injection 375 True
+/human-dry-injection 390 True
+/human-dry-injection 768 True
+/human-dry-injection 1024 True
+/human-dry-injection 1440 True
+/human-dry-injection 1920 True
+/veterinary-dry-injections 375 True
+/veterinary-dry-injections 390 True
+/veterinary-dry-injections 768 True
+/veterinary-dry-injections 1024 True
+/veterinary-dry-injections 1440 True
+/veterinary-dry-injections 1920 True
+/product/cefuroxime-sodium-for-injection-500mg 375 True
+/product/cefuroxime-sodium-for-injection-500mg 390 True
+/product/cefuroxime-sodium-for-injection-500mg 768 True
+/product/cefuroxime-sodium-for-injection-500mg 1024 True
+/product/cefuroxime-sodium-for-injection-500mg 1440 True
+/product/cefuroxime-sodium-for-injection-500mg 1920 True
+/contact-us 375 True
+/contact-us 390 True
+/contact-us 768 True
+/contact-us 1024 True
+/contact-us 1440 True
+/contact-us 1920 True
+Detail cefuroxime-sodium-for-injection-500mg True
+Detail cefuroxime-sodium-for-injection-250mg True
+Detail cefuroxime-sodium-for-injection-1500mg True
+Detail cefuroxime-sodium-for-injection-1000mg True
+Detail ceftriaxone-sodium-for-injection-125mg True
+Detail ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg True
+Detail ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg True
+Detail ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg True
+Detail ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg True
+Detail ceftiofur-sodium-for-injection-500mg True
+Detail ceftazidime-pentahydrate-for-injection-1000mg True
+Detail cefpirome-sulphate-sulbactam-for-injection-750mg True
+Detail cefotaxime-sodium-for-injection-1000mg True
+Detail cefotaxime-sodium-for-injection-500mg True
+Detail cefoperazone-sodium-for-injection-1000mg True
+Detail cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg True
+Detail cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg True
+Detail cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg True
+Detail cefazolin-for-injection-500mg True
+Detail cefpirome-sulphate-sulbacatam-for-injection-750mg True
+Detail ceftriaxone-sodium-for-injection-4000mg True
+Detail ceftriaxone-sodium-for-injection-3000mg True
+Detail ceftriaxone-sodium-for-injection-1000mg True
+Detail ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg True
+Detail ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg True
+Detail ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg True
+Detail ceftiofur-sodium-for-injection-1000mg True
+Detail ceftazidime-pentahydrate-for-injection-2000mg True
+Detail ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg True
+Detail cefpirome-sulphate-and-sulbacatam-for-injection-1500mg True
+Detail cefotaxime-sodium-sulbactam-for-injection-1500mg True
+Detail cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg True
+Detail cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg True
+Detail cefazolin-for-injection-l000mg True
+34 published records, 12 first page True
+Veterinary category count True
+Combined strength and category True
+Exact strength search True
+Empty search count True
+Z–A sorting True
+Next page True
+RESULT 30 30 41 41 errors []

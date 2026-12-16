@@ -1,0 +1,1 @@
+'use client';import dynamic from 'next/dynamic';import SceneFrame from './SceneFrame';const Scene=dynamic(()=>import('./QualityScene'),{ssr:false});export default function QualityViewer(){return <SceneFrame kind="vial" preset="quality" textFallback>{props=><Scene {...props}/>}</SceneFrame>}

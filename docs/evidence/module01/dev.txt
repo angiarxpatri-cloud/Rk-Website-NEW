@@ -1,0 +1,6 @@
+
+> rk-life-care@0.20.0 dev
+> next dev -H 127.0.0.1
+
+sh: 1: next: not found
+exit=127

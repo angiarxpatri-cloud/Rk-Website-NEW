@@ -1,0 +1,45 @@
+/ 375 True
+/ 390 True
+/ 768 True
+/ 1024 True
+/ 1440 True
+/ 1920 True
+/services 375 True
+/services 390 True
+/services 768 True
+/services 1024 True
+/services 1440 True
+/services 1920 True
+/third-party-pharma-manufacturing-in-india 375 True
+/third-party-pharma-manufacturing-in-india 390 True
+/third-party-pharma-manufacturing-in-india 768 True
+/third-party-pharma-manufacturing-in-india 1024 True
+/third-party-pharma-manufacturing-in-india 1440 True
+/third-party-pharma-manufacturing-in-india 1920 True
+/private-label-pharmaceutical-manufacturing-in-india 375 True
+/private-label-pharmaceutical-manufacturing-in-india 390 True
+/private-label-pharmaceutical-manufacturing-in-india 768 True
+/private-label-pharmaceutical-manufacturing-in-india 1024 True
+/private-label-pharmaceutical-manufacturing-in-india 1440 True
+/private-label-pharmaceutical-manufacturing-in-india 1920 True
+/pharma-contract-manufacturing-in-india 375 True
+/pharma-contract-manufacturing-in-india 390 True
+/pharma-contract-manufacturing-in-india 768 True
+/pharma-contract-manufacturing-in-india 1024 True
+/pharma-contract-manufacturing-in-india 1440 True
+/pharma-contract-manufacturing-in-india 1920 True
+/pharma-exports-from-india 375 True
+/pharma-exports-from-india 390 True
+/pharma-exports-from-india 768 True
+/pharma-exports-from-india 1024 True
+/pharma-exports-from-india 1440 True
+/pharma-exports-from-india 1920 True
+/pcd-pharma-franchise-in-india 375 True
+/pcd-pharma-franchise-in-india 390 True
+/pcd-pharma-franchise-in-india 768 True
+/pcd-pharma-franchise-in-india 1024 True
+/pcd-pharma-franchise-in-india 1440 True
+/pcd-pharma-franchise-in-india 1920 True
+{'file': 'facility-story.mp4', 'passed': False, 'reason': 'Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:40647/videos/facility-story.mp4\nCall log:\n  - navigating to "http://127.0.0.1:40647/videos/facility-story.mp4", waiting until "domcontentloaded"\n'}
+{'file': 'facility-hero.mp4', 'passed': False, 'reason': 'Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:40647/videos/facility-hero.mp4\nCall log:\n  - navigating to "http://127.0.0.1:40647/videos/facility-hero.mp4", waiting until "domcontentloaded"\n'}
+{'file': 'facility-mobile.mp4', 'passed': False, 'reason': 'Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:40647/videos/facility-mobile.mp4\nCall log:\n  - navigating to "http://127.0.0.1:40647/videos/facility-mobile.mp4", waiting until "domcontentloaded"\n'}

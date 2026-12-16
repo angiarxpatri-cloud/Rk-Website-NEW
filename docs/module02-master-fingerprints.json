@@ -1,0 +1,30 @@
+[
+  {
+    "filename": "a_high_quality_photorealistic_cgi_pharmaceutical_a.png",
+    "placement": "scientific-campaign",
+    "sha256": "7b26357e2e2fd93073fca284ba52043131bc5d24ad15d874ca95a0759f46aaa7",
+    "bytes": 1876663,
+    "source": "Previously generated master, Module 01 or V20; not newly generated"
+  },
+  {
+    "filename": "a_highly_detailed_cinematic_close_up_pharmaceutic.png",
+    "placement": "portfolio",
+    "sha256": "bb2197ec3236418cecfe7b57c6095ec8c16bdbdcd9d213deb18f3e34b8fb4576",
+    "bytes": 1960936,
+    "source": "Previously generated master, Module 01 or V20; not newly generated"
+  },
+  {
+    "filename": "a_highly_detailed_cinematic_photorealistic_pharm.png",
+    "placement": "corporate-film",
+    "sha256": "384d73e3fc8e0a6719492cd5377114cd30c0573c86fc0e28a42f58752a631e36",
+    "bytes": 2072642,
+    "source": "Previously generated master, Module 01 or V20; not newly generated"
+  },
+  {
+    "filename": "a_high_resolution_cinematic_photorealistic_inter.png",
+    "placement": "facility-hero",
+    "sha256": "ff05b60ea5ca647172b3bf5830fc972aaac8bb6bef851c44b502114822128163",
+    "bytes": 1881137,
+    "source": "Previously generated master, Module 01 or V20; not newly generated"
+  }
+]

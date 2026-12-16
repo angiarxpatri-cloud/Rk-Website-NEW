@@ -1,0 +1,7 @@
+# Release gates — do not publish yet
+- Install dependencies on isolated Windows test server; run all original regression tests, semantic TS checks, build and live SEO checker. Resolve all genuine errors. Configure lint tooling if desired (no existing lint script).
+- Confirm approved company info, product specifications, certificate validity, image rights, full blog migration, approved privacy and terms. The 34 product listings and 9 summary blogs are not complete medical dossiers or full original articles.
+- Export old Search Console URLs and sitemap, map remaining 19 blog listing pages/archive and city routes to relevant genuine replacements; do not blanket redirect. Review actual old URLs, 404s and redirects.
+- Stage behind authentication with SEO_INDEXING=false; perform CMS publish/archive/review tests, noindex/redirect tests, accessibility, consent and conversion tests. No external messages or production writes during testing.
+- Configure canonical production HTTPS origin and Cloudflare Tunnel, backup and confirm rollback. Build with production env and SEO_INDEXING=true ONLY when release approved. Verify header and robots policy before switching domain traffic. No DNS changes made by this work.
+- Verify GSC ownership and submit sitemap; inspect URLs; enable GA4 only after privacy approval and verify payloads and conversions. Track real leads, search impressions, clicks and index coverage weekly.

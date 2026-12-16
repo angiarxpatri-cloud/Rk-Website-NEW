@@ -1,0 +1,288 @@
+{
+  "layouts": [
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/quality-assurance",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/quality-control",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/quality-control",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/quality-control",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/quality-control",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/quality-control",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/quality-control",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/quality-control",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/certificate",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "h1": 1,
+      "brokenImages": [],
+      "overflow": [],
+      "route": "/certificate",
+      "passed": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "/quality-assurance internal route inventory",
+      "passed": true,
+      "missing": []
+    },
+    {
+      "name": "/quality-control internal route inventory",
+      "passed": true,
+      "missing": []
+    },
+    {
+      "name": "/certificate internal route inventory",
+      "passed": true,
+      "missing": []
+    },
+    {
+      "name": "Forest hero primary CTA contrast",
+      "passed": true
+    },
+    {
+      "name": "Quality text fallback",
+      "passed": true
+    },
+    {
+      "name": "Quality disclosure opens",
+      "passed": true
+    },
+    {
+      "name": "Quality disclosure closes",
+      "passed": true
+    },
+    {
+      "name": "Three document records",
+      "passed": true
+    },
+    {
+      "name": "No certificate images requested initially",
+      "passed": true
+    },
+    {
+      "name": "Expired registration identified",
+      "passed": true
+    },
+    {
+      "name": "All source links preserve actual URLs",
+      "passed": true
+    },
+    {
+      "name": "Dialog opens",
+      "passed": true
+    },
+    {
+      "name": "Remote failure clearly disclosed",
+      "passed": true
+    },
+    {
+      "name": "Zoom control state",
+      "passed": true
+    },
+    {
+      "name": "Reset control state",
+      "passed": true
+    },
+    {
+      "name": "Escape closes modal",
+      "passed": true
+    },
+    {
+      "name": "Focus restored",
+      "passed": true
+    },
+    {
+      "name": "Quality enquiry CTA",
+      "passed": true
+    },
+    {
+      "name": "module10-cert-list layout 390",
+      "passed": true
+    },
+    {
+      "name": "module10-cert-list layout 1440",
+      "passed": true
+    },
+    {
+      "name": "module10-cert-editor layout 390",
+      "passed": true
+    },
+    {
+      "name": "module10-cert-editor layout 1440",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "scope": "Offline source JSX fixtures, native disclosures, offline certificate adapter with remote failure deliberately simulated; no live Next.js, document download or DB"
+}

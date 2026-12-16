@@ -1,0 +1,55 @@
+/services 375 True
+/services 390 True
+/services 768 True
+/services 1024 True
+/services 1440 True
+/services 1920 True
+/services 2560 True
+/services route/anchor inventory True
+/services no borrowed images True
+/third-party-pharma-manufacturing-in-india 390 True
+/third-party-pharma-manufacturing-in-india 768 True
+/third-party-pharma-manufacturing-in-india 1440 True
+/third-party-pharma-manufacturing-in-india route/anchor inventory True
+/third-party-pharma-manufacturing-in-india no borrowed images True
+/third-party-pharma-manufacturing-in-india quote association True
+/private-label-pharmaceutical-manufacturing-in-india 390 True
+/private-label-pharmaceutical-manufacturing-in-india 768 True
+/private-label-pharmaceutical-manufacturing-in-india 1440 True
+/private-label-pharmaceutical-manufacturing-in-india route/anchor inventory True
+/private-label-pharmaceutical-manufacturing-in-india no borrowed images True
+/private-label-pharmaceutical-manufacturing-in-india quote association True
+/pharma-contract-manufacturing-in-india 390 True
+/pharma-contract-manufacturing-in-india 768 True
+/pharma-contract-manufacturing-in-india 1440 True
+/pharma-contract-manufacturing-in-india route/anchor inventory True
+/pharma-contract-manufacturing-in-india no borrowed images True
+/pharma-contract-manufacturing-in-india quote association True
+/pharma-exports-from-india 390 True
+/pharma-exports-from-india 768 True
+/pharma-exports-from-india 1440 True
+/pharma-exports-from-india route/anchor inventory True
+/pharma-exports-from-india no borrowed images True
+/pharma-exports-from-india quote association True
+/pcd-pharma-franchise-in-india 390 True
+/pcd-pharma-franchise-in-india 768 True
+/pcd-pharma-franchise-in-india 1440 True
+/pcd-pharma-franchise-in-india route/anchor inventory True
+/pcd-pharma-franchise-in-india no borrowed images True
+/pcd-pharma-franchise-in-india quote association True
+Five published offerings True
+Dark hero CTA contrast corrected True
+Dark hero link contrast corrected True
+Service discovery anchor True
+Keyboard opens disclosure True
+Keyboard closes disclosure True
+FAQ opens True
+FAQ closes True
+Text alternative for scene True
+Film target exists True
+Published service selector True
+m09-admin-list layout 390 True
+m09-admin-list layout 1440 True
+m09-admin-editor layout 390 True
+m09-admin-editor layout 1440 True
+RESULT 22 22 32 32 errors []

@@ -1,0 +1,17 @@
+$ npm run seo:inventory
+
+> rk-life-care@0.10.0 seo:inventory
+> node scripts/seo-inventory.mjs
+
+{
+  "pages": 68,
+  "indexable": 55,
+  "excluded": 13,
+  "missingTitles": [],
+  "missingDescriptions": [],
+  "duplicateTitles": [],
+  "duplicateDescriptions": [],
+  "duplicateCanonicals": []
+}
+
+exit=0

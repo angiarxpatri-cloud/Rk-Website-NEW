@@ -1,0 +1,15 @@
+$ npm run qa:inventory
+
+> rk-life-care@0.10.0 qa:inventory
+> node scripts/qa-inventory.mjs
+
+{
+  "total": 112,
+  "publicBaseline": 68,
+  "admin": 28,
+  "apiPatterns": 10,
+  "other": 6,
+  "liveAudited": 0
+}
+
+exit=0

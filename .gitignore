@@ -1,0 +1,17 @@
+node_modules
+.next
+.env*
+!.env.example
+private-data
+*.tsbuildinfo
+
+*.log
+security-smoke-results.json
+security-audit-results.json
+
+# Deployment secrets and local evidence
+*.env
+*.env.local
+dump-password.yml
+deployment/settings.json
+deployment/build-passed.json

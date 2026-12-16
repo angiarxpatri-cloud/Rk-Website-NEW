@@ -1,0 +1,5 @@
+# Seed and migration
+
+`node scripts/cms-seed.mjs` runs dependency-free dry run; reports counts without connecting to MongoDB. The observed result is in `cms-seed-dry-run.json` (92 records). Existing V3 content/site.json is byte-for-byte unchanged. Import includes 34 products (19 human, 15 veterinary), nine blog summaries, five services, four manufacturing records, nine certificate references, five FAQs, two categories, company contacts, homepage copy, navigation and global SEO.
+
+Back up before apply; `npm run cms:seed -- --apply --backup-confirmed`. `--backup-confirmed` is operator attestation, not automatic backup validation. `$setOnInsert` preserves existing records on repeat; it does not reconcile changed legacy keys or overwrite admin edits. Seed marks complete only after writes finish. Seeded original content is grandfathered as the V3 published baseline, not independently approved certification data. Existing certificate expiry warnings and partial blog notices retained. No original remote asset files downloaded; full text/asset gaps from V3 remain. No database import was executed here.

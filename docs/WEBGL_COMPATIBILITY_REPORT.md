@@ -1,0 +1,5 @@
+# Module 11 — WebGL compatibility
+
+Actual test: Chromium 144 headless, Linux, flags `--use-angle=swiftshader --enable-unsafe-swiftshader`. Both canvas.getContext('webgl') and canvas.getContext('webgl2') returned null. This environment cannot test rendering, shader compilation, physical glass appearance, GPU timing, actual context loss or restoration. The Next.js application cannot be launched because dependencies are unavailable. Browser fixture tests exercise offline JSX and the independent native preview adapter, not actual hydration or the R3F lifecycle.
+
+49/49 layout checks at 375, 390, 768, 1024, 1440, 1920 and 2560 px on seven routes, including all eight scene presets. Four offline checks passed: no horizontal overflow, all eight presets present, reduced motion stays static, unavailable WebGL leaves fallback visible. Zero captured fixture JS errors. First run passed layouts but failed to capture a hidden product disclosure; second run explicitly opens the disclosure. Screenshots are static/textual alternatives, not live WebGL captures. Actual Safari, Firefox, mobile hardware, shader compilation, real-context loss, and full accessibility remain untested.

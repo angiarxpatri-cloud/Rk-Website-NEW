@@ -1,0 +1,1 @@
+Initial package-lock-only install terminated by execution timeout; no lockfile created. See npm-connectivity.txt for explicit registry failure.

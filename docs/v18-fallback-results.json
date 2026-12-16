@@ -1,0 +1,60 @@
+{
+  "scope": "Chromium offline JSX preview, real fallback images, no WebGL context; not R3F runtime",
+  "capabilities": {
+    "desktop": {
+      "webgl2": false,
+      "webgl1": false
+    },
+    "mobile": {
+      "webgl2": false,
+      "webgl1": false
+    },
+    "tablet": {
+      "webgl2": false,
+      "webgl1": false
+    }
+  },
+  "checks": {
+    "desktop_vial_poster_loaded": true,
+    "desktop_vial_fallback": true,
+    "desktop_molecule_poster_loaded": true,
+    "desktop_molecule_fallback": true,
+    "desktop_globe_poster_loaded": true,
+    "desktop_globe_fallback": true,
+    "desktop_no_overflow": true,
+    "desktop_hero_paused_offscreen": true,
+    "desktop_catalog_generic_model_labeled": true,
+    "desktop_catalog_data": true,
+    "desktop_detail_generic_model_labeled": true,
+    "desktop_detail_model_visible": true,
+    "mobile_vial_poster_loaded": true,
+    "mobile_vial_fallback": true,
+    "mobile_molecule_poster_loaded": true,
+    "mobile_molecule_fallback": true,
+    "mobile_globe_poster_loaded": true,
+    "mobile_globe_fallback": true,
+    "mobile_no_overflow": true,
+    "mobile_hero_paused_offscreen": true,
+    "mobile_catalog_generic_model_labeled": true,
+    "mobile_catalog_data": true,
+    "mobile_detail_generic_model_labeled": true,
+    "mobile_detail_model_visible": true,
+    "tablet_vial_poster_loaded": true,
+    "tablet_vial_fallback": true,
+    "tablet_molecule_poster_loaded": true,
+    "tablet_molecule_fallback": true,
+    "tablet_globe_poster_loaded": true,
+    "tablet_globe_fallback": true,
+    "tablet_no_overflow": true,
+    "tablet_hero_paused_offscreen": true,
+    "tablet_catalog_generic_model_labeled": true,
+    "tablet_catalog_data": true,
+    "tablet_detail_generic_model_labeled": true,
+    "tablet_detail_model_visible": true
+  },
+  "passed": 36,
+  "total": 36,
+  "page_errors": [],
+  "fps": null,
+  "gpu_memory": null
+}

@@ -1,0 +1,21 @@
+{
+  "baseline_count": 511,
+  "missing": [],
+  "changed": [
+    "app/(public)/brand.css",
+    "app/(public)/layout.tsx",
+    "components/CapabilityGallery.tsx",
+    "components/Catalog.tsx",
+    "components/Enquiry.tsx",
+    "components/FacilityHero.tsx",
+    "components/GlobeScene.tsx",
+    "components/Header.tsx",
+    "components/Motion.tsx",
+    "components/Search.tsx",
+    "package.json",
+    "scripts/design-snapshot.cjs"
+  ],
+  "protected_count": 98,
+  "changed_protected": [],
+  "master_byte_identical": true
+}

@@ -1,0 +1,2 @@
+# WhatsApp — disabled / not implemented
+No unofficial browser automation, no WhatsApp credentials or message jobs. Optional future integration requires approved WhatsApp Business Platform account, opt-in/consent record, approved templates, signed webhook verification, delivery tracking and separate provider tests. No customer messages sent; core website does not depend on WhatsApp. This is a documented remaining requirement, not an implemented connector.

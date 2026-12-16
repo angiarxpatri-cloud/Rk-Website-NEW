@@ -1,0 +1,30 @@
+[
+  {
+    "scrollWidth": 1440,
+    "viewport": 1440,
+    "decoded": 64,
+    "broken": 0,
+    "route": "/"
+  },
+  {
+    "scrollWidth": 390,
+    "viewport": 390,
+    "decoded": 64,
+    "broken": 0,
+    "route": "/"
+  },
+  {
+    "scrollWidth": 390,
+    "viewport": 390,
+    "decoded": 36,
+    "broken": 0,
+    "route": "/products"
+  },
+  {
+    "scrollWidth": 1440,
+    "viewport": 1440,
+    "decoded": 39,
+    "broken": 0,
+    "route": "/manufacturing"
+  }
+]

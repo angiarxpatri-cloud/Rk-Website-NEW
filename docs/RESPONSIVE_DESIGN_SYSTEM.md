@@ -1,0 +1,6 @@
+# Responsive design system — Module 18
+
+Source: `app/(public)/brand.css` appended scoped module rules, `app/admin/admin.css`, `app/layout.tsx`. Public header retains existing 1050px mobile breakpoint; content uses 480, 600, 767, 1050, 1920px thresholds and short landscape query. Use normal DOM reading order, minmax(0,1fr), bounded inline sizes, no global overflow clipping, 44px action targets, 16px form inputs, safe-area insets, dvh with fallback and native scrolling. 320–599px catalog single column; 600–1050 two columns; existing desktop grid retained. Hero text before optional film on mobile; tablet two columns, wide container capped at 1600px. Mobile background video manual. Avoid mandatory motion and WebGL. Existing image placements only; no new artwork. This is a partial implementation, not complete device certification.
+
+### Module 18 refinement
+Catalog filtering uses one native dialog with staged facet choices, shared catalog policy and explicit Apply. At narrow widths inline sort/strength disclosures are replaced by a bottom sheet; desktop retains inline controls. Dialog header and actions remain visible while fields scroll independently. Supports Escape and opener focus restoration; no mobile-only API or product dataset.

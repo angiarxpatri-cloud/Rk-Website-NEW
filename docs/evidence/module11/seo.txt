@@ -1,0 +1,14 @@
+
+> rk-life-care@2.0.0-module11 seo:inventory
+> node scripts/seo-inventory.mjs
+
+{
+  "pages": 70,
+  "indexable": 57,
+  "excluded": 13,
+  "missingTitles": [],
+  "missingDescriptions": [],
+  "duplicateTitles": [],
+  "duplicateDescriptions": [],
+  "duplicateCanonicals": []
+}

@@ -1,0 +1,27 @@
+/about-us 375 True
+/about-us 390 True
+/about-us 768 True
+/about-us 1024 True
+/about-us 1440 True
+/about-us 1920 True
+/infrastructure 375 True
+/infrastructure 390 True
+/infrastructure 768 True
+/infrastructure 1024 True
+/infrastructure 1440 True
+/infrastructure 1920 True
+/our-locations 375 True
+/our-locations 390 True
+/our-locations 768 True
+/our-locations 1024 True
+/our-locations 1440 True
+/our-locations 1920 True
+Four values available True
+Keyboard expands value True
+Keyboard collapses value True
+Native film disclosure opens True
+Native film controls, no autoplay or poster True
+All internal destination routes present in snapshot inventory True
+No missing local fragment target True
+Text alternative instead of borrowed 3D image True
+RESULT 18 18 8 8 errors []

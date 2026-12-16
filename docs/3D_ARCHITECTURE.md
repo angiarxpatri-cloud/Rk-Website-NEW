@@ -1,0 +1,17 @@
+# Module 11 — Science in Motion: 3D architecture
+
+The existing Next.js, R3F, Drei, Three.js and GSAP versions are retained. No new paid service or external model dependency. All essential company information remains HTML. The actual R3F scenes are not the same as the native WebGL preview or static artwork.
+
+## Source ownership
+- `src/visualization/studio-policy.mjs`: eight trusted scene presets, three model variants, refined 32-point hollow vial profile, material/quality policy, aspect-aware distance, shortest angular difference, sustained slow-frame threshold. Local source-controlled allowlist; not editable through arbitrary CMS input.
+- `components/SceneFrame.tsx`: opt-in activation, exclusive scene coordination, responsive quality selection, context-loss handling, 15-second initialization timeout, fallback, accessible model selection and view buttons. No throwaway WebGL probe context in the production component. Canvas creation is delegated to the renderer. Off-screen, hidden-tab and dialog suspension unmounts optional scene content. Existing video activity events preserved.
+- `components/SceneMotion.tsx`: scoped ScrollTrigger writes a progress ref, R3F owns the object and camera transforms. Shortest-path yaw interpolation, responsive camera fit, bounded pointer motion, damping, optional animation. Manual controls pause continuous motion; scroll story invalidates demand frames on progress. Scene cleanup kills the owned trigger. First-frame readiness is deferred to the next animation frame with cancellation on unmount. This is a readiness signal, not a shader correctness guarantee.
+- `components/SceneLighting.tsx`: five procedural Lightformer lighting moods (bright, dark, corporate, industrial, exhibition); no external HDRI.
+- `VialScene`, `MolecularScene`, `IndustrialScene`, `BusinessScene`, `QualityScene`, `GlobeScene`: existing lazy renderer components upgraded through shared policy. Home has clear/amber/powder composition, product exhibition a selectable unbranded model, about a light architectural network, molecular homepage a dark network, industrial rings, business carton, quality optical rings, geographic globe with existing source references. No additional export markets invented.
+- Geometry/materials created declaratively inside R3F and expected to be disposed on unmount by R3F. Existing Drei loader cache for the shared globe texture intentionally retained. Actual GPU resource disposal and repeated-navigation heap behavior require staging measurement. No new GLB/GLTF models or external shaders. Existing preview native shader is not an R3F runtime test; unsupported dedicated presets explicitly show a textual alternative rather than a generic vial.
+
+## CMS and security
+Existing published data, enquiry routes, company claims and CMS schema retained. New model/preset values are code-owned; no arbitrary URLs, shader strings, model upload or filesystem access. Dynamic admin scene settings and advanced asset upload remain pending. Do not add unreviewed model files or bypass the media registry.
+
+## Staging checklist
+Install approved dependency tree and lockfile, run lint/typecheck/test/build, then exercise each actual scene on WebGL2-enabled desktop, Android and iOS. Check camera fit, orbit, scroll, pointer/touch, model selection, dialog/film coordination, context loss, fallback and rapid navigation. Compare frame durations, memory, render calls and Core Web Vitals on identical devices before and after. Verify glass and lighting visually at several angles. Only then approve deployment.

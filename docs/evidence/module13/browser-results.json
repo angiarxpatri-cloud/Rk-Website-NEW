@@ -1,0 +1,385 @@
+{
+  "layouts": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/global-presence",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/global-presence",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/global-presence",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/global-presence",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/global-presence",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/global-presence",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/global-presence",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/global-presence",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/pharma-exports-from-india",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/pharma-exports-from-india",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/pharma-exports-from-india",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/pharma-exports-from-india",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/pharma-exports-from-india",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/pharma-exports-from-india",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/pharma-exports-from-india",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/pharma-exports-from-india",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "headline": true,
+      "broken": 0,
+      "nav": true,
+      "route": "/",
+      "passed": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "Hero CTA contrast",
+      "passed": true
+    },
+    {
+      "name": "Baseline company references only",
+      "passed": true
+    },
+    {
+      "name": "Explicit no verified markets notice",
+      "passed": true
+    },
+    {
+      "name": "City search",
+      "passed": true
+    },
+    {
+      "name": "Keyboard selection",
+      "passed": true
+    },
+    {
+      "name": "Selected reference not an export market",
+      "passed": true
+    },
+    {
+      "name": "Business CTA not mislabeled as verified export market",
+      "passed": true
+    },
+    {
+      "name": "Search by country name",
+      "passed": true
+    },
+    {
+      "name": "No fabricated markets",
+      "passed": true
+    },
+    {
+      "name": "Company relationship filter",
+      "passed": true
+    },
+    {
+      "name": "Reduced motion globe alternative stays visible",
+      "passed": true
+    },
+    {
+      "name": "Globe technical texture poster decoded",
+      "passed": true
+    },
+    {
+      "name": "Business journey disclosure",
+      "passed": true
+    },
+    {
+      "name": "Business journey collapse",
+      "passed": true
+    },
+    {
+      "name": "Mobile location selection accessible",
+      "passed": true
+    },
+    {
+      "name": "Export destination prefill",
+      "passed": true
+    },
+    {
+      "name": "Export type prefill",
+      "passed": true
+    },
+    {
+      "name": "Searchable contact country",
+      "passed": true
+    },
+    {
+      "name": "Contact country independent of editable destination",
+      "passed": true
+    },
+    {
+      "name": "Destination hidden for unrelated enquiry types",
+      "passed": true
+    },
+    {
+      "name": "Quotation destination prefill",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "performance": {
+    "webgl1": false,
+    "webgl2": false,
+    "scope": "Headless browser capability probe only; no runtime GPU metrics"
+  },
+  "scope": "Offline source JSX/CSS and explicit directory/form adapter; no React/Next/MongoDB execution"
+}

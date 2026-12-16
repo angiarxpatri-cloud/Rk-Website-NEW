@@ -1,0 +1,8 @@
+$ npm run lint
+
+> rk-life-care@0.10.0 lint
+> eslint app components src content instrumentation.ts --ext .ts,.tsx,.mjs
+
+sh: 1: eslint: not found
+
+exit=127

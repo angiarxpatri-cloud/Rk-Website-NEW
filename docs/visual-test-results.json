@@ -1,0 +1,1639 @@
+{
+  "engine": "Chromium offline source snapshot; no Next.js runtime or real backend",
+  "routes": 68,
+  "layout_checks": 202,
+  "passed": 202,
+  "failed": [],
+  "errors": [],
+  "preview_interactions": {
+    "next_slide": true,
+    "previous_slide": true,
+    "mobile_menu": true,
+    "gallery_scroll": true,
+    "gallery_open": true,
+    "gallery_next": true,
+    "gallery_previous": true,
+    "gallery_close": true,
+    "chapter_navigation": true,
+    "science_selection": true,
+    "science_reset": true
+  },
+  "results": [
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 3840,
+      "scroll": 3840,
+      "h1": 1,
+      "missing": 0,
+      "route": "/",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 3840,
+      "scroll": 3840,
+      "h1": 1,
+      "missing": 0,
+      "route": "/about-us",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "pass": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "pass": true
+    },
+    {
+      "width": 3840,
+      "scroll": 3840,
+      "h1": 1,
+      "missing": 0,
+      "route": "/manufacturing",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "pass": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "pass": true
+    },
+    {
+      "width": 3840,
+      "scroll": 3840,
+      "h1": 1,
+      "missing": 0,
+      "route": "/services",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "pass": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "pass": true
+    },
+    {
+      "width": 3840,
+      "scroll": 3840,
+      "h1": 1,
+      "missing": 0,
+      "route": "/products",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "pass": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "pass": true
+    },
+    {
+      "width": 3840,
+      "scroll": 3840,
+      "h1": 1,
+      "missing": 0,
+      "route": "/certificate",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "pass": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "pass": true
+    },
+    {
+      "width": 3840,
+      "scroll": 3840,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "pass": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "pass": true
+    },
+    {
+      "width": 3840,
+      "scroll": 3840,
+      "h1": 1,
+      "missing": 0,
+      "route": "/contact-us",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/our-locations",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/our-locations",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/site-map",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/site-map",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/privacy-policy",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/privacy-policy",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/terms-and-conditions",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/terms-and-conditions",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/infrastructure",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/infrastructure",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/search",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/search",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/human-dry-injection",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/human-dry-injection",
+      "pass": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/human-dry-injection",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/human-dry-injection",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/human-dry-injection",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/human-dry-injection",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/human-dry-injection",
+      "pass": true
+    },
+    {
+      "width": 3840,
+      "scroll": 3840,
+      "h1": 1,
+      "missing": 0,
+      "route": "/human-dry-injection",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/veterinary-dry-injections",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/veterinary-dry-injections",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/third-party-pharma-manufacturing-in-india",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/third-party-pharma-manufacturing-in-india",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/private-label-pharmaceutical-manufacturing-in-india",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/private-label-pharmaceutical-manufacturing-in-india",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/pharma-contract-manufacturing-in-india",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/pharma-contract-manufacturing-in-india",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/pharma-exports-from-india",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/pharma-exports-from-india",
+      "pass": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/pharma-exports-from-india",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/pharma-exports-from-india",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/pharma-exports-from-india",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/pharma-exports-from-india",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/pharma-exports-from-india",
+      "pass": true
+    },
+    {
+      "width": 3840,
+      "scroll": 3840,
+      "h1": 1,
+      "missing": 0,
+      "route": "/pharma-exports-from-india",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/pcd-pharma-franchise-in-india",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/pcd-pharma-franchise-in-india",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/dry-injection-manufacturing",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/dry-injection-manufacturing",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/generic-product-manufacturing",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/generic-product-manufacturing",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/injection-manufacturer-in-india",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/injection-manufacturer-in-india",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/veterinary-injection-manufacturing",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/veterinary-injection-manufacturing",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "pass": true
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "pass": true
+    },
+    {
+      "width": 3840,
+      "scroll": 3840,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-500mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-250mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-250mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-1500mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-1500mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-1000mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefuroxime-sodium-for-injection-1000mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-for-injection-125mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-for-injection-125mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftiofur-sodium-for-injection-500mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftiofur-sodium-for-injection-500mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftazidime-pentahydrate-for-injection-1000mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftazidime-pentahydrate-for-injection-1000mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefotaxime-sodium-for-injection-1000mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefotaxime-sodium-for-injection-1000mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefotaxime-sodium-for-injection-500mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefotaxime-sodium-for-injection-500mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefoperazone-sodium-for-injection-1000mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefoperazone-sodium-for-injection-1000mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefazolin-for-injection-500mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefazolin-for-injection-500mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-for-injection-4000mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-for-injection-4000mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-for-injection-3000mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-for-injection-3000mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-for-injection-1000mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-for-injection-1000mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftiofur-sodium-for-injection-1000mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftiofur-sodium-for-injection-1000mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftazidime-pentahydrate-for-injection-2000mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftazidime-pentahydrate-for-injection-2000mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefazolin-for-injection-l000mg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/product/cefazolin-for-injection-l000mg",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/third-party-pharma-manufacturing-vs-contract-manufacturing",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/third-party-pharma-manufacturing-vs-contract-manufacturing",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/the-role-of-lyophilization-in-modern-sterile-injectables",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/the-role-of-lyophilization-in-modern-sterile-injectables",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/human-veterinary-dry-injection-manufacturing-solutions",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/human-veterinary-dry-injection-manufacturing-solutions",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/common-antibiotics-available-as-dry-injections",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/common-antibiotics-available-as-dry-injections",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/lyophilization-process-freeze-dried-injection-manufacturing",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/lyophilization-process-freeze-dried-injection-manufacturing",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "h1": 1,
+      "missing": 0,
+      "route": "/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+      "pass": true
+    }
+  ]
+}

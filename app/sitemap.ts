@@ -1,0 +1,2 @@
+import type {MetadataRoute} from 'next';import {publicRoutes} from '../content/routes';import {publicData} from '../src/cms/public';import {canonical,indexingEnabled,origin,sitemapPaths} from '../src/seo/policy.mjs';
+export const dynamic='force-dynamic';export default async function sitemap():Promise<MetadataRoute.Sitemap>{if(!indexingEnabled())return [];const data=await publicData();return sitemapPaths(publicRoutes(data),data).map(path=>({url:canonical(path,origin())}));}

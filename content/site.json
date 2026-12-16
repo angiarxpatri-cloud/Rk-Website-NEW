@@ -1,0 +1,612 @@
+{
+  "services": [
+    [
+      "Third-party manufacturing",
+      "third-party-pharma-manufacturing-in-india",
+      "Outsource injectable production with flexible batch sizes, formulation support, quality checks and packaging.",
+      "01"
+    ],
+    [
+      "Private label manufacturing",
+      "private-label-pharmaceutical-manufacturing-in-india",
+      "Develop an injectable portfolio under your own brand, with formulation, packaging and regulatory support.",
+      "02"
+    ],
+    [
+      "Contract manufacturing",
+      "pharma-contract-manufacturing-in-india",
+      "Discuss outsourced production requirements, quality expectations and supply arrangements with our team.",
+      "03"
+    ],
+    [
+      "Pharma exports",
+      "pharma-exports-from-india",
+      "International distribution and technical documentation support for pharmaceutical partners.",
+      "04"
+    ],
+    [
+      "PCD Pharma Franchise",
+      "pcd-pharma-franchise-in-india",
+      "Explore injectable PCD franchise opportunities for distributors, including product supply, partner guidance and territory arrangements subject to agreement.",
+      "05"
+    ]
+  ],
+  "manufacturing": [
+    [
+      "Dry injection manufacturing",
+      "dry-injection-manufacturing",
+      "Sterile dry powder injectable production and quality controls."
+    ],
+    [
+      "Generic product manufacturing",
+      "generic-product-manufacturing",
+      "Generic pharmaceutical formulations for diverse healthcare needs."
+    ],
+    [
+      "Injection manufacturer in India",
+      "injection-manufacturer-in-india",
+      "Injectable manufacturing and distribution from the Haryana facility."
+    ],
+    [
+      "Veterinary injection manufacturing",
+      "veterinary-injection-manufacturing",
+      "Injectable solutions for animal healthcare."
+    ]
+  ],
+  "products": [
+    {
+      "name": "Cefuroxime Sodium for Injection 500mg",
+      "slug": "cefuroxime-sodium-for-injection-500mg",
+      "category": "Human catalog (source listing)",
+      "source": "https://rklifecare.com/product/cefuroxime-sodium-for-injection-500mg",
+      "image": "",
+      "categoryKey": "human",
+      "strength": "500mg",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "review": "Source listing and detail URL verified; approved label, species and composition require review."
+    },
+    {
+      "name": "Cefuroxime Sodium for Injection 250mg",
+      "slug": "cefuroxime-sodium-for-injection-250mg",
+      "category": "Human catalog (source listing)",
+      "source": "https://rklifecare.com/product/cefuroxime-sodium-for-injection-250mg",
+      "image": "",
+      "categoryKey": "human",
+      "strength": "250mg",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "review": "Source listing and detail URL verified; approved label, species and composition require review."
+    },
+    {
+      "name": "Cefuroxime Sodium for Injection 1500mg",
+      "slug": "cefuroxime-sodium-for-injection-1500mg",
+      "category": "Human catalog (source listing)",
+      "source": "https://rklifecare.com/product/cefuroxime-sodium-for-injection-1500mg",
+      "image": "",
+      "categoryKey": "human",
+      "strength": "1500mg",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "review": "Source listing and detail URL verified; approved label, species and composition require review."
+    },
+    {
+      "name": "Cefuroxime Sodium for Injection 1000mg",
+      "slug": "cefuroxime-sodium-for-injection-1000mg",
+      "category": "Human catalog (source listing)",
+      "source": "https://rklifecare.com/product/cefuroxime-sodium-for-injection-1000mg",
+      "image": "",
+      "categoryKey": "human",
+      "strength": "1000mg",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "review": "Source listing and detail URL verified; approved label, species and composition require review."
+    },
+    {
+      "name": "Ceftriaxone Sodium for Injection 125mg",
+      "slug": "ceftriaxone-sodium-for-injection-125mg",
+      "category": "Human catalog (source listing)",
+      "source": "https://rklifecare.com/product/ceftriaxone-sodium-for-injection-125mg",
+      "image": "",
+      "categoryKey": "human",
+      "strength": "125mg",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "review": "Source listing and detail URL verified; approved label, species and composition require review."
+    },
+    {
+      "name": "Ceftriaxone Sodium & Tazobactam Sodium for Injection 281.5mg",
+      "slug": "ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "category": "Human catalog (source listing)",
+      "source": "https://rklifecare.com/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "image": "",
+      "categoryKey": "human",
+      "strength": "281.5mg",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "review": "Source listing and detail URL verified; approved label, species and composition require review."
+    },
+    {
+      "name": "Ceftriaxone Sodium and Sulbactam Sodium for Injection 1500mg",
+      "slug": "ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "category": "Human catalog (source listing)",
+      "source": "https://rklifecare.com/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "image": "",
+      "categoryKey": "human",
+      "strength": "1500mg",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "review": "Source listing and detail URL verified; approved label, species and composition require review."
+    },
+    {
+      "name": "Ceftriaxone Sodium and Sulbactam Sodium for Injection 750mg",
+      "slug": "ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "category": "Human catalog (source listing)",
+      "source": "https://rklifecare.com/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "image": "",
+      "categoryKey": "human",
+      "strength": "750mg",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "review": "Source listing and detail URL verified; approved label, species and composition require review."
+    },
+    {
+      "name": "Ceftriaxone Sodium and Sulbactam Sodium for Injection 187.5mg",
+      "slug": "ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "category": "Human catalog (source listing)",
+      "source": "https://rklifecare.com/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "image": "",
+      "categoryKey": "human",
+      "strength": "187.5mg",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "review": "Source listing and detail URL verified; approved label, species and composition require review."
+    },
+    {
+      "name": "Ceftiofur Sodium For Injection 500mg",
+      "slug": "ceftiofur-sodium-for-injection-500mg",
+      "category": "Human catalog (source listing)",
+      "source": "https://rklifecare.com/product/ceftiofur-sodium-for-injection-500mg",
+      "image": "",
+      "categoryKey": "human",
+      "strength": "500mg",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "review": "Source listing and detail URL verified; approved label, species and composition require review."
+    },
+    {
+      "name": "Ceftazidime Pentahydrate for Injection 1000mg",
+      "slug": "ceftazidime-pentahydrate-for-injection-1000mg",
+      "category": "Human catalog (source listing)",
+      "source": "https://rklifecare.com/product/ceftazidime-pentahydrate-for-injection-1000mg",
+      "image": "",
+      "categoryKey": "human",
+      "strength": "1000mg",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "review": "Source listing and detail URL verified; approved label, species and composition require review."
+    },
+    {
+      "name": "Cefpirome Sulphate & Sulbactam for Injection 750mg",
+      "slug": "cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "category": "Human catalog (source listing)",
+      "source": "https://rklifecare.com/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "image": "",
+      "categoryKey": "human",
+      "strength": "750mg",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "review": "Source listing and detail URL verified; approved label, species and composition require review."
+    },
+    {
+      "name": "Cefotaxime Sodium for injection 1000mg",
+      "slug": "cefotaxime-sodium-for-injection-1000mg",
+      "category": "Human catalog (source listing)",
+      "source": "https://rklifecare.com/product/cefotaxime-sodium-for-injection-1000mg",
+      "image": "",
+      "categoryKey": "human",
+      "strength": "1000mg",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "review": "Source listing and detail URL verified; approved label, species and composition require review."
+    },
+    {
+      "name": "Cefotaxime Sodium for injection 500mg",
+      "slug": "cefotaxime-sodium-for-injection-500mg",
+      "category": "Human catalog (source listing)",
+      "source": "https://rklifecare.com/product/cefotaxime-sodium-for-injection-500mg",
+      "image": "",
+      "categoryKey": "human",
+      "strength": "500mg",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "review": "Source listing and detail URL verified; approved label, species and composition require review."
+    },
+    {
+      "name": "Cefoperazone Sodium for Injection 1000mg",
+      "slug": "cefoperazone-sodium-for-injection-1000mg",
+      "category": "Human catalog (source listing)",
+      "source": "https://rklifecare.com/product/cefoperazone-sodium-for-injection-1000mg",
+      "image": "",
+      "categoryKey": "human",
+      "strength": "1000mg",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "review": "Source listing and detail URL verified; approved label, species and composition require review."
+    },
+    {
+      "name": "Cefepime Hydrochloride and Tazobactam Sodium for Injection 1125mg",
+      "slug": "cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "category": "Human catalog (source listing)",
+      "source": "https://rklifecare.com/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "image": "",
+      "categoryKey": "human",
+      "strength": "1125mg",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "review": "Source listing and detail URL verified; approved label, species and composition require review."
+    },
+    {
+      "name": "Cefepime Hydrochloride and Tazobactam Sodium for Injection 281.25mg",
+      "slug": "cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "category": "Human catalog (source listing)",
+      "source": "https://rklifecare.com/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "image": "",
+      "categoryKey": "human",
+      "strength": "281.25mg",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "review": "Source listing and detail URL verified; approved label, species and composition require review."
+    },
+    {
+      "name": "Cefepime Hydrochloride and Sulbactam Sodium For Injection USP 1500mg",
+      "slug": "cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "category": "Human catalog (source listing)",
+      "source": "https://rklifecare.com/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "image": "",
+      "categoryKey": "human",
+      "strength": "1500mg",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "review": "Source listing and detail URL verified; approved label, species and composition require review."
+    },
+    {
+      "name": "Cefazolin for Injection 500mg",
+      "slug": "cefazolin-for-injection-500mg",
+      "category": "Human catalog (source listing)",
+      "source": "https://rklifecare.com/product/cefazolin-for-injection-500mg",
+      "image": "",
+      "categoryKey": "human",
+      "strength": "500mg",
+      "sourceCategory": "https://rklifecare.com/human-dry-injection",
+      "review": "Source listing and detail URL verified; approved label, species and composition require review."
+    },
+    {
+      "name": "Cefpirome Sulphate & Sulbacatam for injection 750mg",
+      "slug": "cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "category": "Veterinary catalog (source listing)",
+      "categoryKey": "veterinary",
+      "source": "https://rklifecare.com/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "strength": "750mg",
+      "image": "",
+      "review": "Source spelling preserved; approved label, species and composition require review."
+    },
+    {
+      "name": "Ceftriaxone Sodium for Injection 4000mg",
+      "slug": "ceftriaxone-sodium-for-injection-4000mg",
+      "category": "Veterinary catalog (source listing)",
+      "categoryKey": "veterinary",
+      "source": "https://rklifecare.com/product/ceftriaxone-sodium-for-injection-4000mg",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "strength": "4000mg",
+      "image": "",
+      "review": "Source spelling preserved; approved label, species and composition require review."
+    },
+    {
+      "name": "Ceftriaxone Sodium for Injection 3000mg",
+      "slug": "ceftriaxone-sodium-for-injection-3000mg",
+      "category": "Veterinary catalog (source listing)",
+      "categoryKey": "veterinary",
+      "source": "https://rklifecare.com/product/ceftriaxone-sodium-for-injection-3000mg",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "strength": "3000mg",
+      "image": "",
+      "review": "Source spelling preserved; approved label, species and composition require review."
+    },
+    {
+      "name": "Ceftriaxone Sodium for Injection 1000mg",
+      "slug": "ceftriaxone-sodium-for-injection-1000mg",
+      "category": "Veterinary catalog (source listing)",
+      "categoryKey": "veterinary",
+      "source": "https://rklifecare.com/product/ceftriaxone-sodium-for-injection-1000mg",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "strength": "1000mg",
+      "image": "",
+      "review": "Source spelling preserved; approved label, species and composition require review."
+    },
+    {
+      "name": "Ceftriaxone Sodium and Tazobactam Sodium for Injection 2252mg",
+      "slug": "ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "category": "Veterinary catalog (source listing)",
+      "categoryKey": "veterinary",
+      "source": "https://rklifecare.com/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "strength": "2252mg",
+      "image": "",
+      "review": "Source spelling preserved; approved label, species and composition require review."
+    },
+    {
+      "name": "Ceftriaxone Sodium and Tazobactam Sodium for Injection 1125mg",
+      "slug": "ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "category": "Veterinary catalog (source listing)",
+      "categoryKey": "veterinary",
+      "source": "https://rklifecare.com/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "strength": "1125mg",
+      "image": "",
+      "review": "Source spelling preserved; approved label, species and composition require review."
+    },
+    {
+      "name": "Ceftriaxone Sodium and Tazobactam Sodium for Injection 562.5mg",
+      "slug": "ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "category": "Veterinary catalog (source listing)",
+      "categoryKey": "veterinary",
+      "source": "https://rklifecare.com/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "strength": "562.5mg",
+      "image": "",
+      "review": "Source spelling preserved; approved label, species and composition require review."
+    },
+    {
+      "name": "Ceftiofur Sodium For Injection 1000mg",
+      "slug": "ceftiofur-sodium-for-injection-1000mg",
+      "category": "Veterinary catalog (source listing)",
+      "categoryKey": "veterinary",
+      "source": "https://rklifecare.com/product/ceftiofur-sodium-for-injection-1000mg",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "strength": "1000mg",
+      "image": "",
+      "review": "Source spelling preserved; approved label, species and composition require review."
+    },
+    {
+      "name": "Ceftazidime Pentahydrate for injection 2000mg",
+      "slug": "ceftazidime-pentahydrate-for-injection-2000mg",
+      "category": "Veterinary catalog (source listing)",
+      "categoryKey": "veterinary",
+      "source": "https://rklifecare.com/product/ceftazidime-pentahydrate-for-injection-2000mg",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "strength": "2000mg",
+      "image": "",
+      "review": "Source spelling preserved; approved label, species and composition require review."
+    },
+    {
+      "name": "Ceftazidime Pentahydrate and Tazobacatam for injection 1125mg",
+      "slug": "ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "category": "Veterinary catalog (source listing)",
+      "categoryKey": "veterinary",
+      "source": "https://rklifecare.com/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "strength": "1125mg",
+      "image": "",
+      "review": "Source spelling preserved; approved label, species and composition require review."
+    },
+    {
+      "name": "Cefpirome Sulphate and Sulbacatam for injection 1500mg",
+      "slug": "cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "category": "Veterinary catalog (source listing)",
+      "categoryKey": "veterinary",
+      "source": "https://rklifecare.com/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "strength": "1500mg",
+      "image": "",
+      "review": "Source spelling preserved; approved label, species and composition require review."
+    },
+    {
+      "name": "Cefotaxime Sodium & sulbactam for injection 1500mg",
+      "slug": "cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "category": "Veterinary catalog (source listing)",
+      "categoryKey": "veterinary",
+      "source": "https://rklifecare.com/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "strength": "1500mg",
+      "image": "",
+      "review": "Source spelling preserved; approved label, species and composition require review."
+    },
+    {
+      "name": "Cefoperazone Sodium and Sulbactam Sodium for Injection 3000mg",
+      "slug": "cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "category": "Veterinary catalog (source listing)",
+      "categoryKey": "veterinary",
+      "source": "https://rklifecare.com/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "strength": "3000mg",
+      "image": "",
+      "review": "Source spelling preserved; approved label, species and composition require review."
+    },
+    {
+      "name": "Cefoperazone Sodium and Sulbactam Sodium for Injection 1500mg",
+      "slug": "cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "category": "Veterinary catalog (source listing)",
+      "categoryKey": "veterinary",
+      "source": "https://rklifecare.com/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "strength": "1500mg",
+      "image": "",
+      "review": "Source spelling preserved; approved label, species and composition require review."
+    },
+    {
+      "name": "Cefazolin for Injection l000mg",
+      "slug": "cefazolin-for-injection-l000mg",
+      "category": "Veterinary catalog (source listing)",
+      "categoryKey": "veterinary",
+      "source": "https://rklifecare.com/product/cefazolin-for-injection-l000mg",
+      "sourceCategory": "https://rklifecare.com/veterinary-dry-injections",
+      "strength": "",
+      "image": "",
+      "review": "Source spelling preserved; approved label, species and composition require review."
+    }
+  ],
+  "certificates": [
+    {
+      "name": "G.L.P Certificate",
+      "url": "https://rklifecare.com/uploads/modules/certifications-accreditation/competitors.jpg",
+      "note": "Published by Haryana Food and Drug Administration, State Drugs Controller; issued 5 June 2025 for three years. Current status not independently verified."
+    },
+    {
+      "name": "G.M.P Certificate",
+      "url": "https://rklifecare.com/uploads/modules/certifications-accreditation/competitor-gmp-rk-certificate.jpg",
+      "note": "Published by Haryana Food and Drug Administration, State Drugs Controller; issued 5 June 2025 for three years. Current status not independently verified."
+    },
+    {
+      "name": "Pharmexcil registration (published copy)",
+      "url": "https://rklifecare.com/uploads/modules/certifications-accreditation/pharmaexil-certificate.jpg",
+      "note": "Published registration RCMC/PHARMEXCIL/01577/2025-2026, issued 17 June 2025, expired 31 March 2026. Current membership not verified."
+    },
+    {
+      "name": "ISO 9001",
+      "url": "https://rklifecare.com/uploads/modules/certifications-accreditation/certified-company-1.png",
+      "note": "Graphic published on original certificate page; not evidence of current certification or membership."
+    },
+    {
+      "name": "GMP",
+      "url": "https://rklifecare.com/uploads/modules/certifications-accreditation/manufacturing.png",
+      "note": "Graphic published on original certificate page; not evidence of current certification or membership."
+    },
+    {
+      "name": "GLP",
+      "url": "https://rklifecare.com/uploads/modules/certifications-accreditation/laborary.png",
+      "note": "Graphic published on original certificate page; not evidence of current certification or membership."
+    },
+    {
+      "name": "Pharmexcil",
+      "url": "https://rklifecare.com/uploads/modules/certifications-accreditation/pharmexili.png",
+      "note": "Graphic published on original certificate page; not evidence of current certification or membership."
+    },
+    {
+      "name": "Federation of Indian Export Organisations",
+      "url": "https://rklifecare.com/uploads/modules/certifications-accreditation/federation-of-indian-export-organisations.png",
+      "note": "Graphic published on original certificate page; not evidence of current certification or membership."
+    },
+    {
+      "name": "WHO and GMP",
+      "url": "https://rklifecare.com/uploads/modules/certifications-accreditation/who-gmp-certified.png",
+      "note": "Graphic published on original certificate page; not evidence of current certification or membership."
+    }
+  ],
+  "faqs": [
+    [
+      "What does RK Life Care manufacture?",
+      "Dry powder injectables for human and veterinary use."
+    ],
+    [
+      "Do you offer private-label or contract manufacturing?",
+      "Yes. Contact our team to discuss batch sizes, branding and requirements."
+    ],
+    [
+      "Can you help with export documentation?",
+      "The company website describes dossier preparation, stability data and technical documentation support."
+    ],
+    [
+      "Where is the manufacturing facility?",
+      "Yakubpur, Jhajjar, Haryana, India. The corporate office is in Rohini, New Delhi."
+    ],
+    [
+      "How can I contact RK Life Care for manufacturing enquiries?",
+      "Contact info@rklifecare.com or call +91 98911 66686 / +91 98112 25580."
+    ]
+  ],
+  "articles": [
+    "Importance of injectable manufacturer in healthcare",
+    "Cefoperazone Sodium and Sulbactam Dry Injection Uses Dosage and Manufacturing Process",
+    "Role of Research and development Innovation in the Pharmaceutical Manufacturing Industry",
+    "Pharmaceutical Export and Global Supply",
+    "Quality Management of Dry Injection Pharmaceutical Company",
+    "Dry Injection Manufacturing Process"
+  ],
+  "office": "2/215, Maharaja Aggarsain Commercial Complex, LSC - 7 Sector 9, Rohini, Behind Ahinsa Vihar Society, New Delhi -110085 (INDIA)",
+  "factory": "Reliance Modern Industrial Area (MET), Plot No.-11, Street No.-7, Sector-7B, Yakubpur, Jhajjar, Haryana-124103, NCR Delhi, INDIA",
+  "phone": "+91 98911 66686",
+  "phone2": "+91 98112 25580",
+  "email": "info@rklifecare.com",
+  "facilityImage": "https://rklifecare.com/uploads/media/why-choose-us.jpeg",
+  "blogs": [
+    {
+      "title": "Leading Dry Injection Manufacturer & Exporter",
+      "slug": "leading-dry-injection-manufacturer-and-exporter",
+      "date": "2026-09-03",
+      "author": "Nikita Pathak",
+      "category": "Company",
+      "summary": "The article describes the company’s human and veterinary dry injectable portfolio, research and development focus, manufacturing infrastructure and domestic and international partnership goals.",
+      "source": "https://rklifecare.com/blog/leading-dry-injection-manufacturer-and-exporter",
+      "status": "INCOMPLETE"
+    },
+    {
+      "title": "Ensuring Sterility and Quality Assurance in Sterile Powder Vial Filling",
+      "slug": "ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+      "date": "2026-09-02",
+      "author": "Nikita Pathak",
+      "category": "Quality",
+      "summary": "The article discusses cleanroom barriers, pressure differentials, aseptic process simulations, container closure integrity and in-process controls. These are industry topics, not a verified inventory of company equipment.",
+      "source": "https://rklifecare.com/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+      "status": "INCOMPLETE"
+    },
+    {
+      "title": "Third-Party Pharma Manufacturing vs. Contract Manufacturing: Which is Right for Your Brand?",
+      "slug": "third-party-pharma-manufacturing-vs-contract-manufacturing",
+      "date": "2026-09-02",
+      "author": "Nikita Pathak",
+      "category": "Partnerships",
+      "summary": "The article compares established manufacturer formulations with customized contract production, including product ownership, investment, technical collaboration and time to market.",
+      "source": "https://rklifecare.com/blog/third-party-pharma-manufacturing-vs-contract-manufacturing",
+      "status": "INCOMPLETE"
+    },
+    {
+      "title": "The Role of Lyophilization in Modern Sterile Injectables",
+      "slug": "the-role-of-lyophilization-in-modern-sterile-injectables",
+      "date": "2026-09-02",
+      "author": "Nikita Pathak",
+      "category": "Manufacturing",
+      "summary": "The article explains freeze-drying as a way to remove moisture from temperature-sensitive formulations, and discusses stability, sterile environments and process monitoring.",
+      "source": "https://rklifecare.com/blog/the-role-of-lyophilization-in-modern-sterile-injectables",
+      "status": "INCOMPLETE"
+    },
+    {
+      "title": "Human & Veterinary Dry Injection Manufacturing Solutions",
+      "slug": "human-veterinary-dry-injection-manufacturing-solutions",
+      "date": "2026-08-21",
+      "author": "Nikita Pathak",
+      "category": "Manufacturing",
+      "summary": "The article outlines human and veterinary injectable manufacturing, formulation development, quality control, packaging and regulatory documentation support.",
+      "source": "https://rklifecare.com/blog/human-veterinary-dry-injection-manufacturing-solutions",
+      "status": "INCOMPLETE"
+    },
+    {
+      "title": "Veterinary Vaccines vs Veterinary Dry Injections: What’s the Difference?",
+      "slug": "veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+      "date": "2026-08-05",
+      "author": "Nikita Pathak",
+      "category": "Veterinary",
+      "summary": "The article compares the purpose, composition, production and storage of vaccines and dry injectable medicines. Product-specific storage and use must follow approved veterinary labeling.",
+      "source": "https://rklifecare.com/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+      "status": "INCOMPLETE"
+    },
+    {
+      "title": "Common Antibiotics Available as Dry Injections",
+      "slug": "common-antibiotics-available-as-dry-injections",
+      "date": "2026-08-04",
+      "author": "Nikita Pathak",
+      "category": "Products",
+      "summary": "The article surveys several antibiotic classes supplied in dry injectable form and discusses formulation stability. The examples are not a verified RK Life Care product list.",
+      "source": "https://rklifecare.com/blog/common-antibiotics-available-as-dry-injections",
+      "status": "INCOMPLETE"
+    },
+    {
+      "title": "Lyophilization Process Explained: How Freeze-Dried Injections Are Manufactured",
+      "slug": "lyophilization-process-freeze-dried-injection-manufacturing",
+      "date": "2026-08-03",
+      "author": "Nikita Pathak",
+      "category": "Manufacturing",
+      "summary": "The article introduces formulation preparation, sterile filling, freezing and drying as stages of lyophilization, and discusses quality control and storage advantages.",
+      "source": "https://rklifecare.com/blog/lyophilization-process-freeze-dried-injection-manufacturing",
+      "status": "INCOMPLETE"
+    },
+    {
+      "title": "Dry Injection vs Liquid Injection: Key Differences Every Buyer Should Know",
+      "slug": "dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+      "date": "2026-07-23",
+      "author": "Nikita Pathak",
+      "category": "Products",
+      "summary": "The article compares dry and liquid injectables across stability, preparation, storage, cost and transport. Requirements vary by formulation and approved product labeling.",
+      "source": "https://rklifecare.com/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+      "status": "INCOMPLETE"
+    }
+  ],
+  "companyFacts": {
+    "incorporationDate": "2020-06-12",
+    "source": "https://rklifecare.com/uploads/modules/certifications-accreditation/pharmaexil-certificate.jpg",
+    "note": "Date as shown on published registration copy; not independently verified."
+  }
+}

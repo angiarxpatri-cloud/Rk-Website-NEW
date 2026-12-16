@@ -1,0 +1,36 @@
+/contact-us 320 True
+/contact-us 375 True
+/contact-us 390 True
+/contact-us 768 True
+/contact-us 1024 True
+/contact-us 1440 True
+/contact-us 1920 True
+/contact-us 2560 True
+/business-enquiry 320 True
+/business-enquiry 375 True
+/business-enquiry 390 True
+/business-enquiry 768 True
+/business-enquiry 1024 True
+/business-enquiry 1440 True
+/business-enquiry 1920 True
+/business-enquiry 2560 True
+/request-a-quote 320 True
+/request-a-quote 375 True
+/request-a-quote 390 True
+/request-a-quote 768 True
+/request-a-quote 1024 True
+/request-a-quote 1440 True
+/request-a-quote 1920 True
+/request-a-quote 2560 True
+Official primary tel link True
+Official secondary tel link True
+Official email link True
+Two address searches True
+General enquiry hides quantity True
+Manufacturing displays quantity True
+Dedicated RFQ default True
+Consent is required True
+No initial confirmation True
+Offline quotation review True
+Offline no fake success True
+RESULT 24 24 11 11 errors []

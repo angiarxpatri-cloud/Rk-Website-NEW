@@ -1,0 +1,10 @@
+375 True
+390 True
+768 True
+1024 True
+1440 True
+1920 True
+2560 True
+facility-mobile.mp4 {'ok': True, 'paused': True, 'width': 640, 'height': 360, 'duration': 28.25}
+facility-hero.mp4 {'ok': True, 'paused': True, 'width': 1280, 'height': 720, 'duration': 28.25}
+facility-story.mp4 {'ok': True, 'paused': True, 'width': 1920, 'height': 1080, 'duration': 28.266}

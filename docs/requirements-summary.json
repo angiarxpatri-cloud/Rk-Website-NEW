@@ -1,0 +1,23 @@
+{
+  "groups": 307,
+  "by_prompt": {
+    "1": 20,
+    "2": 13,
+    "3": 18,
+    "4": 35,
+    "5": 31,
+    "6": 30,
+    "7": 33,
+    "8": 41,
+    "9": 45,
+    "10": 41
+  },
+  "group_status_counts": {
+    "PARTIALLY IMPLEMENTED": 288,
+    "MISSING": 3,
+    "CONFIGURATION REQUIRED": 3,
+    "FAILED": 6,
+    "APPROVAL REQUIRED": 7
+  },
+  "note": "Grouped requirements, not atomic feature counts. No group is fully runtime verified. V2 headings reconstructed from conversation."
+}

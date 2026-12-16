@@ -1,0 +1,34 @@
+{
+  "checks": [
+    {
+      "name": "Reduced-motion poster first",
+      "passed": true
+    },
+    {
+      "name": "Manual play decodes video",
+      "passed": true
+    },
+    {
+      "name": "Pause button",
+      "passed": true
+    },
+    {
+      "name": "Resume button",
+      "passed": true
+    },
+    {
+      "name": "Mobile dialog suspends video",
+      "passed": true
+    },
+    {
+      "name": "Dialog close resumes permitted video",
+      "passed": true
+    },
+    {
+      "name": "Out-of-viewport suspension",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "scope": "Actual offline preview media adapter and native Chromium video; live React effects unverified"
+}

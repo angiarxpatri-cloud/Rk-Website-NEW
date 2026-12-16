@@ -1,0 +1,29 @@
+{
+  "scope": "Offline source-derived admin layout fixture. Login and real MongoDB data deliberately unavailable.",
+  "checks": {
+    "shell_320": true,
+    "table_320": true,
+    "drawer_320": true,
+    "close_320": true,
+    "login_320": true,
+    "shell_390": true,
+    "table_390": true,
+    "drawer_390": true,
+    "close_390": true,
+    "login_390": true,
+    "shell_768": true,
+    "table_768": true,
+    "drawer_768": true,
+    "close_768": true,
+    "login_768": true,
+    "shell_820": true,
+    "table_820": true,
+    "drawer_820": true,
+    "close_820": true,
+    "login_820": true,
+    "shell_1024": true,
+    "table_1024": true,
+    "login_1024": true
+  },
+  "errors": []
+}

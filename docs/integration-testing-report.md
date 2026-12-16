@@ -1,0 +1,11 @@
+# Backend integration testing report — V5
+- `npm test`: 38 passed, 0 failed (26 pre-existing tests + 12 new pure logic/source-policy checks). No DB connections or external delivery in these tests.
+- `npm run check:syntax` with installed global TypeScript module: 58 TS/TSX parsed, zero syntax errors. `node --check` on new .mjs modules/scripts/tests passed.
+- `node scripts/cms-seed.mjs`: dry-run 92 records (34 products, 9 blog summaries, 9 certificate references, 21 nav entries, 5 services, 4 manufacturing, 5 FAQs, 2 categories, 3 singleton settings/homepage/SEO); no Mongo write.
+- Original content/site.json SHA-256 unchanged: 11d34866a4dd643685a75af01028e91ccadbb9a8395c259a3151c87945dd3ebc.
+- `npm install --ignore-scripts --fetch-retries=0 --fetch-timeout=8000`: timed out; no node_modules installed. npm registry resolution unavailable during inspection. No package lock generated.
+- `npm run typecheck`: FAIL (exit 2), missing Next/React/dependency types; semantic checking not established, further source issues may remain.
+- `npm run build`: FAIL (exit 127), next executable missing.
+- `npm run lint`: FAIL (missing lint script; no ESLint configuration).
+- `RK_ENV=test MONGODB_DB=rklifecare_test MONGODB_TEST_URI=mongodb://127.0.0.1:27017 node --test tests/integration/mongo.test.mjs`: FAIL (mongodb package missing before connection), no DB operations. Added integration test for unique idempotency and competing atomic claims; run on actual isolated test DB.
+- Browser/UI, live 3D/GSAP, API E2E, security penetration, quote PDF render, SMTP verification, restore drills and performance measurements: NOT TESTED. No production changes; no external messages.

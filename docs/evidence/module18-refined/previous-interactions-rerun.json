@@ -1,0 +1,70 @@
+{
+  "scope": "Offline preview adapter in Chromium with touch emulation; no physical device or live React/MongoDB",
+  "checks": [
+    {
+      "name": "Mobile headline precedes film",
+      "passed": true
+    },
+    {
+      "name": "Mobile poster first without reduced motion",
+      "passed": true
+    },
+    {
+      "name": "Mobile menu opens",
+      "passed": true
+    },
+    {
+      "name": "Menu switches to search",
+      "passed": true
+    },
+    {
+      "name": "Search published results",
+      "passed": true
+    },
+    {
+      "name": "Search closes and restores focus",
+      "passed": true
+    },
+    {
+      "name": "Product search filters",
+      "passed": true
+    },
+    {
+      "name": "Clear search restores results",
+      "passed": true
+    },
+    {
+      "name": "Strength drawer visible",
+      "passed": true
+    },
+    {
+      "name": "Landscape filter remains accessible",
+      "passed": true
+    },
+    {
+      "name": "Orientation preserves form text",
+      "passed": true
+    },
+    {
+      "name": "No fake submission confirmation",
+      "passed": true
+    },
+    {
+      "name": "Actual mobile derivative muted inline playback",
+      "passed": true
+    },
+    {
+      "name": "Pause native video",
+      "passed": true
+    },
+    {
+      "name": "Original film player uses native controls and unmuted audio setting",
+      "passed": true
+    },
+    {
+      "name": "Film closes",
+      "passed": true
+    }
+  ],
+  "pageErrors": []
+}

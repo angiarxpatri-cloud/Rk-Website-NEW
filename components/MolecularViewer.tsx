@@ -1,0 +1,2 @@
+'use client';import dynamic from 'next/dynamic';import SceneFrame from './SceneFrame';
+const MolecularScene=dynamic(()=>import('./MolecularScene'),{ssr:false});export default function MolecularViewer({textFallback=false}:{textFallback?:boolean}={}){return <SceneFrame kind="molecule" preset={textFallback?'about':'molecule'} textFallback={textFallback}>{props=><MolecularScene {...props}/>}</SceneFrame>}

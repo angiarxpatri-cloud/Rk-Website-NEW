@@ -1,0 +1,7 @@
+Reduced-motion poster first True
+Manual play decodes video True
+Pause button True
+Resume button True
+Mobile dialog suspends video True
+Dialog close resumes permitted video True
+Out-of-viewport suspension True

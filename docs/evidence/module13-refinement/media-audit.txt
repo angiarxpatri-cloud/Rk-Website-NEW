@@ -1,0 +1,37 @@
+{
+  "snapshotRouteCount": 71,
+  "imageFiles": 79,
+  "aiFiles": 15,
+  "aiFamilies": {
+    "/images/ai-generated/posters/homepage-video-cover.webp": [
+      [
+        "/",
+        "facility-hero"
+      ]
+    ],
+    "/images/ai-generated/hero/hero-pharma-3d.webp": [
+      [
+        "/",
+        "scientific-campaign"
+      ]
+    ],
+    "/images/ai-generated/products/human-pharmaceuticals.webp": [
+      [
+        "/",
+        "portfolio"
+      ]
+    ],
+    "/images/ai-generated/posters/corporate-film-poster.webp": [
+      [
+        "/",
+        "corporate-film"
+      ]
+    ]
+  },
+  "aiPlacementViolations": [],
+  "retiredPathReferences": [],
+  "retiredHashMatches": [],
+  "retiredHashesTracked": 39,
+  "missingLocalSnapshotReferences": [],
+  "missingLiteralSourceReferences": []
+}

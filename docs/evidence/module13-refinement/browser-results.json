@@ -1,0 +1,92 @@
+{
+  "checks": [
+    {
+      "scope": "directory offline adapter",
+      "width": 320,
+      "hidden_on_search": true,
+      "selection_visible": true,
+      "hidden_on_empty_filter": true,
+      "passed": true
+    },
+    {
+      "scope": "directory offline adapter",
+      "width": 375,
+      "hidden_on_search": true,
+      "selection_visible": true,
+      "hidden_on_empty_filter": true,
+      "passed": true
+    },
+    {
+      "scope": "directory offline adapter",
+      "width": 390,
+      "hidden_on_search": true,
+      "selection_visible": true,
+      "hidden_on_empty_filter": true,
+      "passed": true
+    },
+    {
+      "scope": "directory offline adapter",
+      "width": 768,
+      "hidden_on_search": true,
+      "selection_visible": true,
+      "hidden_on_empty_filter": true,
+      "passed": true
+    },
+    {
+      "scope": "directory offline adapter",
+      "width": 1024,
+      "hidden_on_search": true,
+      "selection_visible": true,
+      "hidden_on_empty_filter": true,
+      "passed": true
+    },
+    {
+      "scope": "directory offline adapter",
+      "width": 1440,
+      "hidden_on_search": true,
+      "selection_visible": true,
+      "hidden_on_empty_filter": true,
+      "passed": true
+    },
+    {
+      "scope": "directory offline adapter",
+      "width": 1920,
+      "hidden_on_search": true,
+      "selection_visible": true,
+      "hidden_on_empty_filter": true,
+      "passed": true
+    },
+    {
+      "scope": "directory offline adapter",
+      "width": 2560,
+      "hidden_on_search": true,
+      "selection_visible": true,
+      "hidden_on_empty_filter": true,
+      "passed": true
+    },
+    {
+      "scope": "offline admin draft coordinate preview",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "scope": "offline admin draft coordinate preview",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "scope": "private pending coordinate source fixture, not public market data",
+      "style": {
+        "left": 71.4469,
+        "top": 34.1034
+      },
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "webgl": {
+    "webgl1": false,
+    "webgl2": false
+  },
+  "scope": "Offline source fixtures, JS preview adapter; no hydrated React, actual CMS or R3F execution"
+}

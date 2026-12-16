@@ -1,0 +1,14 @@
+
+> rk-life-care@2.0.0-module12 media:validate
+> node scripts/module02-media-validate.mjs
+
+{
+  "registered": 79,
+  "generatedFamilies": 4,
+  "retiredFingerprints": 39,
+  "reservedFingerprints": 19,
+  "legacyReusedFamilies": 4,
+  "perceptualReviewCandidates": [],
+  "errors": [],
+  "scope": "Local files and last static snapshot only; no live CMS or dynamic state verification"
+}

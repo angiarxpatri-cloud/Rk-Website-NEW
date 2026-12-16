@@ -1,0 +1,26 @@
+{
+  "scope": "Chromium offline source snapshot; actual MP4 playback, not React/Next runtime",
+  "checks": {
+    "desktop_muted_autoplay": true,
+    "master_not_loaded_on_open": true,
+    "pause": true,
+    "resume": true,
+    "loop": true,
+    "offscreen_pause": true,
+    "film_master_unmuted_controls": true,
+    "background_paused_while_film": true,
+    "fullscreen_api": true,
+    "escape_closes_and_releases": true,
+    "mobile_silent_360p": true,
+    "reduced_motion_no_video_download": true,
+    "reduced_motion_explicit_play": true,
+    "authentic_gallery_dialog": true,
+    "gallery_next": true,
+    "gallery_close": true
+  },
+  "routes": 68,
+  "layouts": 172,
+  "passed": 172,
+  "failed": [],
+  "page_errors": []
+}

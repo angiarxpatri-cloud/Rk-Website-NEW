@@ -1,0 +1,5 @@
+'use client';
+import {Environment,Lightformer} from '@react-three/drei';
+import type {SceneQuality} from './SceneFrame';
+const moods={bright:{key:'#ffffff',fill:'#d7e5e0',rim:'#effff6',power:2.1},dark:{key:'#e5ffed',fill:'#7aa38d',rim:'#bbdfca',power:2.6},corporate:{key:'#fff9ec',fill:'#c7dfd1',rim:'#f1f8ff',power:2},industrial:{key:'#eaf0ff',fill:'#9caba5',rim:'#ffffff',power:2.7},exhibition:{key:'#fff6e9',fill:'#b7d9cb',rim:'#f9fffc',power:2.25}};
+export default function SceneLighting({quality,mood='exhibition'}:{quality:SceneQuality;mood?:keyof typeof moods}){const p=moods[mood];return <><ambientLight intensity={.48}/><directionalLight position={[3,5,4]} intensity={p.power} color={p.key}/><directionalLight position={[-4,1,-2]} intensity={1.1} color={p.fill}/><Environment resolution={quality.environment} frames={1}><Lightformer intensity={4} position={[3,1,2]} scale={[1.2,5]} color={p.key}/><Lightformer intensity={2.8} position={[-3,1,1]} scale={[.8,4]} color={p.fill}/><Lightformer intensity={2.2} position={[0,4,0]} scale={[4,2]} rotation={[Math.PI/2,0,0]}/><Lightformer intensity={2} position={[0,-1,-4]} scale={[3,4]} color={p.rim}/></Environment></>}

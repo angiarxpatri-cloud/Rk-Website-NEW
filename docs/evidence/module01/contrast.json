@@ -1,0 +1,27 @@
+[
+  {
+    "foreground": "FFFFFF",
+    "background": "075B16",
+    "ratio": 8.34
+  },
+  {
+    "foreground": "14241C",
+    "background": "FFFFFF",
+    "ratio": 16.17
+  },
+  {
+    "foreground": "465E50",
+    "background": "F8FAF5",
+    "ratio": 6.71
+  },
+  {
+    "foreground": "DDEFE3",
+    "background": "102D23",
+    "ratio": 12.33
+  },
+  {
+    "foreground": "176B35",
+    "background": "FFFFFF",
+    "ratio": 6.58
+  }
+]

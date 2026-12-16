@@ -1,0 +1,8 @@
+375 {'width': 375, 'scrollWidth': 375, 'documentHeight': 17040, 'sections': 17, 'brokenImages': [], 'h1': 1, 'headingOverflow': [], 'missingAnchors': [], 'passed': True}
+390 {'width': 390, 'scrollWidth': 390, 'documentHeight': 16965, 'sections': 17, 'brokenImages': [], 'h1': 1, 'headingOverflow': [], 'missingAnchors': [], 'passed': True}
+768 {'width': 768, 'scrollWidth': 768, 'documentHeight': 13024, 'sections': 17, 'brokenImages': [], 'h1': 1, 'headingOverflow': [], 'missingAnchors': [], 'passed': True}
+1024 {'width': 1024, 'scrollWidth': 1024, 'documentHeight': 13860, 'sections': 17, 'brokenImages': [], 'h1': 1, 'headingOverflow': [], 'missingAnchors': [], 'passed': True}
+1440 {'width': 1440, 'scrollWidth': 1440, 'documentHeight': 16366, 'sections': 17, 'brokenImages': [], 'h1': 1, 'headingOverflow': [], 'missingAnchors': [], 'passed': True}
+1920 {'width': 1920, 'scrollWidth': 1920, 'documentHeight': 16825, 'sections': 17, 'brokenImages': [], 'h1': 1, 'headingOverflow': [], 'missingAnchors': [], 'passed': True}
+2560 {'width': 2560, 'scrollWidth': 2560, 'documentHeight': 16825, 'sections': 17, 'brokenImages': [], 'h1': 1, 'headingOverflow': [], 'missingAnchors': [], 'passed': True}
+RESULT 7 7 5 5 errors []

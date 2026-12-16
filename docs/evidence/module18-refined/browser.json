@@ -1,0 +1,150 @@
+{
+  "scope": "Offline preview adapter, Chromium touch emulation; not live React or physical hardware",
+  "checks": [
+    {
+      "name": "Native modal open",
+      "passed": true
+    },
+    {
+      "name": "Mobile inline sort and strength hidden",
+      "passed": true
+    },
+    {
+      "name": "Draft changes do not alter results before apply",
+      "passed": true
+    },
+    {
+      "name": "Escape discards draft and restores trigger focus",
+      "passed": true
+    },
+    {
+      "name": "Reopen resets unapplied choices",
+      "passed": true
+    },
+    {
+      "name": "Apply updates shared results, search and count",
+      "passed": true
+    },
+    {
+      "name": "Desktop controls stay synchronized",
+      "passed": true
+    },
+    {
+      "name": "Category clears incompatible strength",
+      "passed": true
+    },
+    {
+      "name": "Reset draft retains current results until apply",
+      "passed": true
+    },
+    {
+      "name": "Apply reset preserves search",
+      "passed": true
+    },
+    {
+      "name": "Drawer contained 320x568",
+      "passed": true
+    },
+    {
+      "name": "Apply and Close accessible 320x568",
+      "passed": true
+    },
+    {
+      "name": "Drawer contained 360x740",
+      "passed": true
+    },
+    {
+      "name": "Apply and Close accessible 360x740",
+      "passed": true
+    },
+    {
+      "name": "Drawer contained 390x844",
+      "passed": true
+    },
+    {
+      "name": "Apply and Close accessible 390x844",
+      "passed": true
+    },
+    {
+      "name": "Drawer contained 430x932",
+      "passed": true
+    },
+    {
+      "name": "Apply and Close accessible 430x932",
+      "passed": true
+    },
+    {
+      "name": "Drawer contained 600x960",
+      "passed": true
+    },
+    {
+      "name": "Apply and Close accessible 600x960",
+      "passed": true
+    },
+    {
+      "name": "Drawer contained 768x1024",
+      "passed": true
+    },
+    {
+      "name": "Apply and Close accessible 768x1024",
+      "passed": true
+    },
+    {
+      "name": "Drawer contained 834x1194",
+      "passed": true
+    },
+    {
+      "name": "Apply and Close accessible 834x1194",
+      "passed": true
+    },
+    {
+      "name": "Drawer contained 844x390",
+      "passed": true
+    },
+    {
+      "name": "Apply and Close accessible 844x390",
+      "passed": true
+    },
+    {
+      "name": "Drawer contained 1024x768",
+      "passed": true
+    },
+    {
+      "name": "Apply and Close accessible 1024x768",
+      "passed": true
+    },
+    {
+      "name": "Drawer contained 1366x768",
+      "passed": true
+    },
+    {
+      "name": "Apply and Close accessible 1366x768",
+      "passed": true
+    },
+    {
+      "name": "Drawer contained 1440x900",
+      "passed": true
+    },
+    {
+      "name": "Apply and Close accessible 1440x900",
+      "passed": true
+    },
+    {
+      "name": "Drawer contained 3840x2160",
+      "passed": true
+    },
+    {
+      "name": "Apply and Close accessible 3840x2160",
+      "passed": true
+    },
+    {
+      "name": "Desktop inline controls remain available",
+      "passed": true
+    },
+    {
+      "name": "No page errors",
+      "passed": true
+    }
+  ],
+  "pageErrors": []
+}

@@ -1,0 +1,61 @@
+{
+  "downloaded": 0,
+  "sources": [
+    {
+      "url": "https://rklifecare.com/uploads/modules/certifications-accreditation/competitors.jpg",
+      "category": "certifications",
+      "status": "REQUIRES REVIEW"
+    },
+    {
+      "url": "https://rklifecare.com/uploads/modules/certifications-accreditation/competitor-gmp-rk-certificate.jpg",
+      "category": "certifications",
+      "status": "REQUIRES REVIEW"
+    },
+    {
+      "url": "https://rklifecare.com/uploads/modules/certifications-accreditation/pharmaexil-certificate.jpg",
+      "category": "certifications",
+      "status": "REQUIRES REVIEW"
+    },
+    {
+      "url": "https://rklifecare.com/uploads/modules/certifications-accreditation/certified-company-1.png",
+      "category": "certifications",
+      "status": "REQUIRES REVIEW"
+    },
+    {
+      "url": "https://rklifecare.com/uploads/modules/certifications-accreditation/manufacturing.png",
+      "category": "certifications",
+      "status": "REQUIRES REVIEW"
+    },
+    {
+      "url": "https://rklifecare.com/uploads/modules/certifications-accreditation/laborary.png",
+      "category": "certifications",
+      "status": "REQUIRES REVIEW"
+    },
+    {
+      "url": "https://rklifecare.com/uploads/modules/certifications-accreditation/pharmexili.png",
+      "category": "certifications",
+      "status": "REQUIRES REVIEW"
+    },
+    {
+      "url": "https://rklifecare.com/uploads/modules/certifications-accreditation/federation-of-indian-export-organisations.png",
+      "category": "certifications",
+      "status": "REQUIRES REVIEW"
+    },
+    {
+      "url": "https://rklifecare.com/uploads/modules/certifications-accreditation/who-gmp-certified.png",
+      "category": "certifications",
+      "status": "REQUIRES REVIEW"
+    },
+    {
+      "url": "https://rklifecare.com/uploads/media/why-choose-us.jpeg",
+      "category": "facility",
+      "status": "INCOMPLETE"
+    },
+    {
+      "url": "https://rklifecare.com/uploads/product-listings/212-ceftriaxone-sodium-for-injection-500mgg-compressed.jpg",
+      "category": "products",
+      "status": "REQUIRES REVIEW",
+      "reason": "filename names Ceftriaxone, listing names Cefuroxime; quarantined"
+    }
+  ]
+}

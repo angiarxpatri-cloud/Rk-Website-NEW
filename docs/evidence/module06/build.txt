@@ -1,0 +1,6 @@
+
+> rk-life-care@2.0.0-module06 build
+> next build
+
+sh: 1: next: not found
+exit=127

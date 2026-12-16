@@ -1,0 +1,55 @@
+{'ua': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/144.0.0.0 Safari/537.36', 'webgl2': False, 'webgl1': False, 'cores': 5}
+/ 375 True
+/ 390 True
+/ 768 True
+/ 1024 True
+/ 1440 True
+/ 1920 True
+/ 2560 True
+/about-us 375 True
+/about-us 390 True
+/about-us 768 True
+/about-us 1024 True
+/about-us 1440 True
+/about-us 1920 True
+/about-us 2560 True
+/products 375 True
+/products 390 True
+/products 768 True
+/products 1024 True
+/products 1440 True
+/products 1920 True
+/products 2560 True
+/manufacturing 375 True
+/manufacturing 390 True
+/manufacturing 768 True
+/manufacturing 1024 True
+/manufacturing 1440 True
+/manufacturing 1920 True
+/manufacturing 2560 True
+/services 375 True
+/services 390 True
+/services 768 True
+/services 1024 True
+/services 1440 True
+/services 1920 True
+/services 2560 True
+/quality-assurance 375 True
+/quality-assurance 390 True
+/quality-assurance 768 True
+/quality-assurance 1024 True
+/quality-assurance 1440 True
+/quality-assurance 1920 True
+/quality-assurance 2560 True
+/product/cefuroxime-sodium-for-injection-500mg 375 True
+/product/cefuroxime-sodium-for-injection-500mg 390 True
+/product/cefuroxime-sodium-for-injection-500mg 768 True
+/product/cefuroxime-sodium-for-injection-500mg 1024 True
+/product/cefuroxime-sodium-for-injection-500mg 1440 True
+/product/cefuroxime-sodium-for-injection-500mg 1920 True
+/product/cefuroxime-sodium-for-injection-500mg 2560 True
+All selected route layouts have no horizontal overflow True
+All 8 scene presets appear in source fixtures True
+Reduced motion stays static True
+WebGL unavailable keeps visible fallback True
+RESULT 49 49 4 4 errors []

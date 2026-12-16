@@ -1,0 +1,401 @@
+{
+  "layouts": [
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/services",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/services",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/services",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/services",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/services",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/services",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/third-party-pharma-manufacturing-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/third-party-pharma-manufacturing-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/third-party-pharma-manufacturing-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/third-party-pharma-manufacturing-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/third-party-pharma-manufacturing-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/third-party-pharma-manufacturing-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/private-label-pharmaceutical-manufacturing-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/private-label-pharmaceutical-manufacturing-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/private-label-pharmaceutical-manufacturing-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/private-label-pharmaceutical-manufacturing-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/private-label-pharmaceutical-manufacturing-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/private-label-pharmaceutical-manufacturing-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/pharma-contract-manufacturing-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/pharma-contract-manufacturing-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/pharma-contract-manufacturing-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/pharma-contract-manufacturing-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/pharma-contract-manufacturing-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/pharma-contract-manufacturing-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/pharma-exports-from-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/pharma-exports-from-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/pharma-exports-from-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/pharma-exports-from-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/pharma-exports-from-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/pharma-exports-from-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/pcd-pharma-franchise-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/pcd-pharma-franchise-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/pcd-pharma-franchise-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/pcd-pharma-franchise-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/pcd-pharma-franchise-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "broken": 0,
+      "missingAlt": 0,
+      "route": "/pcd-pharma-franchise-in-india",
+      "omittedRemoteOrUnembedded": [],
+      "pass": true
+    }
+  ],
+  "pageErrors": [],
+  "videos": [
+    {
+      "file": "facility-story.mp4",
+      "passed": false,
+      "reason": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:40647/videos/facility-story.mp4\nCall log:\n  - navigating to \"http://127.0.0.1:40647/videos/facility-story.mp4\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "file": "facility-hero.mp4",
+      "passed": false,
+      "reason": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:40647/videos/facility-hero.mp4\nCall log:\n  - navigating to \"http://127.0.0.1:40647/videos/facility-hero.mp4\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "file": "facility-mobile.mp4",
+      "passed": false,
+      "reason": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:40647/videos/facility-mobile.mp4\nCall log:\n  - navigating to \"http://127.0.0.1:40647/videos/facility-mobile.mp4\", waiting until \"domcontentloaded\"\n"
+    }
+  ],
+  "scope": "Static source layouts and direct MP4 decode only, not running Next.js"
+}

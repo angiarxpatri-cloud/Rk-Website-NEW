@@ -1,0 +1,7 @@
+# Module 12 animation accessibility
+
+Tested in Chromium offline fixtures: OS reduced motion cancels menu animations and hides the route accent, CMS off cancels CSS entrance and hides accent, CMS light shortens timing, mobile menu closes and restores trigger focus, search remains usable and restores focus, catalog reduced motion leaves cards visible, CTA bounds stationary on hover, final counters have separate accessible text and original font sizing. All 17 fixture interaction checks passed in final pass. No page errors detected in that fixture. Widths tested 320, 375, 390, 768, 1024, 1440, 1920 and 2560.
+
+Source rules: no blocked content, finite non-blocking optional motion, scoped cleanup, native anchors, no mandatory animation, no CSS infinite floating, safe motion mode enumeration, no globally replaced cursor, no invented counts. Existing separate video and 3D user controls retained. Three native Chromium video elements played and paused successfully (original unmuted, background derivatives muted). SHA-256 matches uploaded master and full FFmpeg decode passes.
+
+Not verified: real hydrated focus behavior across Next route/history transitions, live reduced-motion preference change cleanup in GSAP/Lenis/R3F, physical mobile, actual screen-reader announcements, full keyboard/contrast audit, WCAG 2.2 AA certification, complete authenticated admin UX. Do not claim compliance or production readiness from offline tests.

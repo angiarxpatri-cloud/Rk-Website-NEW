@@ -1,0 +1,39 @@
+/mnt/data/m12/rk-lifecare-2-module11/scripts/module02-media-audit.py:73: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  width,height=im.size;g=im.convert('L').resize((9,8),Image.Resampling.LANCZOS);pix=list(g.getdata());ph=sum((pix[y*9+x]>pix[y*9+x+1])<<(y*8+x) for y in range(8) for x in range(8))
+{
+  "snapshotRouteCount": 70,
+  "imageFiles": 79,
+  "aiFiles": 15,
+  "aiFamilies": {
+    "/images/ai-generated/posters/homepage-video-cover.webp": [
+      [
+        "/",
+        "facility-hero"
+      ]
+    ],
+    "/images/ai-generated/hero/hero-pharma-3d.webp": [
+      [
+        "/",
+        "scientific-campaign"
+      ]
+    ],
+    "/images/ai-generated/products/human-pharmaceuticals.webp": [
+      [
+        "/",
+        "portfolio"
+      ]
+    ],
+    "/images/ai-generated/posters/corporate-film-poster.webp": [
+      [
+        "/",
+        "corporate-film"
+      ]
+    ]
+  },
+  "aiPlacementViolations": [],
+  "retiredPathReferences": [],
+  "retiredHashMatches": [],
+  "retiredHashesTracked": 39,
+  "missingLocalSnapshotReferences": [],
+  "missingLiteralSourceReferences": []
+}

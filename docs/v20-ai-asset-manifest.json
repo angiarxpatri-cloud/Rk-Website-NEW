@@ -1,0 +1,132 @@
+[
+  {
+    "file": "/images/ai-generated/hero/hero-pharma-3d-480.webp",
+    "classification": "AI-generated conceptual imagery",
+    "source": "a_high_quality_photorealistic_cgi_pharmaceutical_a.png",
+    "width": 480,
+    "height": 270,
+    "bytes": 18614,
+    "alt": "Unbranded glass vial and abstract molecular composition",
+    "usage": "Homepage scientific campaign"
+  },
+  {
+    "file": "/images/ai-generated/hero/hero-pharma-3d-768.webp",
+    "classification": "AI-generated conceptual imagery",
+    "source": "a_high_quality_photorealistic_cgi_pharmaceutical_a.png",
+    "width": 768,
+    "height": 432,
+    "bytes": 33816,
+    "alt": "Unbranded glass vial and abstract molecular composition",
+    "usage": "Homepage scientific campaign"
+  },
+  {
+    "file": "/images/ai-generated/hero/hero-pharma-3d-960.webp",
+    "classification": "AI-generated conceptual imagery",
+    "source": "a_high_quality_photorealistic_cgi_pharmaceutical_a.png",
+    "width": 960,
+    "height": 540,
+    "bytes": 44558,
+    "alt": "Unbranded glass vial and abstract molecular composition",
+    "usage": "Homepage scientific campaign"
+  },
+  {
+    "file": "/images/ai-generated/hero/hero-pharma-3d.webp",
+    "classification": "AI-generated conceptual imagery",
+    "source": "a_high_quality_photorealistic_cgi_pharmaceutical_a.png",
+    "width": 1672,
+    "height": 941,
+    "bytes": 103424,
+    "alt": "Unbranded glass vial and abstract molecular composition",
+    "usage": "Homepage scientific campaign"
+  },
+  {
+    "file": "/images/ai-generated/products/human-pharmaceuticals-480.webp",
+    "classification": "AI-generated conceptual imagery",
+    "source": "a_highly_detailed_cinematic_close_up_pharmaceutic.png",
+    "width": 480,
+    "height": 270,
+    "bytes": 21606,
+    "alt": "Unbranded glass injection containers in a conceptual scientific setting",
+    "usage": "Product category imagery, generic product fallback"
+  },
+  {
+    "file": "/images/ai-generated/products/human-pharmaceuticals-768.webp",
+    "classification": "AI-generated conceptual imagery",
+    "source": "a_highly_detailed_cinematic_close_up_pharmaceutic.png",
+    "width": 768,
+    "height": 432,
+    "bytes": 40528,
+    "alt": "Unbranded glass injection containers in a conceptual scientific setting",
+    "usage": "Product category imagery, generic product fallback"
+  },
+  {
+    "file": "/images/ai-generated/products/human-pharmaceuticals-960.webp",
+    "classification": "AI-generated conceptual imagery",
+    "source": "a_highly_detailed_cinematic_close_up_pharmaceutic.png",
+    "width": 960,
+    "height": 540,
+    "bytes": 53906,
+    "alt": "Unbranded glass injection containers in a conceptual scientific setting",
+    "usage": "Product category imagery, generic product fallback"
+  },
+  {
+    "file": "/images/ai-generated/products/human-pharmaceuticals.webp",
+    "classification": "AI-generated conceptual imagery",
+    "source": "a_highly_detailed_cinematic_close_up_pharmaceutic.png",
+    "width": 1672,
+    "height": 941,
+    "bytes": 130292,
+    "alt": "Unbranded glass injection containers in a conceptual scientific setting",
+    "usage": "Product category imagery, generic product fallback"
+  },
+  {
+    "file": "/images/ai-generated/posters/corporate-film-poster-480.webp",
+    "classification": "AI-generated conceptual imagery",
+    "source": "a_highly_detailed_cinematic_photorealistic_pharm.png",
+    "width": 480,
+    "height": 270,
+    "bytes": 25938,
+    "alt": "Conceptual pharmaceutical glassware film cover, not facility photography",
+    "usage": "Background video fallback and user-initiated film poster"
+  },
+  {
+    "file": "/images/ai-generated/posters/corporate-film-poster-768.webp",
+    "classification": "AI-generated conceptual imagery",
+    "source": "a_highly_detailed_cinematic_photorealistic_pharm.png",
+    "width": 768,
+    "height": 432,
+    "bytes": 48902,
+    "alt": "Conceptual pharmaceutical glassware film cover, not facility photography",
+    "usage": "Background video fallback and user-initiated film poster"
+  },
+  {
+    "file": "/images/ai-generated/posters/corporate-film-poster-960.webp",
+    "classification": "AI-generated conceptual imagery",
+    "source": "a_highly_detailed_cinematic_photorealistic_pharm.png",
+    "width": 960,
+    "height": 540,
+    "bytes": 65986,
+    "alt": "Conceptual pharmaceutical glassware film cover, not facility photography",
+    "usage": "Background video fallback and user-initiated film poster"
+  },
+  {
+    "file": "/images/ai-generated/posters/corporate-film-poster.webp",
+    "classification": "AI-generated conceptual imagery",
+    "source": "a_highly_detailed_cinematic_photorealistic_pharm.png",
+    "width": 1672,
+    "height": 941,
+    "bytes": 159978,
+    "alt": "Conceptual pharmaceutical glassware film cover, not facility photography",
+    "usage": "Background video fallback and user-initiated film poster"
+  },
+  {
+    "file": "/images/ai-generated/hero/hero-pharma-3d-mobile.webp",
+    "classification": "AI-generated conceptual imagery; cropped derivative",
+    "source": "a_high_quality_photorealistic_cgi_pharmaceutical_a.png",
+    "width": 768,
+    "height": 768,
+    "bytes": 56468,
+    "alt": "Unbranded glass vial and abstract molecular composition",
+    "usage": "Mobile scientific campaign"
+  }
+]

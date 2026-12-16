@@ -1,0 +1,2 @@
+import {db,close} from '../src/cms/db.mjs';import {validateRuntime,storagePath} from '../src/backend/config.mjs';import {access} from 'node:fs/promises';
+try{validateRuntime();const d=await db();await d.command({ping:1});console.log('Database ping: PASS');if(process.env.CMS_MEDIA_DIR){await access(storagePath(process.env.CMS_MEDIA_DIR));console.log('Private storage exists: PASS')}console.log('No messages sent; no records changed.')}catch{console.error('Configuration or health check failed. Review the deployment guide.');process.exitCode=1}finally{await close().catch(()=>{})}

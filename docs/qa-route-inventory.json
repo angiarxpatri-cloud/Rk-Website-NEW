@@ -1,0 +1,562 @@
+[
+  {
+    "route": "/",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/about-us",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/manufacturing",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/services",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/products",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/certificate",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/blog",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/contact-us",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/our-locations",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/site-map",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/privacy-policy",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/terms-and-conditions",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/infrastructure",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/search",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/human-dry-injection",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/veterinary-dry-injections",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/third-party-pharma-manufacturing-in-india",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/private-label-pharmaceutical-manufacturing-in-india",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/pharma-contract-manufacturing-in-india",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/pharma-exports-from-india",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/pcd-pharma-franchise-in-india",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/dry-injection-manufacturing",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/generic-product-manufacturing",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/injection-manufacturer-in-india",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/veterinary-injection-manufacturing",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/cefuroxime-sodium-for-injection-500mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/cefuroxime-sodium-for-injection-250mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/cefuroxime-sodium-for-injection-1500mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/cefuroxime-sodium-for-injection-1000mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/ceftriaxone-sodium-for-injection-125mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/ceftiofur-sodium-for-injection-500mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/ceftazidime-pentahydrate-for-injection-1000mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/cefotaxime-sodium-for-injection-1000mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/cefotaxime-sodium-for-injection-500mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/cefoperazone-sodium-for-injection-1000mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/cefazolin-for-injection-500mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/ceftriaxone-sodium-for-injection-4000mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/ceftriaxone-sodium-for-injection-3000mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/ceftriaxone-sodium-for-injection-1000mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/ceftiofur-sodium-for-injection-1000mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/ceftazidime-pentahydrate-for-injection-2000mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/product/cefazolin-for-injection-l000mg",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/blog/leading-dry-injection-manufacturer-and-exporter",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/blog/third-party-pharma-manufacturing-vs-contract-manufacturing",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/blog/the-role-of-lyophilization-in-modern-sterile-injectables",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/blog/human-veterinary-dry-injection-manufacturing-solutions",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/blog/common-antibiotics-available-as-dry-injections",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/blog/lyophilization-process-freeze-dried-injection-manufacturing",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+    "kind": "public",
+    "status": "SOURCE INVENTORY ONLY"
+  },
+  {
+    "route": "/admin/login",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/dashboard",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/products",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/product-categories",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/services",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/manufacturing",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/pages",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/homepage",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/blogs",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/certifications",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/faqs",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/testimonials",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/gallery",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/careers",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/global-presence",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/navigation",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/seo",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/settings",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/enquiries",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/quotes",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/media",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/users",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/roles",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/audit-logs",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/backups",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/notifications",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/health",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin/profile",
+    "kind": "admin",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/api/admin/[...action]",
+    "kind": "API handler pattern",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/api/admin/export/[module]",
+    "kind": "API handler pattern",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/api/admin/inbox",
+    "kind": "API handler pattern",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/api/admin/media/[id]",
+    "kind": "API handler pattern",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/api/admin/media",
+    "kind": "API handler pattern",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/api/admin/quotation/[id]",
+    "kind": "API handler pattern",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/api/enquiry",
+    "kind": "API handler pattern",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/api/health",
+    "kind": "API handler pattern",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/api/media/[id]",
+    "kind": "API handler pattern",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/api/ready",
+    "kind": "API handler pattern",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/admin",
+    "kind": "admin redirect",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/robots.txt",
+    "kind": "metadata",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/sitemap.xml",
+    "kind": "metadata",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/careers",
+    "kind": "conditional public",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/gallery",
+    "kind": "conditional public",
+    "status": "NOT TESTED"
+  },
+  {
+    "route": "/<unknown>",
+    "kind": "404 behavior",
+    "status": "NOT TESTED"
+  }
+]

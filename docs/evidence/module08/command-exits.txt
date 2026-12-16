@@ -1,0 +1,9 @@
+lint:127
+typecheck:2
+build:127
+backend:integration:9
+test:e2e:1
+seo:inventory:0
+npm ci:1
+npm audit:1
+npm ping:1

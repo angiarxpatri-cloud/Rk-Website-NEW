@@ -1,0 +1,20 @@
+$ node scripts/cms-seed.mjs
+{
+  "dryRun": true,
+  "records": 92,
+  "counts": {
+    "products": 34,
+    "blogs": 9,
+    "services": 5,
+    "manufacturing": 4,
+    "certifications": 9,
+    "faqs": 5,
+    "product-categories": 2,
+    "settings": 1,
+    "homepage": 1,
+    "navigation": 21,
+    "seo": 1
+  }
+}
+
+exit=0

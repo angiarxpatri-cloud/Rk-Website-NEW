@@ -1,0 +1,5 @@
+
+> rk-life-care@2.0.0-module16 lint
+> eslint app components src content instrumentation.ts --ext .ts,.tsx,.mjs
+
+sh: 1: eslint: not found

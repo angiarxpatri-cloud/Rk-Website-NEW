@@ -1,0 +1,5 @@
+
+> rk-life-care@2.0.0-module02 media:cms-review
+> node --env-file=.env.local scripts/module02-cms-media-review.mjs
+
+node: .env.local: not found

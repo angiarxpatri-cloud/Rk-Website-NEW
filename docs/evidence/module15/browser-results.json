@@ -1,0 +1,324 @@
+{
+  "layouts": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "headings": 1,
+      "broken": 0,
+      "route": "/news",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "headings": 1,
+      "broken": 0,
+      "route": "/news",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "broken": 0,
+      "route": "/news",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "broken": 0,
+      "route": "/news",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "headings": 1,
+      "broken": 0,
+      "route": "/news",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "broken": 0,
+      "route": "/news",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "headings": 1,
+      "broken": 0,
+      "route": "/news",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "headings": 1,
+      "broken": 0,
+      "route": "/news",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog/category/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog/category/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog/category/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog/category/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog/category/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog/category/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog/category/manufacturing",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "headings": 1,
+      "broken": 0,
+      "route": "/blog/category/manufacturing",
+      "passed": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "Six records on first page",
+      "passed": true
+    },
+    {
+      "name": "Three on second page",
+      "passed": true
+    },
+    {
+      "name": "Debounced search",
+      "passed": true
+    },
+    {
+      "name": "All-term empty result",
+      "passed": true
+    },
+    {
+      "name": "Clear filters",
+      "passed": true
+    },
+    {
+      "name": "Topic filter",
+      "passed": true
+    },
+    {
+      "name": "Oldest ordering",
+      "passed": true
+    },
+    {
+      "name": "Topic route preselected",
+      "passed": true
+    },
+    {
+      "name": "No fictional news",
+      "passed": true
+    },
+    {
+      "name": "Source summary clearly labeled",
+      "passed": true
+    },
+    {
+      "name": "Canonical share URL",
+      "passed": true
+    },
+    {
+      "name": "WhatsApp actual link",
+      "passed": true
+    },
+    {
+      "name": "Original article link",
+      "passed": true
+    },
+    {
+      "name": "No nonexistent headings",
+      "passed": true
+    },
+    {
+      "name": "Reading progress reaches end",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "scope": "Offline source JSX/CSS and explicit preview adapter; no hydrated Next.js/CMS"
+}

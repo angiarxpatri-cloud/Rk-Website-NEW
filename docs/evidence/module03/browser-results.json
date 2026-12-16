@@ -1,0 +1,830 @@
+{
+  "layouts": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "navScroll": 292,
+      "navWidth": 292,
+      "navBounds": [
+        [
+          14,
+          186.796875
+        ],
+        [
+          213,
+          306
+        ]
+      ],
+      "logoRatio": 5.811350499211771,
+      "logoDecoded": true,
+      "headerHeight": 62,
+      "quoteVisible": false,
+      "menuVisible": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "navScroll": 347,
+      "navWidth": 347,
+      "navBounds": [
+        [
+          14,
+          216.5
+        ],
+        [
+          268,
+          361
+        ]
+      ],
+      "logoRatio": 5.811659192825112,
+      "logoDecoded": true,
+      "headerHeight": 62,
+      "quoteVisible": false,
+      "menuVisible": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "navScroll": 362,
+      "navWidth": 362,
+      "navBounds": [
+        [
+          14,
+          219
+        ],
+        [
+          283,
+          376
+        ]
+      ],
+      "logoRatio": 5.810451727192206,
+      "logoDecoded": true,
+      "headerHeight": 62,
+      "quoteVisible": false,
+      "menuVisible": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 430,
+      "scrollWidth": 430,
+      "navScroll": 402,
+      "navWidth": 402,
+      "navBounds": [
+        [
+          14,
+          219
+        ],
+        [
+          323,
+          416
+        ]
+      ],
+      "logoRatio": 5.810451727192206,
+      "logoDecoded": true,
+      "headerHeight": 62,
+      "quoteVisible": false,
+      "menuVisible": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "navScroll": 704,
+      "navWidth": 704,
+      "navBounds": [
+        [
+          32,
+          277
+        ],
+        [
+          497.109375,
+          736
+        ]
+      ],
+      "logoRatio": 5.8117123795404,
+      "logoDecoded": true,
+      "headerHeight": 82,
+      "quoteVisible": true,
+      "menuVisible": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "navScroll": 960,
+      "navWidth": 960,
+      "navBounds": [
+        [
+          32,
+          277
+        ],
+        [
+          753.109375,
+          992
+        ]
+      ],
+      "logoRatio": 5.8117123795404,
+      "logoDecoded": true,
+      "headerHeight": 82,
+      "quoteVisible": true,
+      "menuVisible": true,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 1280,
+      "scrollWidth": 1280,
+      "navScroll": 1190,
+      "navWidth": 1190,
+      "navBounds": [
+        [
+          44.796875,
+          262.390625
+        ],
+        [
+          382.421875,
+          935.296875
+        ],
+        [
+          1055.328125,
+          1235.1875
+        ]
+      ],
+      "logoRatio": 5.811580882352941,
+      "logoDecoded": true,
+      "headerHeight": 82,
+      "quoteVisible": true,
+      "menuVisible": false,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "navScroll": 1340,
+      "navWidth": 1340,
+      "navBounds": [
+        [
+          50,
+          294.796875
+        ],
+        [
+          472.1875,
+          1032.75
+        ],
+        [
+          1210.140625,
+          1390
+        ]
+      ],
+      "logoRatio": 5.810581583198708,
+      "logoDecoded": true,
+      "headerHeight": 82,
+      "quoteVisible": true,
+      "menuVisible": false,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "navScroll": 1430,
+      "navWidth": 1430,
+      "navBounds": [
+        [
+          245,
+          503
+        ],
+        [
+          714.34375,
+          1283.8125
+        ],
+        [
+          1495.140625,
+          1675
+        ]
+      ],
+      "logoRatio": 5.811522319725296,
+      "logoDecoded": true,
+      "headerHeight": 82,
+      "quoteVisible": true,
+      "menuVisible": false,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "navScroll": 1430,
+      "navWidth": 1430,
+      "navBounds": [
+        [
+          565,
+          823
+        ],
+        [
+          1034.34375,
+          1603.8125
+        ],
+        [
+          1815.140625,
+          1995
+        ]
+      ],
+      "logoRatio": 5.811522319725296,
+      "logoDecoded": true,
+      "headerHeight": 82,
+      "quoteVisible": true,
+      "menuVisible": false,
+      "route": "/",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "navScroll": 292,
+      "navWidth": 292,
+      "navBounds": [
+        [
+          14,
+          186.796875
+        ],
+        [
+          213,
+          306
+        ]
+      ],
+      "logoRatio": 5.811350499211771,
+      "logoDecoded": true,
+      "headerHeight": 62,
+      "quoteVisible": false,
+      "menuVisible": true,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "navScroll": 347,
+      "navWidth": 347,
+      "navBounds": [
+        [
+          14,
+          216.5
+        ],
+        [
+          268,
+          361
+        ]
+      ],
+      "logoRatio": 5.811659192825112,
+      "logoDecoded": true,
+      "headerHeight": 62,
+      "quoteVisible": false,
+      "menuVisible": true,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "navScroll": 362,
+      "navWidth": 362,
+      "navBounds": [
+        [
+          14,
+          219
+        ],
+        [
+          283,
+          376
+        ]
+      ],
+      "logoRatio": 5.810451727192206,
+      "logoDecoded": true,
+      "headerHeight": 62,
+      "quoteVisible": false,
+      "menuVisible": true,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 430,
+      "scrollWidth": 430,
+      "navScroll": 402,
+      "navWidth": 402,
+      "navBounds": [
+        [
+          14,
+          219
+        ],
+        [
+          323,
+          416
+        ]
+      ],
+      "logoRatio": 5.810451727192206,
+      "logoDecoded": true,
+      "headerHeight": 62,
+      "quoteVisible": false,
+      "menuVisible": true,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "navScroll": 704,
+      "navWidth": 704,
+      "navBounds": [
+        [
+          32,
+          277
+        ],
+        [
+          497.109375,
+          736
+        ]
+      ],
+      "logoRatio": 5.8117123795404,
+      "logoDecoded": true,
+      "headerHeight": 82,
+      "quoteVisible": true,
+      "menuVisible": true,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "navScroll": 960,
+      "navWidth": 960,
+      "navBounds": [
+        [
+          32,
+          277
+        ],
+        [
+          753.109375,
+          992
+        ]
+      ],
+      "logoRatio": 5.8117123795404,
+      "logoDecoded": true,
+      "headerHeight": 82,
+      "quoteVisible": true,
+      "menuVisible": true,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 1280,
+      "scrollWidth": 1280,
+      "navScroll": 1190,
+      "navWidth": 1190,
+      "navBounds": [
+        [
+          44.796875,
+          262.390625
+        ],
+        [
+          382.421875,
+          935.296875
+        ],
+        [
+          1055.328125,
+          1235.1875
+        ]
+      ],
+      "logoRatio": 5.812186978297162,
+      "logoDecoded": true,
+      "headerHeight": 82,
+      "quoteVisible": true,
+      "menuVisible": false,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "navScroll": 1340,
+      "navWidth": 1340,
+      "navBounds": [
+        [
+          50,
+          294.796875
+        ],
+        [
+          472.1875,
+          1032.75
+        ],
+        [
+          1210.140625,
+          1390
+        ]
+      ],
+      "logoRatio": 5.811201780415431,
+      "logoDecoded": true,
+      "headerHeight": 82,
+      "quoteVisible": true,
+      "menuVisible": false,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "navScroll": 1430,
+      "navWidth": 1430,
+      "navBounds": [
+        [
+          245,
+          503
+        ],
+        [
+          714.34375,
+          1283.8125
+        ],
+        [
+          1495.140625,
+          1675
+        ]
+      ],
+      "logoRatio": 5.8117123795404,
+      "logoDecoded": true,
+      "headerHeight": 82,
+      "quoteVisible": true,
+      "menuVisible": false,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "navScroll": 1430,
+      "navWidth": 1430,
+      "navBounds": [
+        [
+          565,
+          823
+        ],
+        [
+          1034.34375,
+          1603.8125
+        ],
+        [
+          1815.140625,
+          1995
+        ]
+      ],
+      "logoRatio": 5.8117123795404,
+      "logoDecoded": true,
+      "headerHeight": 82,
+      "quoteVisible": true,
+      "menuVisible": false,
+      "route": "/products",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "navScroll": 292,
+      "navWidth": 292,
+      "navBounds": [
+        [
+          14,
+          186.796875
+        ],
+        [
+          213,
+          306
+        ]
+      ],
+      "logoRatio": 5.811350499211771,
+      "logoDecoded": true,
+      "headerHeight": 62,
+      "quoteVisible": false,
+      "menuVisible": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "navScroll": 347,
+      "navWidth": 347,
+      "navBounds": [
+        [
+          14,
+          216.5
+        ],
+        [
+          268,
+          361
+        ]
+      ],
+      "logoRatio": 5.811659192825112,
+      "logoDecoded": true,
+      "headerHeight": 62,
+      "quoteVisible": false,
+      "menuVisible": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "navScroll": 362,
+      "navWidth": 362,
+      "navBounds": [
+        [
+          14,
+          219
+        ],
+        [
+          283,
+          376
+        ]
+      ],
+      "logoRatio": 5.810451727192206,
+      "logoDecoded": true,
+      "headerHeight": 62,
+      "quoteVisible": false,
+      "menuVisible": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 430,
+      "scrollWidth": 430,
+      "navScroll": 402,
+      "navWidth": 402,
+      "navBounds": [
+        [
+          14,
+          219
+        ],
+        [
+          323,
+          416
+        ]
+      ],
+      "logoRatio": 5.810451727192206,
+      "logoDecoded": true,
+      "headerHeight": 62,
+      "quoteVisible": false,
+      "menuVisible": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "navScroll": 704,
+      "navWidth": 704,
+      "navBounds": [
+        [
+          32,
+          277
+        ],
+        [
+          497.109375,
+          736
+        ]
+      ],
+      "logoRatio": 5.8117123795404,
+      "logoDecoded": true,
+      "headerHeight": 82,
+      "quoteVisible": true,
+      "menuVisible": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "navScroll": 960,
+      "navWidth": 960,
+      "navBounds": [
+        [
+          32,
+          277
+        ],
+        [
+          753.109375,
+          992
+        ]
+      ],
+      "logoRatio": 5.8117123795404,
+      "logoDecoded": true,
+      "headerHeight": 82,
+      "quoteVisible": true,
+      "menuVisible": true,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1280,
+      "scrollWidth": 1280,
+      "navScroll": 1190,
+      "navWidth": 1190,
+      "navBounds": [
+        [
+          44.796875,
+          262.390625
+        ],
+        [
+          382.421875,
+          935.296875
+        ],
+        [
+          1055.328125,
+          1235.1875
+        ]
+      ],
+      "logoRatio": 5.812186978297162,
+      "logoDecoded": true,
+      "headerHeight": 82,
+      "quoteVisible": true,
+      "menuVisible": false,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "navScroll": 1340,
+      "navWidth": 1340,
+      "navBounds": [
+        [
+          50,
+          294.796875
+        ],
+        [
+          472.1875,
+          1032.75
+        ],
+        [
+          1210.140625,
+          1390
+        ]
+      ],
+      "logoRatio": 5.811201780415431,
+      "logoDecoded": true,
+      "headerHeight": 82,
+      "quoteVisible": true,
+      "menuVisible": false,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "navScroll": 1430,
+      "navWidth": 1430,
+      "navBounds": [
+        [
+          245,
+          503
+        ],
+        [
+          714.34375,
+          1283.8125
+        ],
+        [
+          1495.140625,
+          1675
+        ]
+      ],
+      "logoRatio": 5.8117123795404,
+      "logoDecoded": true,
+      "headerHeight": 82,
+      "quoteVisible": true,
+      "menuVisible": false,
+      "route": "/contact-us",
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "navScroll": 1430,
+      "navWidth": 1430,
+      "navBounds": [
+        [
+          565,
+          823
+        ],
+        [
+          1034.34375,
+          1603.8125
+        ],
+        [
+          1815.140625,
+          1995
+        ]
+      ],
+      "logoRatio": 5.8117123795404,
+      "logoDecoded": true,
+      "headerHeight": 82,
+      "quoteVisible": true,
+      "menuVisible": false,
+      "route": "/contact-us",
+      "passed": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "Desktop mega menu opens",
+      "passed": true
+    },
+    {
+      "name": "No unrelated menu image",
+      "passed": true
+    },
+    {
+      "name": "Preview changes on hover",
+      "passed": true
+    },
+    {
+      "name": "Preview changes on keyboard focus",
+      "passed": true
+    },
+    {
+      "name": "Editorial heading white on forest",
+      "passed": true
+    },
+    {
+      "name": "Desktop Escape restores focus",
+      "passed": true
+    },
+    {
+      "name": "Sticky scrolled state",
+      "passed": true
+    },
+    {
+      "name": "Product detail parent active",
+      "passed": true
+    },
+    {
+      "name": "Mobile native dialog open",
+      "passed": true
+    },
+    {
+      "name": "Background scroll lock",
+      "passed": true
+    },
+    {
+      "name": "Mobile product children expand",
+      "passed": true
+    },
+    {
+      "name": "Mobile focus restored",
+      "passed": true
+    },
+    {
+      "name": "Mobile Escape closes",
+      "passed": true
+    },
+    {
+      "name": "Orientation/width transition closes mobile menu",
+      "passed": true
+    },
+    {
+      "name": "Search overlay open",
+      "passed": true
+    },
+    {
+      "name": "Search finds published product",
+      "passed": true
+    },
+    {
+      "name": "Unmatched search shows empty state",
+      "passed": true
+    },
+    {
+      "name": "Search arrow key focuses result",
+      "passed": true
+    },
+    {
+      "name": "Search Escape closes",
+      "passed": true
+    },
+    {
+      "name": "Search focus restored",
+      "passed": true
+    },
+    {
+      "name": "Quote points to existing contact route",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "scope": "Static source JSX and real shared preview search/menu adapter; not live Next.js/GSAP/CMS"
+}

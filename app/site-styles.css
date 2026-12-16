@@ -1,0 +1,4 @@
+/* Single ordered stylesheet entry. Keep public and admin rules scoped. */
+@import "./globals.css";
+@import "./(public)/brand.css";
+@import "./admin/admin.css";

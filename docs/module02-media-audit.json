@@ -1,0 +1,107 @@
+{
+  "unregisteredGeneratedAssets": [],
+  "missingAssignedFamilies": [],
+  "snapshotRouteCount": 80,
+  "imageFiles": 79,
+  "aiFiles": 15,
+  "aiFamilies": {
+    "/images/ai-generated/posters/homepage-video-cover.webp": [
+      [
+        "/",
+        "facility-hero"
+      ]
+    ],
+    "/images/ai-generated/hero/hero-pharma-3d.webp": [
+      [
+        "/",
+        "scientific-campaign"
+      ]
+    ],
+    "/images/ai-generated/products/human-pharmaceuticals.webp": [
+      [
+        "/",
+        "portfolio"
+      ]
+    ],
+    "/images/ai-generated/posters/corporate-film-poster.webp": [
+      [
+        "/",
+        "corporate-film"
+      ]
+    ]
+  },
+  "aiPlacementViolations": [],
+  "exactDuplicateHashes": [],
+  "perceptualReviewCandidates": [],
+  "legacyReusedFamilies": [
+    {
+      "family": "/visuals/studio-glass.webp",
+      "placementCount": 2,
+      "placements": [
+        [
+          "/",
+          "science-study section"
+        ],
+        [
+          "/",
+          "scientific-visualization"
+        ]
+      ]
+    }
+  ],
+  "retiredPathReferences": [],
+  "retiredHashMatches": [],
+  "retiredHashesTracked": 39,
+  "missingLocalSnapshotReferences": [],
+  "missingLiteralSourceReferences": [],
+  "externalSnapshotReferences": [],
+  "unobservedAssets": [
+    "/vial.svg",
+    "/visuals/export-study-480.webp",
+    "/visuals/export-study-960.webp",
+    "/visuals/export-study.svg",
+    "/visuals/export-study.webp",
+    "/visuals/glass-detail-480.webp",
+    "/visuals/glass-detail-960.webp",
+    "/visuals/glass-detail.webp",
+    "/visuals/lab-detail-480.webp",
+    "/visuals/lab-detail-960.webp",
+    "/visuals/lab-detail.svg",
+    "/visuals/lab-detail.webp",
+    "/visuals/laboratory-480.webp",
+    "/visuals/laboratory-960.webp",
+    "/visuals/laboratory.webp",
+    "/visuals/molecular-study.svg",
+    "/visuals/optical-study.svg",
+    "/visuals/packaging-study-480.webp",
+    "/visuals/packaging-study-960.webp",
+    "/visuals/packaging-study.svg",
+    "/visuals/packaging-study.webp",
+    "/visuals/partnership-study-480.webp",
+    "/visuals/partnership-study-960.webp",
+    "/visuals/partnership-study.svg",
+    "/visuals/partnership-study.webp",
+    "/visuals/portfolio-480.webp",
+    "/visuals/portfolio-960.webp",
+    "/visuals/portfolio.webp",
+    "/visuals/precision-studio.svg",
+    "/visuals/sample-tray-480.webp",
+    "/visuals/sample-tray-960.webp",
+    "/visuals/sample-tray.svg",
+    "/visuals/sample-tray.webp",
+    "/visuals/signature-vials-480.webp",
+    "/visuals/signature-vials-960.webp",
+    "/visuals/signature-vials.svg",
+    "/visuals/signature-vials.webp",
+    "/visuals/veterinary-study.svg",
+    "/visuals/vials-480.webp",
+    "/visuals/vials-960.webp",
+    "/visuals/vials.webp"
+  ],
+  "lowResolutionMasters": [],
+  "limits": [
+    "Source snapshots omit remote original imagery and live database content; conditional menu and gallery states require runtime tests.",
+    "dHash is a review heuristic, not reliable crop detection.",
+    "Unknown CMS media IDs and re-encoded copies need authenticated audit; no DB records changed."
+  ]
+}

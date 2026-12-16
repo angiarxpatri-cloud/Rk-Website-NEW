@@ -1,0 +1,3 @@
+Registry curl: Could not resolve host registry.npmjs.org
+Original certificate host resolution timed out
+No package-lock.json in baseline; no install succeeded.

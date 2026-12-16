@@ -1,0 +1,22 @@
+{
+  "baseline_files": 551,
+  "missing_baseline_files": [],
+  "modified_baseline_before_documentation": [
+    "app/(public)/[...slug]/page.tsx",
+    "app/(public)/brand.css",
+    "app/(public)/page.tsx",
+    "components/FacilityHero.tsx",
+    "components/Globe.tsx",
+    "components/GlobeScene.tsx",
+    "components/SceneFrame.tsx",
+    "components/Vial.tsx",
+    "components/VialScene.tsx",
+    "package.json",
+    "scripts/design-snapshot.cjs",
+    "tests/v15-art.test.mjs"
+  ],
+  "protected_files_audited": 103,
+  "changed_protected_files": [],
+  "master_sha256": "d2a06b8ab3e5cd33558e31d4a529225111c6e469929f977f756c80b79bd6c9c3",
+  "uploaded_master_sha256": "d2a06b8ab3e5cd33558e31d4a529225111c6e469929f977f756c80b79bd6c9c3"
+}

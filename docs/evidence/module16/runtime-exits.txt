@@ -1,0 +1,6 @@
+lint exit 127
+typecheck exit 2
+build exit 127
+test:e2e exit 1
+backend:integration exit 9
+DNS exit 2

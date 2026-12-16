@@ -1,0 +1,83 @@
+/ 320 True
+/ 375 True
+/ 390 True
+/ 768 True
+/ 1024 True
+/ 1440 True
+/ 1920 True
+/ 2560 True
+/about-us 320 True
+/about-us 375 True
+/about-us 390 True
+/about-us 768 True
+/about-us 1024 True
+/about-us 1440 True
+/about-us 1920 True
+/about-us 2560 True
+/products 320 True
+/products 375 True
+/products 390 True
+/products 768 True
+/products 1024 True
+/products 1440 True
+/products 1920 True
+/products 2560 True
+/manufacturing 320 True
+/manufacturing 375 True
+/manufacturing 390 True
+/manufacturing 768 True
+/manufacturing 1024 True
+/manufacturing 1440 True
+/manufacturing 1920 True
+/manufacturing 2560 True
+/services 320 True
+/services 375 True
+/services 390 True
+/services 768 True
+/services 1024 True
+/services 1440 True
+/services 1920 True
+/services 2560 True
+/quality-assurance 320 True
+/quality-assurance 375 True
+/quality-assurance 390 True
+/quality-assurance 768 True
+/quality-assurance 1024 True
+/quality-assurance 1440 True
+/quality-assurance 1920 True
+/quality-assurance 2560 True
+/certificate 320 True
+/certificate 375 True
+/certificate 390 True
+/certificate 768 True
+/certificate 1024 True
+/certificate 1440 True
+/certificate 1920 True
+/certificate 2560 True
+/contact-us 320 True
+/contact-us 375 True
+/contact-us 390 True
+/contact-us 768 True
+/contact-us 1024 True
+/contact-us 1440 True
+/contact-us 1920 True
+/contact-us 2560 True
+Route accent finite and pointer transparent True
+Route accent settles True
+Desktop menu CSS entrance True
+Escape closes and restores focus True
+CTA hit target stationary True
+Counter accessible text copy and original size True
+OS reduced motion cancels menu animation True
+OS reduced motion hides route accent True
+CMS off cancels CSS entrance True
+CMS off hides route accent True
+CMS light shortens menu timing True
+Mobile dialog shorter timing True
+Mobile menu restores focus True
+Search works during motion True
+Search restores focus True
+Catalog finite CSS motion True
+Catalog reduced motion visible True
+PERF {'scope': 'Headless CSS fixture idle rAF sample only', 'ua': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/144.0.0.0 Safari/537.36', 'samples': 61, 'medianMs': 16.69999999999891, 'p95Ms': 16.700000000000728, 'maxMs': 16.80000000000109}
+RESULT 64 64 17 17 errors []

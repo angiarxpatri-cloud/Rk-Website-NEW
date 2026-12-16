@@ -17,7 +17,7 @@ for(const [name,width,height] of shots){
  await page.waitForTimeout(1200);
  await page.screenshot({path:`${dir}/home-full.png`,fullPage:true,animations:'disabled',timeout:60000});
  await page.screenshot({path:`${dir}/hero.png`,animations:'disabled',timeout:20000});
- for(const id of ['introduction','portfolio','capabilities','business-services','quality','corporate-film','global','partnership']){
+ for(const id of ['introduction','portfolio','capabilities','business-services','quality','corporate-film','global','published-record','partnership']){
   const el=page.locator(`#${id}`);
   if(await el.count()){
    await el.scrollIntoViewIfNeeded();

@@ -57,6 +57,9 @@ export default function CinematicShell(){
     const rail=root.querySelector<HTMLElement>('.manufacture-rail > span');
     const story=root.querySelector('.chapter-story');
     if(rail&&story)gsap.fromTo(rail,{scaleX:0},{scaleX:1,ease:'none',transformOrigin:'left center',scrollTrigger:{trigger:story,start:'top 75%',end:'bottom 55%',scrub:true}});
+    gsap.from('.intro-copy h2',{y:28,duration:.8,ease:'power2.out',immediateRender:false,scrollTrigger:{trigger:'.intro-copy',start:'top 82%',once:true}});
+    gsap.from('.portfolio-panel',{x:(i:number)=>i%2===0?-28:28,duration:.7,stagger:.08,ease:'power2.out',immediateRender:false,scrollTrigger:{trigger:'.portfolio-panels',start:'top 80%',once:true}});
+    gsap.from('.home-service-row',{y:16,duration:.55,stagger:.05,ease:'power2.out',immediateRender:false,scrollTrigger:{trigger:'.home-service-ledger',start:'top 78%',once:true}});
    }
   },root);
   let card:HTMLElement|null=null;

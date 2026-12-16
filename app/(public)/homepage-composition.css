@@ -1,0 +1,48 @@
+/* Homepage composition. Content stays readable if this file does not load. */
+.home-journey #scientific-visualization{background:#10291d;color:#f4faf2}
+.home-journey #scientific-visualization h2,.home-journey #scientific-visualization .eyebrow,.home-journey #scientific-visualization .textlink{color:#f4faf2}
+.home-journey #scientific-visualization p{color:#c9dfd0}
+.home-journey .record-section{background:#f7faf4}
+.home-journey .record-section .fact-note{margin:0;max-width:36ch}
+.home-journey .home-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,3vw,48px);border:0;margin:0}
+.home-journey .home-facts .stat{border:0;padding:0;background:transparent}
+.home-journey .home-facts .stat strong{display:block;font-size:clamp(52px,6vw,96px);line-height:1;letter-spacing:-.05em;color:#075b16}
+.home-journey .home-facts .stat>span{display:block;max-width:16ch;margin-top:10px;color:#3e5c4a}
+.home-journey .stat-ring{position:static;display:block;width:28px;height:2px;margin-top:14px;background:#075b16;overflow:hidden}
+.home-journey .stat-ring circle{display:none}
+.home-journey .portfolio-catalog{margin-top:clamp(48px,7vw,96px)}
+.home-journey .portfolio-catalog .product-card:first-child{min-width:min(420px,78vw)}
+.home-journey .manufacturing-section .story-visual{align-self:start}
+.home-journey .quality-section{background:#f4f6f3}
+.home-journey .cert-section{background:#fff}
+.home-journey .credential-row{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:0;border-top:1px solid #d5e3d6}
+.home-journey .credential-row article{padding:28px 24px 8px 0;border-right:1px solid #d5e3d6}
+.home-journey .credential-row article:last-child{border-right:0;padding-right:0}
+.home-journey .home-service-row:first-child h3{font-size:clamp(28px,3vw,44px);letter-spacing:-.03em}
+.home-journey .home-insight-featured h3{font-size:clamp(32px,3.4vw,52px);letter-spacing:-.035em;max-width:18ch}
+.home-journey .partnership-cta h2{font-size:clamp(48px,6vw,92px);max-width:12ch;letter-spacing:-.045em}
+.home-journey .global-section h2{font-size:clamp(46px,5.2vw,84px);letter-spacing:-.045em;max-width:12ch}
+@media(min-width:1051px){
+ .home-journey .manufacturing-section .story-visual{position:sticky;top:110px}
+ .home-journey .wrap{width:min(1440px,calc(100% - 80px))}
+}
+@media(min-width:1920px){
+ .rk-public .flagship-hero .facility-hero-inner{width:min(1600px,calc(100% - 160px))}
+}
+@media(max-width:900px){
+ .home-journey .home-facts{grid-template-columns:1fr 1fr}
+ .home-journey .credential-row{grid-template-columns:1fr}
+ .home-journey .credential-row article{border-right:0;border-bottom:1px solid #d5e3d6;padding-right:0}
+}
+@media(max-width:767px){
+ .process-flow ol{flex-wrap:wrap;overflow:visible}
+ .process-flow li{flex:1 1 calc(50% - 12px)}
+ .process-flow-line{display:none}
+ .home-journey .home-facts .stat strong{font-size:clamp(40px,12vw,64px)}
+ .home-journey .manufacturing-section .story-visual{position:static}
+ .home-journey .portfolio-catalog .product-card:first-child{min-width:0}
+}
+@media(prefers-reduced-motion:reduce){
+ .home-journey .manufacturing-section .story-visual{position:static}
+ .home-journey .stat-ring circle{animation:none}
+}

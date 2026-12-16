@@ -1,0 +1,70 @@
+/* Cinematic motion layer. Content stays readable if these rules never run. */
+.route-stage{min-width:0}
+.route-curtain{position:fixed;inset:0;z-index:45;pointer-events:none;background:linear-gradient(100deg,#07140f 0%,#0e3a28 42%,transparent 72%);opacity:0;transform:scaleX(0);transform-origin:left center}
+.brand-intro{position:fixed;inset:0;z-index:46;display:grid;place-items:center;pointer-events:none}
+.brand-intro-mark{width:min(280px,54vw);height:auto;color:#d5edbb}
+.rk-public .footer{position:relative;overflow:hidden}
+.footer-field{position:absolute;right:-30px;bottom:-40px;width:min(320px,46vw);color:#163828;pointer-events:none}
+.hero-field{position:absolute;z-index:3;top:10px;right:10px;width:min(260px,46%);height:148px;pointer-events:none;background:#07140fe8;border:1px solid #8fbf9d66;border-radius:4px;overflow:hidden}
+.hero-field-canvas,.hero-field canvas{width:100%!important;height:100%!important;touch-action:pan-y;pointer-events:auto}
+.hero-field-caption{position:absolute;left:8px;right:8px;bottom:34px;margin:0;padding:4px 6px;background:#07140fd4;color:#d7eadc;font-size:9px;letter-spacing:.08em;line-height:1.35;text-transform:uppercase;pointer-events:none}
+.hero-field-fallback{width:78%;height:auto;margin:8% auto 0;color:#9ed4ae;display:block}
+.hero-field-pause{position:absolute;right:0;bottom:0;pointer-events:auto;min-height:36px;padding:6px 10px;border:1px solid #8fbf9d;background:#07140fcc;color:#e7f3ea;font-size:11px;letter-spacing:.08em}
+.hero-field-pause:focus-visible{outline:3px solid #b7e0c4;outline-offset:3px}
+.manufacture-rail{height:2px;margin:0 0 22px;background:#d5e3d6}
+.manufacture-rail>span{display:block;height:100%;background:#075b16;transform:scaleX(0);transform-origin:left center}
+.rk-public .flagship-hero{position:relative}
+
+@media(prefers-reduced-motion:no-preference){
+ .route-stage{animation:route-in .46s cubic-bezier(.22,.8,.24,1) both}
+ .route-curtain.is-on{animation:route-curtain .5s cubic-bezier(.22,.8,.24,1) both}
+ .brand-intro{animation:intro-fade 1.1s ease both}
+ .brand-intro-mark path,.brand-intro-mark circle,.brand-intro-mark ellipse{stroke-dasharray:480;stroke-dashoffset:480;animation:mark-draw .9s ease forwards}
+ .rk-public.is-intro .header .brand{animation:brand-in .7s ease both}
+ .footer-field{animation:footer-spin 90s linear infinite}
+ .film-play{animation:film-pulse 2.8s ease-out infinite}
+ .rk-public .luxury-mega:not([hidden]) .mega-copy a{animation:rk12-content .4s ease both}
+ .rk-public .luxury-mega:not([hidden]) .mega-copy a:nth-of-type(2){animation-delay:.04s}
+ .rk-public .luxury-mega:not([hidden]) .mega-copy a:nth-of-type(3){animation-delay:.08s}
+ .rk-public .luxury-mega:not([hidden]) .mega-copy a:nth-of-type(4){animation-delay:.12s}
+ .rk-public .luxury-mega:not([hidden]) .mega-copy a:nth-of-type(5){animation-delay:.16s}
+ .rk-public .mobile-navigation[open] .mobile-nav-list>div:nth-child(2) .mobile-nav-row{animation-delay:.04s}
+ .rk-public .mobile-navigation[open] .mobile-nav-list>div:nth-child(3) .mobile-nav-row{animation-delay:.08s}
+ .rk-public .mobile-navigation[open] .mobile-nav-list>div:nth-child(4) .mobile-nav-row{animation-delay:.12s}
+ .rk-public .menu-toggle svg{transition:transform .24s ease}
+ .rk-public .menu-toggle[aria-expanded="true"] svg{transform:rotate(90deg)}
+ .rk-public .nav-item>a[aria-current="page"]:after,.rk-public .nav-item>a[data-active="true"]:after,.rk-public .desktop-links>a[aria-current="page"]:after{transform:scaleX(1)}
+ .rk-public .hero-field-canvas{animation:field-in .7s ease both}
+}
+@keyframes route-in{from{opacity:.92;clip-path:inset(0 0 7% 0)}to{opacity:1;clip-path:inset(0)}}
+@keyframes route-curtain{0%{opacity:.34;transform:scaleX(.12)}42%{opacity:.3;transform:scaleX(1);transform-origin:left center}100%{opacity:0;transform:scaleX(1);transform-origin:right center}}
+@keyframes intro-fade{0%{opacity:1}68%{opacity:1}100%{opacity:0}}
+@keyframes mark-draw{to{stroke-dashoffset:0}}
+@keyframes brand-in{from{opacity:.82;clip-path:inset(0 12% 0 0)}to{opacity:1;clip-path:inset(0)}}
+@keyframes footer-spin{to{transform:rotate(360deg)}}
+@keyframes film-pulse{70%{box-shadow:0 0 0 14px transparent}}
+@keyframes field-in{from{opacity:0}to{opacity:1}}
+
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .rk-public .button:not(:disabled):hover svg,.rk-public .editorial-link:hover svg,.rk-public .textlink:hover svg{transform:translate(var(--nudge-x,3px),var(--nudge-y,0px))}
+ .rk-public .portfolio-panel.is-tilting,.rk-public .home-insight.is-tilting,.rk-public .credential-row article.is-tilting{transform:perspective(900px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg));transition:transform .2s ease}
+ .rk-public .product-card{transition:transform .28s ease,box-shadow .28s ease}
+ .rk-public .product-card:hover{transform:translateY(-4px);box-shadow:0 18px 36px #07140f1c}
+ .rk-public .portfolio-panel img,.rk-public .product-card img{transition:transform .6s ease}
+ .rk-public .portfolio-panel:hover img,.rk-public .product-card:hover img{transform:scale(1.035)}
+ .rk-public .home-service-row:hover .home-service-arrow{transform:translateX(4px)}
+ .rk-public .footer a{background-image:linear-gradient(currentColor,currentColor);background-position:0 100%;background-repeat:no-repeat;background-size:0 1px;transition:background-size .25s ease}
+ .rk-public .footer a:hover,.rk-public .footer a:focus-visible{background-size:100% 1px}
+}
+@media(max-width:1179px){
+ .hero-field{display:none}
+}
+@media(max-width:1050px){.manufacture-rail>span{transform:none}}
+.rk-public[data-motion-mode="light"] .manufacture-rail>span{transform:none}
+@media(prefers-reduced-motion:reduce){
+ .route-stage,.route-curtain,.brand-intro,.footer-field,.film-play,.hero-field-canvas{animation:none!important}
+ .manufacture-rail>span{transform:none}
+ .hero-field{display:none}
+}
+.rk-public[data-motion-mode="light"] .footer-field,.rk-public[data-motion-mode="light"] .brand-intro,.rk-public[data-motion-mode="light"] .route-curtain{display:none}
+.rk-public[data-motion-mode="light"] .route-stage{animation-duration:.22s}

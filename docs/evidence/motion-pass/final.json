@@ -1,0 +1,58 @@
+{
+  "heroFramesDiffer": true,
+  "home": {
+    "field": "live",
+    "buffer": [
+      258,
+      146
+    ],
+    "lost": false,
+    "lenis": true,
+    "overflow": 0,
+    "progress": "matrix(0, 0, 0, 1, 0, 0)",
+    "route": true
+  },
+  "scrolled": {
+    "progress": "matrix(0, 0, 0, 1, 0, 0)",
+    "overflow": 0,
+    "lenis": false
+  },
+  "products": "http://127.0.0.1:3040/products",
+  "globeLabel": "Explore 3D ↗",
+  "globeStatus": "Interactive visualization",
+  "globeCanvas": 1,
+  "globeDragDiffer": true,
+  "globeBuffer": [
+    980,
+    735,
+    false
+  ],
+  "film": "/videos/facility-story.mp4",
+  "reduced": {
+    "field": null,
+    "lenis": false,
+    "overflow": 0
+  },
+  "mobile": {
+    "field": false,
+    "open": true,
+    "overflow": 0
+  },
+  "errors": [
+    {
+      "text": "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <LoadingBoundary loading={[...]}>\n      <Suspense fallback={<Fragment>}>\n        <HTTPAccessFallbackBoundary notFound={<SegmentViewNode>} forbidden={undefined} unauthorized={undefined}>\n          <HTTPAccessFallba",
+      "url": "webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js",
+      "line": 56
+    },
+    {
+      "text": "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <InnerScrollAndFocusHandler segmentPath={[...]} focusAndScrollRef={{apply:false, ...}}>\n      <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>\n        <LoadingBoundary lo",
+      "url": "webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js",
+      "line": 56
+    },
+    {
+      "text": "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <LoadingBoundary loading={[...]}>\n      <Suspense fallback={<Fragment>}>\n        <HTTPAccessFallbackBoundary notFound={<SegmentViewNode>} forbidden={undefined} unauthorized={undefined}>\n          <HTTPAccessFallba",
+      "url": "webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js",
+      "line": 56
+    }
+  ]
+}

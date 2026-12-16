@@ -1,0 +1,85 @@
+'use client';
+import {useEffect,useRef,useState} from 'react';
+import {usePathname} from 'next/navigation';
+import gsap from 'gsap';
+import {ScrollTrigger} from 'gsap/ScrollTrigger';
+import ScientificMark from './ScientificMark';
+
+function motionBlocked(){
+ return matchMedia('(prefers-reduced-motion: reduce)').matches||document.querySelector('.rk-public')?.getAttribute('data-motion-mode')==='off';
+}
+
+export default function CinematicShell(){
+ const path=usePathname();
+ const [curtain,setCurtain]=useState(false);
+ const [intro,setIntro]=useState(false);
+ const opened=useRef(false);
+ useEffect(()=>{
+  if(path!=='/'||motionBlocked())return;
+  let seen=true;
+  try{seen=sessionStorage.getItem('rk-intro-seen')==='1';if(!seen)sessionStorage.setItem('rk-intro-seen','1');}catch{return;}
+  if(seen)return;
+  setIntro(true);
+  const timer=window.setTimeout(()=>setIntro(false),1100);
+  return()=>{clearTimeout(timer);setIntro(false);};
+ },[path]);
+ useEffect(()=>{
+  const root=document.querySelector('.rk-public');
+  root?.classList.toggle('is-intro',intro);
+  return()=>root?.classList.remove('is-intro');
+ },[intro]);
+ useEffect(()=>{
+  if(!opened.current){opened.current=true;return;}
+  if(motionBlocked())return;
+  setCurtain(true);
+  const timer=window.setTimeout(()=>setCurtain(false),520);
+  return()=>clearTimeout(timer);
+ },[path]);
+ useEffect(()=>{
+  const root=document.querySelector<HTMLElement>('.rk-public');
+  if(!root||motionBlocked())return;
+  const desktop=matchMedia('(min-width:1051px) and (pointer:fine)').matches;
+  const light=root.getAttribute('data-motion-mode')==='light';
+  gsap.registerPlugin(ScrollTrigger);
+  const ctx=gsap.context(()=>{
+   if(desktop&&!light){
+    root.querySelectorAll<HTMLElement>('[data-parallax]').forEach(el=>{
+     const distance=Math.min(16,Math.max(4,Number(el.dataset.parallax)||10));
+     gsap.fromTo(el,{y:-distance},{y:distance,ease:'none',scrollTrigger:{trigger:el,start:'top bottom',end:'bottom top',scrub:true}});
+    });
+    const rail=root.querySelector<HTMLElement>('.manufacture-rail > span');
+    const story=root.querySelector('.chapter-story');
+    if(rail&&story)gsap.fromTo(rail,{scaleX:0},{scaleX:1,ease:'none',transformOrigin:'left center',scrollTrigger:{trigger:story,start:'top 75%',end:'bottom 55%',scrub:true}});
+   }
+  },root);
+  let card:HTMLElement|null=null;
+  let button:HTMLElement|null=null;
+  const clearCard=()=>{card?.classList.remove('is-tilting');card?.style.removeProperty('--tilt-x');card?.style.removeProperty('--tilt-y');card=null;};
+  const clearButton=()=>{button?.style.removeProperty('--nudge-x');button?.style.removeProperty('--nudge-y');button=null;};
+  const move=(e:PointerEvent)=>{
+   if(!desktop||e.pointerType!=='mouse')return;
+   const target=e.target instanceof Element?e.target:null;
+   const nextCard=target?.closest<HTMLElement>('.portfolio-panel, .home-insight, .credential-row article')||null;
+   if(nextCard&&root.contains(nextCard)){
+    if(card&&card!==nextCard)clearCard();
+    const r=nextCard.getBoundingClientRect();
+    card=nextCard;
+    card.classList.add('is-tilting');
+    card.style.setProperty('--tilt-x',`${(-(e.clientY-r.top)/r.height+.5)*4}deg`);
+    card.style.setProperty('--tilt-y',`${((e.clientX-r.left)/r.width-.5)*5}deg`);
+   }else if(card)clearCard();
+   const nextButton=target?.closest<HTMLElement>('a.button, button.button')||null;
+   if(nextButton&&root.contains(nextButton)&&!nextButton.closest('dialog')){
+    if(button&&button!==nextButton)clearButton();
+    const r=nextButton.getBoundingClientRect();
+    button=nextButton;
+    button.style.setProperty('--nudge-x',`${((e.clientX-r.left)/r.width-.5)*6}px`);
+    button.style.setProperty('--nudge-y',`${((e.clientY-r.top)/r.height-.5)*4}px`);
+   }else if(button)clearButton();
+  };
+  const leave=()=>{clearCard();clearButton();};
+  if(desktop){root.addEventListener('pointermove',move);root.addEventListener('pointerleave',leave);}
+  return()=>{ctx.revert();root.removeEventListener('pointermove',move);root.removeEventListener('pointerleave',leave);clearCard();clearButton();};
+ },[path]);
+ return <><div className={'route-curtain'+(curtain?' is-on':'')} aria-hidden="true"/>{intro&&<div className="brand-intro" aria-hidden="true"><ScientificMark className="brand-intro-mark"/></div>}</>;
+}

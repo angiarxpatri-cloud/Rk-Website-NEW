@@ -4,6 +4,7 @@ import {usePathname} from 'next/navigation';
 import gsap from 'gsap';
 import {ScrollTrigger} from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
+import CinematicShell from './motion/CinematicShell';
 import {MOTION,EASING} from '../src/visualization/motion-tokens.mjs';
 import {MOTION_PLAN,motionTier,revealPreset,shouldSuspendScroll} from '../src/visualization/motion-plan.mjs';
 
@@ -15,7 +16,7 @@ function usePublicScroll(mode:string){
   mm.add('(min-width:1051px) and (pointer:fine) and (prefers-reduced-motion: no-preference)',()=>{
    const desktop=motionTier({mode,desktop:true,saveData:!!(navigator as Navigator&{connection?:{saveData?:boolean}}).connection?.saveData,cores:navigator.hardwareConcurrency||4})==='full';
    // A smooth-scroll failure must not block the website; fall back to native scrolling.
-   const createDesktopLenis=()=>{try{return desktop?new Lenis({duration:.85,anchors:false,autoRaf:false,prevent:(node:HTMLElement)=>!!node.closest('dialog[open],.gallery-track,input,textarea,select,[contenteditable=true]')}):null}catch{return null}};
+   const createDesktopLenis=()=>{try{return desktop?new Lenis({duration:.85,smoothWheel:true,syncTouch:false,anchors:false,autoRaf:false,prevent:(node:HTMLElement)=>!!node.closest('dialog[open],.gallery-track,input,textarea,select,[contenteditable=true],.product-rail,.global-market-list')}):null}catch{return null}};
    const lenis=createDesktopLenis();
    if(!lenis)return;
    const tick=(t:number)=>lenis.raf(t*1000);
@@ -82,5 +83,5 @@ export default function Motion({mode="auto"}:{mode?:string}){
    return()=>{disposed=true;observer.disconnect();resize?.disconnect();cancelAnimationFrame(refreshFrame);for(const ctx of contexts.values())ctx.revert();contexts.clear();ctx.revert();root.querySelectorAll<HTMLElement>('[data-count][aria-hidden=true]').forEach(el=>{el.textContent=el.dataset.count+(el.dataset.suffix||'')})};
   });return()=>mm.revert();
  },[path,mode]);
- return <><div className="progress" aria-hidden="true"/><div key={path} className="route-motion-accent" aria-hidden="true"/></>;
+ return <><div className="progress" aria-hidden="true"/><div key={path} className="route-motion-accent" aria-hidden="true"/><CinematicShell/></>;
 }

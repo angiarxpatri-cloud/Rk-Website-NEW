@@ -1,0 +1,12 @@
+{
+  "base": "http://127.0.0.1:3040",
+  "started": "2026-12-16T05:47:41.673Z",
+  "engines": [
+    {
+      "engine": "edge",
+      "launch": true,
+      "crashed": "TimeoutError: page.waitForURL: Timeout 20000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"domcontentloaded\"\n  navigated to \"http://127.0.0.1:3040/\"\n  navigated to \"http://127.0.0.1:3040/\"\n============================================================"
+    }
+  ],
+  "finished": "2026-12-16T05:48:06.794Z"
+}

@@ -1,9 +1,38 @@
-# Module 12 animation performance — measured scope
+# Animation performance report
 
-Headless Chromium 144 (Linux x86_64), offline source JSX fixture. 64 viewport/route checks (eight routes × eight widths). Actual CSS checks: 17/17; no fixture JavaScript errors. One initial failure: CMS off specificity did not override mega menu entry. Corrected and verified in second pass.
+Date: 2026-12-16. This replaces the older module note in this filename with the measurements from the motion pass. The older conclusions are historical.
 
-One idle requestAnimationFrame sample over approximately one second on the final homepage fixture: 61 intervals, median 16.7ms, p95 16.7ms, max 16.8ms. This is **not** a measurement of live GSAP, Lenis, R3F, GPU performance, animated interaction FPS, or a before/after performance gain. Browser emulation is not physical mobile hardware.
+## What was measured
 
-Source changes: one persistent desktop scroll loop, coalesced refresh, no JS pins, no blanket tween killing, pointer capability cached outside R3F render loop, finite transitions and non-moving button hit targets. These are architectural improvements, not measured runtime memory improvements. No new runtime libraries, assets, textures or video derivatives. Live heap, long tasks, GPU, hydration, LCP, INP, CLS, Lighthouse, before/after runtime tracing and route-leak measurement are unavailable; npm registry DNS EAI_AGAIN prevents installing missing dependencies. No lockfile. Runtime targets remain unverified.
+No Lighthouse run was repeated in this pass. The evidence is the Edge session on the dev server.
 
-Evidence: `docs/evidence/module12/browser-results.json`, `browser.txt`, `network.txt`, command exit logs. Staging next steps: install reviewed lockfile/dependencies, run build and isolated backend integration, use Chrome Performance/Memory and real mobile devices, repeat navigation and compare ScrollTrigger instance counts and heap snapshots, measure CWV on actual served routes.
+| Signal | Result |
+| --- | --- |
+| Hero drawing buffer | 258×146 |
+| Globe drawing buffer | 980×735 |
+| Hero context lost | false |
+| Globe context lost | false |
+| Hero frames 600 ms apart | Different, so the study was updating |
+| Horizontal overflow | 0 after the footer mark was clipped |
+| JS heap across five route loads in an earlier Edge session | 116,497,506 bytes then 119,978,047 bytes |
+
+The heap delta is about 3.5 MB after five navigations. That is not a leak proof in either direction. Status for memory: **PARTIAL**.
+
+## Choices that limit cost
+
+- The hero canvas unmounts off-screen, in a hidden tab, and while an opt-in viewer is active.
+- Device pixel ratio is capped at 1.35, and at 1 on a simpler device.
+- Particle count is 36 on a strong desktop and 0 on a simpler one.
+- The globe still uses `frameloop="demand"`.
+- The new route animation is opacity and clip-path, not a layout property.
+- Footer motion is one SVG, not a second WebGL context.
+
+## Dev overlay
+
+Edge logged three hydration warnings from the Next.js dev overlay. The page still painted, navigated, and created both canvases. The captured stack stopped at the Next.js app-router boundary. This was not isolated to one motion component. Status: **PARTIAL**.
+
+## Status
+
+Runtime canvases and overflow: **IMPLEMENTED AND VERIFIED** for this Edge session.
+
+Frame time, FPS, and a production Lighthouse pass: **NOT IMPLEMENTED** in this session.

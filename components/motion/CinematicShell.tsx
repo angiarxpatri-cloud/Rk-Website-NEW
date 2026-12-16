@@ -4,6 +4,7 @@ import {usePathname} from 'next/navigation';
 import gsap from 'gsap';
 import {ScrollTrigger} from 'gsap/ScrollTrigger';
 import ScientificMark from './ScientificMark';
+import {effectsTier} from '../../src/visualization/effects-tier.mjs';
 
 function motionBlocked(){
  return matchMedia('(prefers-reduced-motion: reduce)').matches||document.querySelector('.rk-public')?.getAttribute('data-motion-mode')==='off';
@@ -37,7 +38,13 @@ export default function CinematicShell(){
  },[path]);
  useEffect(()=>{
   const root=document.querySelector<HTMLElement>('.rk-public');
-  if(!root||motionBlocked())return;
+  if(!root)return;
+  const publish=()=>{const connection=(navigator as Navigator&{connection?:{saveData?:boolean}}).connection;root.dataset.fxTier=effectsTier({reduced:matchMedia('(prefers-reduced-motion: reduce)').matches,mode:root.getAttribute('data-motion-mode')||'auto',cores:navigator.hardwareConcurrency||4,saveData:!!connection?.saveData,fine:matchMedia('(pointer:fine)').matches,width:window.innerWidth});};
+  publish();
+  const tierMedia=matchMedia('(prefers-reduced-motion: reduce)');
+  tierMedia.addEventListener('change',publish);
+  window.addEventListener('resize',publish);
+  if(motionBlocked())return()=>{tierMedia.removeEventListener('change',publish);window.removeEventListener('resize',publish);};
   const desktop=matchMedia('(min-width:1051px) and (pointer:fine)').matches;
   const light=root.getAttribute('data-motion-mode')==='light';
   gsap.registerPlugin(ScrollTrigger);
@@ -79,7 +86,7 @@ export default function CinematicShell(){
   };
   const leave=()=>{clearCard();clearButton();};
   if(desktop){root.addEventListener('pointermove',move);root.addEventListener('pointerleave',leave);}
-  return()=>{ctx.revert();root.removeEventListener('pointermove',move);root.removeEventListener('pointerleave',leave);clearCard();clearButton();};
+  return()=>{tierMedia.removeEventListener('change',publish);window.removeEventListener('resize',publish);ctx.revert();root.removeEventListener('pointermove',move);root.removeEventListener('pointerleave',leave);clearCard();clearButton();};
  },[path]);
  return <><div className={'route-curtain'+(curtain?' is-on':'')} aria-hidden="true"/>{intro&&<div className="brand-intro" aria-hidden="true"><ScientificMark className="brand-intro-mark"/></div>}</>;
 }

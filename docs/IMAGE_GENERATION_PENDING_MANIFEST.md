@@ -1,6 +1,29 @@
 # Image generation pending
 
-Date: 2026-12-16. Status: **BLOCKED** for new files. Image generation was available in the environment, and no new asset was written. A new public image must be converted, hashed, added to `docs/media-asset-manifest.json` and `RESERVED_AI_HASHES`, and kept out of facility or product evidence fields. That registration was not completed in this pass, so no file is claimed.
+Date: 2026-12-16. Status: **PARTIAL**. Eleven supplied pictures were converted to WebP and placed on repeated visuals. Four supplied pictures were not used.
+
+The files live under `public/visuals/supply-*.webp` with 960 and 480 crops. They are registered in `docs/media-asset-manifest.json`. They are labeled as concepts, not photographs of RK Life Care facilities, staff, or products. They are not in `/images/ai-generated/`, so they are not facility or product evidence.
+
+## Placed
+
+| Visual | Replaces the second use of |
+|---|---|
+| `supply-form` | `studio-glass` on the homepage science study |
+| `supply-lattice` | `molecular-study` on the homepage science study |
+| `supply-cleanroom` | `sample-tray` on dry-injection manufacturing |
+| `supply-fill` | `packaging-study` on generic-product manufacturing |
+| `supply-inspect` | `glass-detail` on injection manufacturing |
+| `supply-podium` | `veterinary-study` on veterinary injection manufacturing |
+| `supply-vials`, `supply-line`, `supply-campus`, `supply-dna`, `supply-composite` | the five repeated tiles in the capability concept gallery |
+
+The 3D vial poster stays `/visuals/studio-glass.webp`. The hero component still names `studio-glass`.
+
+## Not used
+
+- Glowing globe with country outlines. It would read as an export map. The site does not publish country markets.
+- Capsule on a pedestal, tablet-and-capsule bench, and the scientist scene that includes tablets and capsules. RK Life Care’s published catalog is dry injections. Those pictures were not placed on product or facility slots.
+
+The stored snapshot in `docs/module02-media-audit.json` still lists the older `studio-glass` pair. That file is the last offline snapshot, not a fresh crawl of this placement change.
 
 The prompts below are placement-specific briefs for a later generation pass. Each image must be captioned as a concept, never as a photograph of RK Life Care.
 

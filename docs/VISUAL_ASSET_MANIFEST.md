@@ -2,7 +2,7 @@
 
 Date: 2026-12-16. Status: **PARTIAL**.
 
-No new image file was written in this pass. The authoritative byte registry remains `docs/media-asset-manifest.json`. This note records what the visual pass inspected and what it left registered.
+Eleven supplied pictures were converted to WebP families at `public/visuals/supply-*.webp` and registered in `docs/media-asset-manifest.json`. Each family is used once. Four supplied pictures were not published. See `docs/IMAGE_GENERATION_PENDING_MANIFEST.md`.
 
 ## Preserved
 

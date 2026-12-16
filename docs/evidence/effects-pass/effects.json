@@ -1,0 +1,67 @@
+{
+  "heroFramesDiffer": true,
+  "hero": {
+    "field": "live",
+    "programs": "6",
+    "cameraZ": "4.400",
+    "tier": "high",
+    "lenis": true
+  },
+  "framesPerSecond": 61,
+  "pointer": [
+    "-0.907",
+    "0.907"
+  ],
+  "cursor": "Explore",
+  "afterScroll": {
+    "cameraZ": "4.258",
+    "y": 318,
+    "rail": "matrix(0, 0, 0, 1, 0, 0)",
+    "field": "live"
+  },
+  "cameraMoved": true,
+  "manufacturing": {
+    "flow": 4,
+    "note": "Published capabilities. This path is a navigation aid, not a photograph of machinery.",
+    "rail": "matrix(0.0792, 0, 0, 1, 0, 0)",
+    "fluid": "static",
+    "fluidCanvas": false,
+    "hero": "svg"
+  },
+  "productCursor": "View product",
+  "rail": {
+    "left": 240,
+    "now": "0"
+  },
+  "moleculeLabel": "Explore 3D ↗",
+  "moleculeStatus": "Interactive visualization",
+  "moleculeCanvas": 1,
+  "heapBefore": 116890124,
+  "heapAfter": 154811433,
+  "returned": "http://127.0.0.1:3040/",
+  "reduced": {
+    "field": null,
+    "canvas": false,
+    "fluid": "static",
+    "tier": "off",
+    "cursor": "none"
+  },
+  "mobile": {
+    "field": false,
+    "flow": 4,
+    "overflow": 0,
+    "tier": "light"
+  },
+  "blocked": {
+    "field": "svg",
+    "canvas": false,
+    "mark": true
+  },
+  "errors": [
+    "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <LoadingBound",
+    "Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- In",
+    "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <ScrollAndFoc",
+    "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <LoadingBound",
+    "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <LoadingBound"
+  ]
+}

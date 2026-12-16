@@ -1,0 +1,8 @@
+{
+  "samples": [
+    {"y": 5198, "rail": "matrix(0.4041, 0, 0, 1, 0, 0)"},
+    {"y": 4973, "rail": "matrix(0, 0, 0, 1, 0, 0)"},
+    {"y": 4748, "rail": "matrix(0, 0, 0, 1, 0, 0)"}
+  ],
+  "note": "Edge headless, 1440x900, homepage manufacturing story. Scale is the first matrix component."
+}

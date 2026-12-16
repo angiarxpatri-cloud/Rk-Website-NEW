@@ -1,0 +1,100 @@
+{
+  "mode": "next-dev",
+  "browser": "headless Edge",
+  "viewport": "1440x900",
+  "note": "Development server. Not a production build and not Lighthouse.",
+  "rows": [
+    {
+      "path": "/",
+      "ttfb": 104,
+      "dcl": 173,
+      "load": 410,
+      "paints": [
+        {
+          "name": "first-paint",
+          "start": 252
+        },
+        {
+          "name": "first-contentful-paint",
+          "start": 252
+        }
+      ],
+      "scripts": 9,
+      "scriptBytes": 3045999,
+      "cssBytes": 223871,
+      "imgBytes": 38932,
+      "video": [],
+      "canvases": 0,
+      "heap": 67069418
+    },
+    {
+      "path": "/products",
+      "ttfb": 92,
+      "dcl": 131,
+      "load": 393,
+      "paints": [
+        {
+          "name": "first-paint",
+          "start": 420
+        },
+        {
+          "name": "first-contentful-paint",
+          "start": 420
+        }
+      ],
+      "scripts": 8,
+      "scriptBytes": 2815591,
+      "cssBytes": 79969,
+      "imgBytes": 0,
+      "video": [],
+      "canvases": 0,
+      "heap": 61807318
+    },
+    {
+      "path": "/contact-us",
+      "ttfb": 61,
+      "dcl": 95,
+      "load": 315,
+      "paints": [
+        {
+          "name": "first-paint",
+          "start": 108
+        },
+        {
+          "name": "first-contentful-paint",
+          "start": 108
+        }
+      ],
+      "scripts": 8,
+      "scriptBytes": 2815591,
+      "cssBytes": 79969,
+      "imgBytes": 11854,
+      "video": [],
+      "canvases": 0,
+      "heap": 74302554
+    },
+    {
+      "path": "/about-us",
+      "ttfb": 79,
+      "dcl": 116,
+      "load": 333,
+      "paints": [
+        {
+          "name": "first-paint",
+          "start": 132
+        },
+        {
+          "name": "first-contentful-paint",
+          "start": 132
+        }
+      ],
+      "scripts": 8,
+      "scriptBytes": 2815591,
+      "cssBytes": 79969,
+      "imgBytes": 0,
+      "video": [],
+      "canvases": 0,
+      "heap": 84683011
+    }
+  ]
+}

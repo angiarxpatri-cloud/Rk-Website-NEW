@@ -1,0 +1,100 @@
+{
+  "mode": "next-dev",
+  "browser": "headless Edge",
+  "viewport": "1440x900",
+  "note": "Development server. Not a production build and not Lighthouse.",
+  "rows": [
+    {
+      "path": "/",
+      "ttfb": 109,
+      "dcl": 242,
+      "load": 406,
+      "paints": [
+        {
+          "name": "first-paint",
+          "start": 376
+        },
+        {
+          "name": "first-contentful-paint",
+          "start": 376
+        }
+      ],
+      "scripts": 10,
+      "scriptBytes": 5162709,
+      "cssBytes": 223917,
+      "imgBytes": 38932,
+      "video": [],
+      "canvases": 1,
+      "heap": 99732010
+    },
+    {
+      "path": "/products",
+      "ttfb": 74,
+      "dcl": 126,
+      "load": 343,
+      "paints": [
+        {
+          "name": "first-paint",
+          "start": 232
+        },
+        {
+          "name": "first-contentful-paint",
+          "start": 232
+        }
+      ],
+      "scripts": 8,
+      "scriptBytes": 2816618,
+      "cssBytes": 80015,
+      "imgBytes": 0,
+      "video": [],
+      "canvases": 0,
+      "heap": 111210420
+    },
+    {
+      "path": "/contact-us",
+      "ttfb": 84,
+      "dcl": 119,
+      "load": 348,
+      "paints": [
+        {
+          "name": "first-paint",
+          "start": 160
+        },
+        {
+          "name": "first-contentful-paint",
+          "start": 160
+        }
+      ],
+      "scripts": 8,
+      "scriptBytes": 2816618,
+      "cssBytes": 80015,
+      "imgBytes": 11854,
+      "video": [],
+      "canvases": 0,
+      "heap": 97769228
+    },
+    {
+      "path": "/about-us",
+      "ttfb": 57,
+      "dcl": 95,
+      "load": 377,
+      "paints": [
+        {
+          "name": "first-paint",
+          "start": 112
+        },
+        {
+          "name": "first-contentful-paint",
+          "start": 112
+        }
+      ],
+      "scripts": 8,
+      "scriptBytes": 2816618,
+      "cssBytes": 80015,
+      "imgBytes": 0,
+      "video": [],
+      "canvases": 0,
+      "heap": 107304638
+    }
+  ]
+}

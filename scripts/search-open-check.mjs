@@ -1,0 +1,12 @@
+import {chromium} from 'playwright';
+const browser=await chromium.launch({channel:'msedge',executablePath:'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',headless:true});
+const page=await browser.newPage({viewport:{width:1440,height:900}});
+await page.goto('http://127.0.0.1:3040/about-us',{waitUntil:'domcontentloaded',timeout:90000});
+await page.waitForTimeout(500);
+const before=await page.evaluate(()=>performance.getEntriesByType('resource').filter(r=>r.name.includes('Search')||r.name.includes('search')).length);
+await page.getByRole('button',{name:'Open search'}).click();
+await page.waitForTimeout(800);
+const open=await page.evaluate(()=>!!document.querySelector('dialog.search-dialog[open]'));
+const field=await page.locator('dialog.search-dialog input').count();
+console.log(JSON.stringify({searchRequestsBeforeOpen:before,open,field}));
+await browser.close();

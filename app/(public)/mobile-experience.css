@@ -9,3 +9,8 @@
 .rk-public .form :is(input:not([type=checkbox]):not([type=radio]),select,textarea),
 .rk-public .catalog-controls :is(input,select),
 .rk-public .luxury-search input{font-size:16px}
+@media (max-width:1050px){
+ .rk-public .header{backdrop-filter:none;-webkit-backdrop-filter:none}
+}
+.interaction-cursor[hidden]{will-change:auto}
+.interaction-cursor:not([hidden]){will-change:transform}

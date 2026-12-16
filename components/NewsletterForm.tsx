@@ -1,0 +1,7 @@
+'use client';
+import {useState} from 'react';
+export default function NewsletterForm(){
+ const [email,setEmail]=useState(''),[consent,setConsent]=useState(false),[message,setMessage]=useState(''),[busy,setBusy]=useState(false);
+ async function submit(event:React.FormEvent){event.preventDefault();setBusy(true);setMessage('');try{const response=await fetch('/api/newsletter',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email,consent})});const body=await response.json().catch(()=>({}));setMessage(typeof body.message==='string'?body.message:'The subscription request could not be confirmed.');}catch{setMessage('The subscription request could not be sent.');}finally{setBusy(false);}}
+ return <form className="newsletter-form" onSubmit={submit}><h3>Company updates</h3><p>Optional email updates. This is separate from an enquiry. A subscription is saved only when the server confirms it.</p><label>Email<input type="email" required maxLength={180} autoComplete="email" value={email} onChange={e=>setEmail(e.target.value)}/></label><label className="newsletter-consent"><input type="checkbox" checked={consent} onChange={e=>setConsent(e.target.checked)}/> I agree to receive company news by email and can unsubscribe later.</label><button className="button" type="submit" disabled={busy||!consent}>{busy?'Saving…':'Subscribe'}</button>{message&&<p role="status">{message}</p>}</form>;
+}

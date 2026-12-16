@@ -1,6 +1,9 @@
 // Module 02: exact fingerprints of reserved generated assets and retired stills.
 // Refresh through the reviewed registry when new assets are accepted. No database access.
 export const RESERVED_AI_HASHES=Object.freeze({
+  "fe29684cb94ecdf4ee7a30ac03317f3ceda4b54e65c5546caa5d1b02e30cf6c1": "media-science",
+  "cfaaff13dabba8bbff590159743439294a8ccd7a6143e132391baf8f534d0473": "media-science",
+  "48ace98e5f127b883794304c5eeee9be159be1d46024595608032f6a577f5556": "media-science",
   "eb5e1e80c3b7adffd3d20949fe1bee16d7926316f599165518fd177175d4c8d9": "scientific-campaign",
   "435b2833d6a29f048c7c52afc49ab7b028cf3b92f76158fd47157a4148cf371a": "scientific-campaign",
   "53b6b5aba612c5a55939746b2a25ac5e3464056f986d216a18455bf164e327be": "scientific-campaign",

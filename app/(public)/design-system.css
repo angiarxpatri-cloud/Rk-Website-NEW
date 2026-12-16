@@ -1,0 +1,58 @@
+/* Module 17 — shared tokens and state patterns. Page art direction stays in brand.css. */
+.rk-public{
+ --color-logo:#005f00;
+ --color-action:#075b16;
+ --color-action-strong:#034019;
+ --color-forest:#102d23;
+ --color-ink:#14241c;
+ --color-muted:#465e50;
+ --color-line:#d5e0d6;
+ --color-paper:#f8faf5;
+ --color-mint:#ddefe3;
+ --color-focus:#176b35;
+ --font-body:Inter,"Segoe UI",Arial,sans-serif;
+ --font-editorial:Georgia,"Times New Roman",serif;
+ --space-2xs:.25rem;
+ --space-xs:.5rem;
+ --space-sm:1rem;
+ --space-md:1.5rem;
+ --space-lg:clamp(2rem,4vw,4rem);
+ --radius-control:4px;
+ --radius-dialog:6px;
+ --shadow-card:0 10px 30px #102d2314;
+ --shadow-dialog:0 24px 60px #081f1840;
+ --border-hairline:1px solid var(--color-line);
+ --bp-phone:320px;
+ --bp-mobile:430px;
+ --bp-tablet:768px;
+ --bp-laptop:1024px;
+ --bp-desktop:1366px;
+ --bp-wide:1440px;
+ --bp-full:1920px;
+ --motion-fast:180ms;
+ --motion-control:260ms;
+ --motion-dialog:340ms;
+ --ease:cubic-bezier(.22,.61,.36,1);
+}
+.rk-public .button,.rk-public .textlink,.rk-public .editorial-link{font-family:var(--font-body)}
+.rk-public .empty-state,.rk-public .status-success,.rk-public .status-error{border:var(--border-hairline);padding:var(--space-md);background:var(--color-paper)}
+.rk-public .empty-state strong,.rk-public .status-success strong{color:var(--color-forest)}
+.rk-public .status-error{border-color:#8d3b32;background:#f8efec;color:#5c241e}
+.rk-public .skeleton{display:block;min-height:1rem;background:linear-gradient(90deg,#e7eee4,#f7faf5,#e7eee4);background-size:200% 100%}
+.rk-public .media-center .media-hero{background:var(--color-forest);color:#f4f8ef;padding:clamp(36px,6vw,84px) 0}
+.rk-public .media-center .media-hero h1,.rk-public .media-center .media-hero p,.rk-public .media-center .media-hero .crumb{color:#e7f3e4}
+.rk-public .media-toolbar{display:grid;gap:var(--space-sm);margin-bottom:var(--space-lg)}.rk-public .media-toolbar label,.rk-public .newsletter-form label:not(.newsletter-consent){display:grid;gap:6px;font-size:13px;font-weight:650}
+.rk-public .media-filters{display:flex;flex-wrap:wrap;gap:8px}
+.rk-public .media-filters .button{min-height:44px}
+.rk-public .media-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px}
+.rk-public .media-card{min-width:0;border-bottom:var(--border-hairline);padding-bottom:16px}
+.rk-public .media-card h2{font-size:clamp(22px,2vw,32px);margin:12px 0 8px}
+.rk-public .media-open{position:relative;display:block;width:100%;padding:0;border:0;background:#123526;color:#f4f8ef;text-align:left}.rk-public .media-open img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.rk-public .media-film-mark{display:grid;align-content:end;min-height:220px;padding:18px;background:linear-gradient(160deg,#173d2b,#0c251b 70%);aspect-ratio:16/10}
+.rk-public .media-dialog{width:min(960px,94vw)}
+.rk-public .media-dialog video{width:100%;aspect-ratio:16/9;background:#071b14}
+.rk-public .newsletter-form{display:grid;gap:12px;margin-top:22px;max-width:560px;padding:var(--space-md);border:var(--border-hairline);background:var(--color-paper)}
+.rk-public .newsletter-form input[type=email]{width:100%;min-height:44px;border:1px solid #bfcebf;padding:10px 12px}
+.rk-public .newsletter-consent{display:flex;gap:10px;align-items:flex-start}
+@media (max-width:767px){.rk-public .media-film-mark{min-height:180px}.rk-public .media-filters .button{flex:1 1 auto}}
+@media (prefers-reduced-motion:reduce){.rk-public .skeleton{background:#e7eee4}}

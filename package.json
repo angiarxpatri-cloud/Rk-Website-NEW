@@ -30,33 +30,34 @@
     "media:cms-review": "node --env-file=.env.local scripts/module02-cms-media-review.mjs"
   },
   "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "@react-three/drei": "^10.7.0",
+    "@react-three/fiber": "^9.3.0",
+    "bcryptjs": "^3.0.2",
+    "cheerio": "^1.1.0",
+    "gsap": "^3.13.0",
+    "lenis": "^1.3.0",
+    "lucide-react": "^0.468.0",
+    "mongodb": "^6.17.0",
     "next": "^15.5.28",
+    "nodemailer": "^7.0.0",
+    "pdfkit": "^0.17.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "three": "^0.179.0",
-    "@react-three/fiber": "^9.3.0",
-    "@react-three/drei": "^10.7.0",
-    "gsap": "^3.13.0",
-    "@gsap/react": "^2.1.2",
-    "lenis": "^1.3.0",
-    "lucide-react": "^0.468.0",
-    "zod": "^3.25.0",
-    "cheerio": "^1.1.0",
-    "mongodb": "^6.17.0",
-    "bcryptjs": "^3.0.2",
-    "nodemailer": "^7.0.0",
-    "pdfkit": "^0.17.0"
+    "zod": "^3.25.0"
   },
   "devDependencies": {
-    "typescript": "^5.8.0",
+    "@tailwindcss/postcss": "^4.1.0",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@types/three": "^0.179.0",
-    "tailwindcss": "^4.1.0",
-    "@tailwindcss/postcss": "^4.1.0",
     "eslint": "^8.57.1",
     "eslint-config-next": "^15.5.28",
-    "playwright": "^1.51.1"
+    "playwright": "^1.51.1",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.0"
   }
 }

@@ -3,7 +3,7 @@
   "missingAssignedFamilies": [],
   "snapshotRouteCount": 80,
   "imageFiles": 79,
-  "aiFiles": 15,
+  "aiFiles": 18,
   "aiFamilies": {
     "/images/ai-generated/posters/homepage-video-cover.webp": [
       [
@@ -27,6 +27,12 @@
       [
         "/",
         "corporate-film"
+      ]
+    ],
+    "/images/ai-generated/media/media-science.webp": [
+      [
+        "/gallery",
+        "media-science"
       ]
     ]
   },

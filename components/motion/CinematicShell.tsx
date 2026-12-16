@@ -60,6 +60,22 @@ export default function CinematicShell(){
     gsap.from('.intro-copy h2',{y:28,duration:.8,ease:'power2.out',immediateRender:false,scrollTrigger:{trigger:'.intro-copy',start:'top 82%',once:true}});
     gsap.from('.portfolio-panel',{x:(i:number)=>i%2===0?-28:28,duration:.7,stagger:.08,ease:'power2.out',immediateRender:false,scrollTrigger:{trigger:'.portfolio-panels',start:'top 80%',once:true}});
     gsap.from('.home-service-row',{y:16,duration:.55,stagger:.05,ease:'power2.out',immediateRender:false,scrollTrigger:{trigger:'.home-service-ledger',start:'top 78%',once:true}});
+    const enter=(selector:string,vars:gsap.TweenVars)=>{const el=root.querySelector(selector);if(el)gsap.from(el,{duration:.7,ease:'power2.out',immediateRender:false,scrollTrigger:{trigger:el,start:'top 92%',once:true},...vars});};
+    enter('.about-hero h1',{x:-28});
+    enter('.catalog-hero h1',{y:22});
+    enter('.pagehero-product h1',{y:16});
+    enter('.industrial-hero h1',{y:30});
+    enter('.b2b-hero h1',{x:22});
+    enter('.quality-assurance .quality-hero h1',{y:14});
+    enter('.quality-control .quality-hero h1',{x:-18});
+    enter('.quality-documents .quality-hero h1',{y:10});
+    enter('.editorial-reading h1',{y:18});
+    enter('.contact-editorial-hero h1',{y:20});
+    enter('.global-hero h1',{y:24});
+    enter('.pagehero-search h1',{x:-16});
+    const reading=root.querySelector('.editorial-public');
+    const bar=root.querySelector<HTMLElement>('.read-progress');
+    if(reading&&bar){bar.hidden=false;gsap.fromTo(bar,{scaleX:0},{scaleX:1,ease:'none',transformOrigin:'left center',scrollTrigger:{trigger:reading,start:'top 30%',end:'bottom bottom',scrub:true}});}
    }
   },root);
   let card:HTMLElement|null=null;
@@ -91,5 +107,5 @@ export default function CinematicShell(){
   if(desktop){root.addEventListener('pointermove',move);root.addEventListener('pointerleave',leave);}
   return()=>{tierMedia.removeEventListener('change',publish);window.removeEventListener('resize',publish);ctx.revert();root.removeEventListener('pointermove',move);root.removeEventListener('pointerleave',leave);clearCard();clearButton();};
  },[path]);
- return <><div className={'route-curtain'+(curtain?' is-on':'')} aria-hidden="true"/>{intro&&<div className="brand-intro" aria-hidden="true"><ScientificMark className="brand-intro-mark"/></div>}</>;
+ return <><div className="read-progress" aria-hidden="true" hidden/><div className={'route-curtain'+(curtain?' is-on':'')} aria-hidden="true"/>{intro&&<div className="brand-intro" aria-hidden="true"><ScientificMark className="brand-intro-mark"/></div>}</>;
 }

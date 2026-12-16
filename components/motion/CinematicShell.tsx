@@ -48,18 +48,25 @@ export default function CinematicShell(){
   const desktop=matchMedia('(min-width:1051px) and (pointer:fine)').matches;
   const light=root.getAttribute('data-motion-mode')==='light';
   gsap.registerPlugin(ScrollTrigger);
-  const ctx=gsap.context(()=>{
+  let ctx:gsap.Context|null=null;
+  let queued=false;
+  const boot=()=>{
+   if(ctx||queued||!document.documentElement.hasAttribute('data-page-ready'))return;
+   queued=true;
+   window.setTimeout(()=>{
+   if(ctx)return;
+   ctx=gsap.context(()=>{
    if(desktop&&!light){
     root.querySelectorAll<HTMLElement>('[data-parallax]').forEach(el=>{
      const distance=Math.min(16,Math.max(4,Number(el.dataset.parallax)||10));
-     gsap.fromTo(el,{y:-distance},{y:distance,ease:'none',scrollTrigger:{trigger:el,start:'top bottom',end:'bottom top',scrub:true}});
+     gsap.fromTo(el,{y:-distance},{y:distance,ease:'none',immediateRender:false,scrollTrigger:{trigger:el,start:'top bottom',end:'bottom top',scrub:true}});
     });
     const rail=root.querySelector<HTMLElement>('.manufacture-rail > span');
     const story=root.querySelector('.chapter-story');
     if(rail&&story)gsap.fromTo(rail,{scaleX:0},{scaleX:1,ease:'none',transformOrigin:'left center',scrollTrigger:{trigger:story,start:'top 75%',end:'bottom 55%',scrub:true}});
-    gsap.from('.intro-copy h2',{y:28,duration:.8,ease:'power2.out',immediateRender:false,scrollTrigger:{trigger:'.intro-copy',start:'top 82%',once:true}});
-    gsap.from('.portfolio-panel',{x:(i:number)=>i%2===0?-28:28,duration:.7,stagger:.08,ease:'power2.out',immediateRender:false,scrollTrigger:{trigger:'.portfolio-panels',start:'top 80%',once:true}});
-    gsap.from('.home-service-row',{y:16,duration:.55,stagger:.05,ease:'power2.out',immediateRender:false,scrollTrigger:{trigger:'.home-service-ledger',start:'top 78%',once:true}});
+    if(root.querySelector('.intro-copy h2'))gsap.from('.intro-copy h2',{y:28,duration:.8,ease:'power2.out',immediateRender:false,scrollTrigger:{trigger:'.intro-copy',start:'top 82%',once:true}});
+    if(root.querySelector('.portfolio-panels'))gsap.from('.portfolio-panel',{x:(i:number)=>i%2===0?-28:28,duration:.7,stagger:.08,ease:'power2.out',immediateRender:false,scrollTrigger:{trigger:'.portfolio-panels',start:'top 80%',once:true}});
+    if(root.querySelector('.home-service-ledger'))gsap.from('.home-service-row',{y:16,duration:.55,stagger:.05,ease:'power2.out',immediateRender:false,scrollTrigger:{trigger:'.home-service-ledger',start:'top 78%',once:true}});
     const enter=(selector:string,vars:gsap.TweenVars)=>{const el=root.querySelector(selector);if(el)gsap.from(el,{duration:.7,ease:'power2.out',immediateRender:false,scrollTrigger:{trigger:el,start:'top 92%',once:true},...vars});};
     enter('.about-hero h1',{x:-28});
     enter('.catalog-hero h1',{y:22});
@@ -78,6 +85,10 @@ export default function CinematicShell(){
     if(reading&&bar){bar.hidden=false;gsap.fromTo(bar,{scaleX:0},{scaleX:1,ease:'none',transformOrigin:'left center',scrollTrigger:{trigger:reading,start:'top 30%',end:'bottom bottom',scrub:true}});}
    }
   },root);
+   },0);
+  };
+  boot();
+  document.addEventListener('rk-page-ready',boot);
   let card:HTMLElement|null=null;
   let button:HTMLElement|null=null;
   const clearCard=()=>{card?.classList.remove('is-tilting');card?.style.removeProperty('--tilt-x');card?.style.removeProperty('--tilt-y');card=null;};
@@ -105,7 +116,7 @@ export default function CinematicShell(){
   };
   const leave=()=>{clearCard();clearButton();};
   if(desktop){root.addEventListener('pointermove',move);root.addEventListener('pointerleave',leave);}
-  return()=>{tierMedia.removeEventListener('change',publish);window.removeEventListener('resize',publish);ctx.revert();root.removeEventListener('pointermove',move);root.removeEventListener('pointerleave',leave);clearCard();clearButton();};
+  return()=>{document.removeEventListener('rk-page-ready',boot);tierMedia.removeEventListener('change',publish);window.removeEventListener('resize',publish);ctx?.revert();root.removeEventListener('pointermove',move);root.removeEventListener('pointerleave',leave);clearCard();clearButton();};
  },[path]);
  return <><div className="read-progress" aria-hidden="true" hidden/><div className={'route-curtain'+(curtain?' is-on':'')} aria-hidden="true"/>{intro&&<div className="brand-intro" aria-hidden="true"><ScientificMark className="brand-intro-mark"/></div>}</>;
 }

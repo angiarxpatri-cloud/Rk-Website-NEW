@@ -13,6 +13,8 @@
 .home-journey .portfolio-catalog{margin-top:clamp(48px,7vw,96px)}
 .home-journey .portfolio-catalog .product-card:first-child{min-width:min(420px,78vw)}
 .home-journey .manufacturing-section .story-visual{align-self:start}
+.rk-public .intro-visual .intro-seal{bottom:46px;right:18px}
+.rk-public .intro-visual .editorial-image figcaption{padding-right:112px}
 .home-journey .quality-section{background:#f4f6f3}
 .home-journey .cert-section{background:#fff}
 .home-journey .credential-row{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:0;border-top:1px solid #d5e3d6}

@@ -18,6 +18,13 @@ test('small screens drop the header blur and the cursor layer is not permanent',
  assert.match(css,/\.interaction-cursor\[hidden\]\{will-change:auto\}/);
 });
 
+test('scroll motion starts only after the page marks itself hydrated',()=>{
+ assert.match(read('components/PageReady.tsx'),/data-page-ready/);
+ assert.match(read('components/Motion.tsx'),/data-page-ready/);
+ assert.match(read('components/motion/CinematicShell.tsx'),/if\(root\.querySelector\('\.intro-copy h2'\)\)/);
+ assert.match(read('app/(public)/page.tsx'),/<PageReady\/>/);
+});
+
 test('hero WebGL stays a separate client chunk and the film is not preloaded',()=>{
  assert.match(hero,/dynamic\(\(\)=>import\('\.\/HeroFieldScene'\)/);
  assert.match(film,/preload="none"/);

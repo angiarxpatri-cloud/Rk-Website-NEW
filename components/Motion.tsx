@@ -43,6 +43,11 @@ export default function Motion({mode="auto"}:{mode?:string}){
   gsap.registerPlugin(ScrollTrigger);
   const root=document.querySelector<HTMLElement>('.rk-public');if(!root)return;
   const mm=gsap.matchMedia();
+  let started=false;
+  const boot=()=>{
+  if(started||!document.documentElement.hasAttribute('data-page-ready'))return;
+  started=true;
+  window.setTimeout(()=>{
   mm.add({motion:'(prefers-reduced-motion: no-preference)',desktop:'(min-width:1051px) and (pointer:fine)'},({conditions})=>{
    if(!conditions?.motion)return;
    const tier=motionTier({mode,desktop:!!conditions.desktop,saveData:!!(navigator as Navigator&{connection?:{saveData?:boolean}}).connection?.saveData,cores:navigator.hardwareConcurrency||4});
@@ -56,6 +61,7 @@ export default function Motion({mode="auto"}:{mode?:string}){
      const candidates=Array.from(root!.querySelectorAll<HTMLElement>(item.selector));
      candidates.forEach((el,i)=>{
       if(contexts.has(el)||el.closest('.cinema,.image-dialog')||el.closest('dialog,.luxury-mega,.scientific-viewer,.catalog-controls')||!el.getClientRects().length)return;
+      if(el.closest('#facility-hero')&&!document.getElementById('facility-hero')?.hasAttribute('data-hero-ready'))return;
       const preset=revealPreset(item.mode,tier);
       const ctx=gsap.context(()=>{
        // Leave server-rendered content visible until its own entrance actually runs.
@@ -68,20 +74,27 @@ export default function Motion({mode="auto"}:{mode?:string}){
     // A single transform owner: image parallax on the inner image, masking on its picture.
     if(tier==='full')root.querySelectorAll<HTMLElement>('.chapter-image picture img').forEach(el=>gsap.fromTo(el,{yPercent:-2,scale:1.05},{yPercent:2,scale:1.05,ease:'none',scrollTrigger:{trigger:el.closest('.chapter-image')||el,start:'top bottom',end:'bottom top',scrub:true}}));
     let firstVisit=false;try{firstVisit=path==='/'&&!sessionStorage.getItem('rk-intro-seen');if(firstVisit)sessionStorage.setItem('rk-intro-seen','1')}catch{}
-    if(firstVisit)gsap.from(root.querySelector('.header .brand'),{y:4,opacity:.9,duration:MOTION.headline,ease:EASING.editorial,clearProps:'opacity,transform'});
+    if(firstVisit)gsap.from(root.querySelector('.header .brand'),{y:4,opacity:.9,duration:MOTION.headline,ease:EASING.editorial,immediateRender:false,clearProps:'opacity,transform'});
     const progress=root.querySelector('.progress');if(progress)gsap.to(progress,{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:true}});
     // Counters retain their accessible final value; only the aria-hidden visual number is animated.
     root.querySelectorAll<HTMLElement>('[data-count][aria-hidden=true]').forEach(el=>{const n=Number(el.dataset.count),s={v:0};if(!Number.isFinite(n))return;gsap.to(s,{v:n,duration:1.15,ease:EASING.standard,scrollTrigger:{trigger:el,start:'top 92%',once:true},onUpdate:()=>{el.textContent=Math.round(s.v)+(el.dataset.suffix||'')}})});
     // Existing chapter-story uses native CSS sticky layout; no JS pins or forced scrolling.
    },root);
    register();
+   const onHero=()=>{registrationPending=true;refresh()};
+   document.addEventListener('rk-hero-ready',onHero);
    const observer=new MutationObserver(records=>{if(records.some(r=>r.type==='childList'&&[...r.addedNodes,...r.removedNodes].some(n=>n.nodeType===1)||r.type==='attributes')){registrationPending=true;refresh()}});
    const main=root.querySelector('main');if(main)observer.observe(main,{childList:true,subtree:true,attributes:true,attributeFilter:['open','hidden']});
    const resize=typeof ResizeObserver==='undefined'?null:new ResizeObserver(refresh);if(main)resize?.observe(main);
    // A direct anchor or a back/forward visit is not intercepted or reset.
    refresh();
-   return()=>{disposed=true;observer.disconnect();resize?.disconnect();cancelAnimationFrame(refreshFrame);for(const ctx of contexts.values())ctx.revert();contexts.clear();ctx.revert();root.querySelectorAll<HTMLElement>('[data-count][aria-hidden=true]').forEach(el=>{el.textContent=el.dataset.count+(el.dataset.suffix||'')})};
-  });return()=>mm.revert();
+   return()=>{disposed=true;document.removeEventListener('rk-hero-ready',onHero);observer.disconnect();resize?.disconnect();cancelAnimationFrame(refreshFrame);for(const ctx of contexts.values())ctx.revert();contexts.clear();ctx.revert();root.querySelectorAll<HTMLElement>('[data-count][aria-hidden=true]').forEach(el=>{el.textContent=el.dataset.count+(el.dataset.suffix||'')})};
+  });
+  },0);
+  };
+  boot();
+  document.addEventListener('rk-page-ready',boot);
+  return()=>{document.removeEventListener('rk-page-ready',boot);mm.revert()};
  },[path,mode]);
  return <><div className="progress" aria-hidden="true"/><div key={path} className="route-motion-accent" aria-hidden="true"/><CinematicShell/></>;
 }

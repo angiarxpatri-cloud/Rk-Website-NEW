@@ -1,0 +1,21 @@
+import {chromium} from 'playwright';
+const browser=await chromium.launch({channel:'msedge',executablePath:'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',headless:true});
+const page=await browser.newPage({viewport:{width:1440,height:900}});
+const errors=[];
+page.on('console',msg=>{if(msg.type()==='error'||msg.text().includes('GSAP target'))errors.push(msg.text().slice(0,180));});
+await page.goto('http://127.0.0.1:3040/',{waitUntil:'domcontentloaded',timeout:90000});
+await page.waitForTimeout(1500);
+const home=await page.evaluate(()=>{
+ const kicker=document.querySelector('.facility-kicker');
+ const seal=document.querySelector('.intro-seal');
+ const cap=document.querySelector('.intro-visual figcaption');
+ const sealBox=seal?.getBoundingClientRect();
+ const capBox=cap?.getBoundingClientRect();
+ const overlap=!!(sealBox&&capBox&&sealBox.left<capBox.right&&sealBox.right>capBox.left&&sealBox.top<capBox.bottom&&sealBox.bottom>capBox.top);
+ return {ready:document.documentElement.hasAttribute('data-page-ready'),kicker:!!kicker,animated:!!kicker&&('_gsap' in kicker),issue:!!document.querySelector('nextjs-portal'),overlap};
+});
+await page.goto('http://127.0.0.1:3040/gallery',{waitUntil:'domcontentloaded'});
+await page.waitForTimeout(800);
+const gallery=await page.evaluate(()=>document.documentElement.hasAttribute('data-page-ready'));
+console.log(JSON.stringify({home,gallery,errors},null,2));
+await browser.close();

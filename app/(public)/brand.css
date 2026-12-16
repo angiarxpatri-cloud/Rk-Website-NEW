@@ -564,3 +564,6 @@ body:has(.rk-public dialog[open]){overflow:hidden}.rk-public dialog[open]{oversc
 .rk-public .catalog-filter-dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden;}
 .rk-public .catalog-drawer-body{overflow:auto;min-height:0;overscroll-behavior:contain;}
 @media(max-height:500px){.rk-public .catalog-drawer-head h2{font-size:24px;}.rk-public .catalog-drawer-head{padding-block:8px;}.rk-public .catalog-drawer-actions{padding-block:8px max(8px,env(safe-area-inset-bottom));}}
+/* Small labels and the globe note sit on dark or photographic surfaces. */
+.rk-public .story-tag{color:#143326;background:#f4faf2}
+.rk-public .global-earth .scientific-help{color:#f4faf2}

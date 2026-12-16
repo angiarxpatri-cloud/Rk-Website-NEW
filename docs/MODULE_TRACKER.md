@@ -94,5 +94,9 @@ PARTIAL — contact, business enquiry and RFQ editorial routes, conditional form
 ## Module 18 log
 PARTIAL — based on Module 16, not Module 17. Text-first mobile hero, opt-in mobile video, search from menu, shared catalog controls, responsive dialogs, admin table accessibility and responsive CSS. No new AI images (tool error). 280 source tests; 689 public layout checks, 12 admin fixture checks and 16 offline interactions; original video identical. Production build and physical device/browser verification blocked. Modules 14 and 17 unresolved; 19 not started. See `docs/MODULE_18_RESPONSIVE_MOBILE_TABLET_REPORT.md`.
 
+## Second-pass audit (2026-12-16)
+
+Checkpoint `fe6dcf6` on `work/master-completion`. Production build succeeded again. `npm test` 291/291. Live crawl of 79 public paths found no HTTP error. Mobile Lighthouse on `http://127.0.0.1:3010/`: Performance 92, Accessibility 100, Best Practices 100, SEO 58. LCP 2.8 s, CLS 0, TBT 210 ms. Contrast and the film-button name mismatch were fixed and remeasured. MongoDB, SMTP, WhatsApp, live admin workflows, and indexing remain blocked. Modules 19–25 remain NOT STARTED. See `docs/FINAL_DEEP_AUDIT_REPORT.md`.
+
 ## Module 18 refinement
 PARTIAL — native staged filter drawer, short-screen scrollable dialog body, gallery gesture cancellation, corporate film retry. 287 source tests; 400 repeated public layout checks; 36 final focused drawer checks; 16 repeated offline interactions. Original video checksum unchanged. No new AI assets (generation error), no live build/runtime verification. Modules 14 and 17 remain unresolved; Module 19 not started. See `docs/MODULE_18_REFINEMENT_REPORT.md`.

@@ -40,3 +40,7 @@ The site builds, starts, and serves the public pages that were checked. It is no
 ## Decision
 
 Use this build for local review. Do not treat it as production-approved. The next external dependencies are an isolated MongoDB, SMTP credentials if email must send, a WhatsApp provider if that channel is required, and a decision to enable indexing only on the real HTTPS host.
+
+## Second-pass update
+
+A later mobile Lighthouse run scored Performance 92 and Accessibility 100. LCP was 2.8 s, which is still above 2.5 s. SEO stayed 58. Database, mail, WhatsApp, and live admin workflows are still blocked. The acceptance decision is unchanged. See `docs/FINAL_PRODUCTION_ACCEPTANCE_REPORT.md`.

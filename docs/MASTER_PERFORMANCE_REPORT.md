@@ -53,3 +53,7 @@ No dependency was removed in this pass.
 Accessibility and Best Practices met the stated mobile targets on this one homepage run. Performance and SEO did not.
 
 Status: FAILED against the full target set. The scores above are the actual lab measurement.
+
+## Second measurement, 2026-12-16
+
+After the film-button name fix and the globe help contrast fix, a new mobile Lighthouse run of the rebuilt production server scored Performance 92, Accessibility 100, Best Practices 100, and SEO 58. LCP was 2.8 s, CLS 0, and total blocking time 210 ms. An intermediate experiment that deferred GSAP and Lenis raised total blocking time to 4,240 ms and was reverted before this measurement. SEO remains 58 because indexing is off. The meta description is present in the server HTML from the earlier curl; Lighthouse still scores that audit 0. INP was not measured.

@@ -1,0 +1,11 @@
+/* Short landscape phones: keep the headline and actions in view instead of a full-height film. */
+@media (max-width:1050px) and (max-height:520px) {
+ .rk-public .facility-hero{min-height:0}
+ .rk-public .facility-hero-inner{padding-top:12px;padding-bottom:12px}
+ .rk-public .facility-copy{padding-top:12px}
+ .rk-public .facility-media{max-height:42vh}
+}
+/* 16px fields at every width so a wide phone does not zoom the page on focus. */
+.rk-public .form :is(input:not([type=checkbox]):not([type=radio]),select,textarea),
+.rk-public .catalog-controls :is(input,select),
+.rk-public .luxury-search input{font-size:16px}

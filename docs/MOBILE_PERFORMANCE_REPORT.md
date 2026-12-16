@@ -1,15 +1,13 @@
-# Mobile performance
+# Mobile performance report
 
-Observed preview: mobile background video has no source before explicit Play; native playback and pause tested. This avoids initial background-video request in source policy. Existing file sizes (bytes), not measured network transfers:
+No Lighthouse score, LCP, CLS, or INP was measured in this pass. No throttled network profile was applied. No production build was run, because the dev server is using the same `.next` directory.
 
-| File | Bytes |
-|---|---:|
-| `public/images/ai-generated/posters/homepage-video-cover-768.webp` | 34,312 |
-| `public/images/ai-generated/posters/homepage-video-cover.webp` | 94,322 |
-| `public/images/ai-generated/posters/corporate-film-poster-480.webp` | 25,938 |
-| `public/images/ai-generated/posters/corporate-film-poster.webp` | 159,978 |
-| `public/videos/facility-mobile.mp4` | 922,618 |
-| `public/videos/facility-hero.mp4` | 5,345,413 |
-| `public/videos/facility-story.mp4` | 9,743,150 |
+What was observed:
 
-No live build, bundle analysis, Lighthouse, LCP/INP/CLS, battery, CPU/GPU, throttled network or real-user data available. No performance score claimed.
+- At 390px the sampled pages created no canvas.
+- Lenis is not started at that width.
+- The homepage film stays on its poster until Play. That policy was already in place and was not changed.
+
+Targets of 90+ Lighthouse and the listed LCP, CLS, and INP numbers were not measured, so they are not claimed.
+
+Status: **NOT IMPLEMENTED** for the numeric targets. The existing small-screen canvas and smooth-scroll gates remain.

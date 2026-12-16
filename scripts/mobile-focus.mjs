@@ -1,0 +1,13 @@
+import {chromium} from 'playwright';
+const browser=await chromium.launch({channel:'msedge',executablePath:'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',headless:true});
+const page=await browser.newPage({viewport:{width:390,height:800}});
+await page.goto('http://127.0.0.1:3040/',{waitUntil:'domcontentloaded',timeout:90000});
+await page.getByRole('button',{name:'Open menu'}).click();
+await page.waitForTimeout(50);
+const focused=await page.evaluate(()=>document.activeElement?.getAttribute('aria-label'));
+await page.keyboard.press('Escape');
+await page.waitForTimeout(200);
+const open=await page.evaluate(()=>!!document.querySelector('dialog.mobile-navigation[open]'));
+const back=await page.evaluate(()=>document.activeElement?.getAttribute('aria-label'));
+console.log(JSON.stringify({focused,open,back}));
+await browser.close();

@@ -1,3 +1,11 @@
-# Mobile accessibility
+# Mobile accessibility report
 
-Source changes: DOM-aligned mobile hero, browser zoom enabled, labels, 44px controls, 16px input sizes, safe areas, native dialogs, focus restoration and labeled admin table regions. Final preview verified search/menu focus restoration after native close event, form text retention under resize and native video controls. Basic heading/overflow checks passed. Full WCAG 2.2 AA, screen reader, keyboard on physical devices, high zoom and contrast across all states not established.
+The viewport still allows user zoom. `initialScale` is 1 and there is no `maximumScale` lock.
+
+Menu: the close control receives focus, Escape dismisses the dialog, and focus returns to the button that opened it. Body scroll was `hidden` while the dialog was open.
+
+At 390px, sampled buttons were at least 40px tall. The phone menu rows were already styled to 44–48px. Form controls are 16px, which avoids the browser zoom-on-focus behavior on iOS when a phone reports a wide width.
+
+Contrast was not measured with an automated contrast tool. The homepage hero in the 390px screenshot uses light type on the dark film.
+
+Status: **PARTIAL**.

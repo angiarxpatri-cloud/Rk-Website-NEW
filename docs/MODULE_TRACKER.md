@@ -98,5 +98,9 @@ PARTIAL — based on Module 16, not Module 17. Text-first mobile hero, opt-in mo
 
 Checkpoint `fe6dcf6` on `work/master-completion`. Production build succeeded again. `npm test` 291/291. Live crawl of 79 public paths found no HTTP error. Mobile Lighthouse on `http://127.0.0.1:3010/`: Performance 92, Accessibility 100, Best Practices 100, SEO 58. LCP 2.8 s, CLS 0, TBT 210 ms. Contrast and the film-button name mismatch were fixed and remeasured. MongoDB, SMTP, WhatsApp, live admin workflows, and indexing remain blocked. Modules 19–25 remain NOT STARTED. See `docs/FINAL_DEEP_AUDIT_REPORT.md`.
 
+## Visual transformation (2026-12-16)
+
+PARTIAL. `app/(public)/cinematic.css` is live after the admin stylesheet. Footer copyright contrast was fixed (`#e7f3ea` on `#07140f`) and remeasured. One mobile Lighthouse run after that fix: Performance 100, Accessibility 100, Best Practices 100, SEO 58, LCP 1.8 s, CLS 0, TBT 60 ms. The run before the footer fix failed contrast and scored Performance 82. Homepage vial and global globe each opened a WebGL canvas in headless Chrome; screenshots are under `docs/screenshots/visual-transformation/after/desktop/`. `npm test` 291/291. No new image files. Studio-glass remains on two homepage placements. Indexing stays off. See `docs/FINAL_VISUAL_ACCEPTANCE_REPORT.md`.
+
 ## Module 18 refinement
 PARTIAL — native staged filter drawer, short-screen scrollable dialog body, gallery gesture cancellation, corporate film retry. 287 source tests; 400 repeated public layout checks; 36 final focused drawer checks; 16 repeated offline interactions. Original video checksum unchanged. No new AI assets (generation error), no live build/runtime verification. Modules 14 and 17 remain unresolved; Module 19 not started. See `docs/MODULE_18_REFINEMENT_REPORT.md`.

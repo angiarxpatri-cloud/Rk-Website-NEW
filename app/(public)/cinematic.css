@@ -1,0 +1,107 @@
+/* Cinematic layer. Approved green tokens in brand.css stay in place.
+   This file only changes composition, type, and contrast-safe surfaces. */
+.rk-public{
+ --cinema-night:#07140f;
+ --cinema-canopy:#10291d;
+ --cinema-paper:#f4f7f1;
+ --cinema-mist:#e6efe4;
+ --cinema-ink:#10241a;
+ --cinema-mute:#3e5c4a;
+}
+.rk-public h1{
+ font-family:Georgia,"Times New Roman",serif;
+ font-weight:450;
+ letter-spacing:-.045em;
+ line-height:.94;
+}
+.rk-public .flagship-hero{
+ min-height:100svh;
+ background:
+  radial-gradient(720px 380px at 88% 12%,#1a4a34 0%,transparent 62%),
+  linear-gradient(180deg,#07140f 0%,#0c2419 100%);
+}
+.rk-public .flagship-hero h1{font-size:clamp(48px,6.6vw,108px);max-width:12ch}
+.rk-public .flagship-hero .facility-copy p{max-width:42ch;color:#d7e8da}
+.rk-public .flagship-index,.rk-public .facility-kicker{letter-spacing:.18em}
+.rk-public .header{
+ background:rgb(246 249 244 / .9);
+ backdrop-filter:blur(18px);
+ border-bottom-color:#d5e3d6;
+}
+.rk-public .section-head>p{max-width:46ch}
+.rk-public .intro-section{background:var(--cinema-paper)}
+.rk-public .portfolio-section{background:var(--cinema-night);color:#f4faf2}
+.rk-public .portfolio-section h2,.rk-public .portfolio-section .eyebrow,.rk-public .portfolio-section .editorial-link,.rk-public .portfolio-section .textlink{color:#f4faf2}
+.rk-public .portfolio-section .section-head>p{color:#c9dfd0}
+.rk-public .portfolio-panels{align-items:stretch}
+.rk-public .portfolio-panel{min-height:100%;box-shadow:0 24px 50px #07140f22}
+.rk-public .portfolio-panel:nth-child(2){background:#f7faf4;color:#10241a}
+.rk-public .chapter-section{background:#f7faf4}
+.rk-public .service-editorial{background:#fff}
+.rk-public .home-service-row{
+ border-bottom:1px solid #d7e3d6;
+ padding:22px 8px;
+}
+@media (prefers-reduced-motion:no-preference){
+ .rk-public .home-service-row{transition:background .25s var(--ease),padding-left .25s var(--ease)}
+ .rk-public .home-service-row:hover{background:#f3f7f0;padding-left:16px}
+ .rk-public .button{transition:background .2s var(--ease),color .2s var(--ease)}
+}
+.rk-public .quality-section{background:linear-gradient(180deg,#f7faf4,#e7f0e6)}
+.rk-public .facility-film{background:var(--cinema-night)}
+.rk-public .pagehero{border-bottom:0}
+.rk-public .pagehero h1{max-width:14ch}
+.rk-public .pagehero-copy{position:relative}
+.rk-public .pagehero-copy:before{
+ content:"";
+ display:block;
+ width:42px;
+ height:2px;
+ margin-bottom:18px;
+ background:#075b16;
+}
+.rk-public .pagehero-products .pagehero-copy:before,
+.rk-public .pagehero-category .pagehero-copy:before,
+.rk-public .pagehero-capability .pagehero-copy:before,
+.rk-public .pagehero-our-locations .pagehero-copy:before{background:#b7e0c4}
+.rk-public .interior{background:var(--cinema-paper)}
+.rk-public .product-card,
+.rk-public .editorial-results article{
+ background:#fff;
+ border:1px solid #d7e3d6;
+}
+.rk-public .footer{
+ background:var(--cinema-night);
+ color:#e7f3ea;
+ border-top:0;
+}
+.rk-public .footer h3,.rk-public .footer p,.rk-public .footer a,.rk-public .footer-statement,.rk-public .footer .footline,.rk-public .footer .footline span{color:#e7f3ea}
+.rk-public .footer a{text-decoration-color:#8fbf9d}
+.rk-public .footer-statement em{color:#9ed4ae}
+.rk-public .footer .grid>div{border-top-color:#234232}
+.rk-public .media-center .media-hero{background:var(--cinema-night)}
+.rk-public .global-earth .scientific-help{color:#f4faf2}
+.rk-admin{
+ --ad-accent:#075b16;
+}
+.rk-admin .ad-login-art{
+ background:
+  radial-gradient(ellipse at 90% 0%,#1d6a45 0%,transparent 52%),
+  linear-gradient(145deg,#07140f,#123526);
+}
+.rk-admin .ad-login-art em{color:#b7e0c4}
+.rk-admin .ad-primary,.rk-admin .ad-editor{border-color:#075b16}
+.rk-admin .ad-primary{background:#075b16}
+.rk-admin .ad-sidebar{background:#07140f}
+.rk-admin .ad-sidebar nav a.active,.rk-admin .ad-sidebar nav a:hover{background:#163828}
+@media (max-width:767px){
+ .rk-public .flagship-hero{min-height:auto}
+ .rk-public .flagship-hero h1{font-size:clamp(42px,11vw,64px);max-width:none}
+ .rk-public .portfolio-section{padding-top:48px}
+ .rk-public .home-service-row:hover{padding-left:8px}
+ .rk-public .pagehero h1{max-width:none}
+ .rk-public .footer-statement{font-size:clamp(36px,10vw,56px)}
+}
+@media (prefers-reduced-motion:reduce){
+ .rk-public .home-service-row,.rk-public .button{transition:none}
+}

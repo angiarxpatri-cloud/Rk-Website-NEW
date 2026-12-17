@@ -39,9 +39,9 @@ export default function HeroField(){
    const scene=root?.getAttribute('data-scene');
    const connection=(navigator as Navigator&{connection?:{saveData?:boolean}}).connection;
    const cores=navigator.hardwareConcurrency||4;
-   if(reduce.matches||motion==='off'){setMode('off');return;}
+   if(motion==='off'){setMode('off');return;}
    if(motion==='light'||scene==='static'){setMode('svg');return;}
-   setSimplified(cores<8||window.innerWidth<1280);
+   setSimplified(reduce.matches||cores<8||window.innerWidth<1280);
    setMode(!!connection?.saveData||cores<=2||!webglAvailable()?'svg':'webgl');
   };
   let idle=0,timer=0;

@@ -4,7 +4,8 @@
 .brand-intro{position:fixed;inset:0;z-index:46;display:grid;place-items:center;pointer-events:none}
 .brand-intro-mark{width:min(280px,54vw);height:auto;color:#d5edbb}
 .rk-public .footer{position:relative;overflow:hidden}
-.footer-field{position:absolute;right:-30px;bottom:-40px;width:min(320px,46vw);color:#163828;pointer-events:none}
+.footer-field{position:absolute;right:-30px;bottom:-40px;z-index:0;width:min(320px,46vw);color:#163828;pointer-events:none}
+.rk-public .footer>.wrap{position:relative;z-index:1}
 .hero-field{position:absolute;z-index:3;top:10px;right:10px;width:min(260px,46%);height:148px;pointer-events:none;background:#07140fe8;border:1px solid #8fbf9d66;border-radius:4px;overflow:hidden}
 .hero-field-canvas,.hero-field canvas{width:100%!important;height:100%!important;touch-action:pan-y;pointer-events:auto}
 .hero-field-caption{position:absolute;left:8px;right:8px;bottom:34px;margin:0;padding:4px 6px;background:#07140fd4;color:#d7eadc;font-size:9px;letter-spacing:.08em;line-height:1.35;text-transform:uppercase;pointer-events:none}
@@ -57,7 +58,10 @@
  .rk-public .footer a:hover,.rk-public .footer a:focus-visible{background-size:100% 1px}
 }
 @media(max-width:1179px){
- .hero-field{display:none}
+ .hero-study .hero-field,.hero-study .hero-field canvas{pointer-events:none;touch-action:pan-y}
+}
+@media(prefers-reduced-motion:no-preference){
+ .hero-study .hero-field-fallback{animation:footer-spin 42s linear infinite}
 }
 @media(max-width:1050px){.manufacture-rail>span{transform:none}}
 .rk-public[data-motion-mode="light"] .manufacture-rail>span{transform:none}

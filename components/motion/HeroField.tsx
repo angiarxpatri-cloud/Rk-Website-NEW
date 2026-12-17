@@ -34,11 +34,13 @@ export default function HeroField(){
  useEffect(()=>{
   const reduce=matchMedia('(max-width:1179px)');
   const assess=()=>{
-   const motion=document.querySelector('.rk-public')?.getAttribute('data-motion-mode');
+   const root=document.querySelector('.rk-public');
+   const motion=root?.getAttribute('data-motion-mode');
+   const scene=root?.getAttribute('data-scene');
    const connection=(navigator as Navigator&{connection?:{saveData?:boolean}}).connection;
    const cores=navigator.hardwareConcurrency||4;
    if(reduce.matches||motion==='off'){setMode('off');return;}
-   if(motion==='light'){setMode('svg');return;}
+   if(motion==='light'||scene==='static'){setMode('svg');return;}
    setSimplified(cores<8||window.innerWidth<1280);
    setMode(!!connection?.saveData||cores<=2||!webglAvailable()?'svg':'webgl');
   };

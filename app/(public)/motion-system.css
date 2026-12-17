@@ -65,6 +65,20 @@
  .route-stage,.route-curtain,.brand-intro,.footer-field,.film-play,.hero-field-canvas{animation:none!important}
  .manufacture-rail>span{transform:none}
 }
+.rk-public[data-transition="instant"] .route-curtain,.rk-public[data-transition="fade"] .route-curtain,.rk-public[data-transition="minimal"] .route-curtain{display:none}
+.rk-public[data-transition="instant"] .route-stage{animation:none}
+.rk-public[data-transition="fade"] .route-stage{animation:route-fade .28s ease both}
+.rk-public[data-transition="minimal"] .route-stage{animation-duration:.16s}
+@keyframes route-fade{from{opacity:.94}to{opacity:1}}
+.rk-public[data-theme="paper"]{background:#f4f7f1}
+.rk-public[data-theme="paper"] .header{background:#fffffff2}
+.rk-public[data-transition="instant"] .route-curtain,.rk-public[data-transition="fade"] .route-curtain,.rk-public[data-transition="minimal"] .route-curtain{display:none}
+.rk-public[data-transition="instant"] .route-stage{animation:none}
+.rk-public[data-transition="fade"] .route-stage{animation:route-fade .28s ease both}
+.rk-public[data-transition="minimal"] .route-stage{animation-duration:.16s}
+@keyframes route-fade{from{opacity:.94}to{opacity:1}}
+.rk-public[data-theme="paper"]{background:#f4f7f1}
+.rk-public[data-theme="paper"] .header{background:#fffffff2}
 .rk-public[data-motion-mode="light"] .footer-field,.rk-public[data-motion-mode="light"] .brand-intro,.rk-public[data-motion-mode="light"] .route-curtain{display:none}
 .rk-public[data-motion-mode="light"] .route-stage{animation-duration:.22s}
 

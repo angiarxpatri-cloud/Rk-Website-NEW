@@ -44,12 +44,7 @@ function Study({playing,simplified}:{playing:boolean;simplified:boolean}){
   const leave=()=>{pointer.current.x=0;pointer.current.y=0;};
   el.addEventListener('pointermove',move);
   el.addEventListener('pointerleave',leave);
-  const section=document.getElementById('facility-hero');
-  let frame=0;
-  const onScroll=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{if(!section)return;const r=section.getBoundingClientRect();scroll.current=Math.min(1,Math.max(0,-r.top/Math.max(r.height,1)));});};
-  onScroll();
-  window.addEventListener('scroll',onScroll,{passive:true});
-  return()=>{el.removeEventListener('pointermove',move);el.removeEventListener('pointerleave',leave);window.removeEventListener('scroll',onScroll);cancelAnimationFrame(frame);fieldMat.dispose();pointMat.dispose();glassMat.dispose();};
+  return()=>{el.removeEventListener('pointermove',move);el.removeEventListener('pointerleave',leave);fieldMat.dispose();pointMat.dispose();glassMat.dispose();};
  },[gl,fieldMat,pointMat,glassMat]);
  const nodes=useMemo(()=>{
   const count=simplified?8:14;
@@ -84,7 +79,7 @@ function Study({playing,simplified}:{playing:boolean;simplified:boolean}){
  useFrame((_,delta)=>{
   const g=group.current;if(!g)return;
   const dt=Math.min(delta,.05);
-  if(playing){yaw.current+=dt*.22;born.current=Math.min(1,born.current+dt*.8);}
+  if(playing){yaw.current+=dt*.22;born.current=Math.min(1,born.current+dt*.8);scroll.current=(Math.sin(fieldMat.uniforms.uTime.value*.45)+1)*.5;}
   g.rotation.y=THREE.MathUtils.damp(g.rotation.y,yaw.current+pointer.current.x*.5,4,dt);
   g.rotation.x=THREE.MathUtils.damp(g.rotation.x,pointer.current.y*.25+scroll.current*.45,4,dt);
   g.position.y=THREE.MathUtils.damp(g.position.y,-scroll.current*.3,4,dt);

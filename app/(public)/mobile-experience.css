@@ -4,6 +4,10 @@
  .rk-public .facility-hero-inner{padding-top:12px;padding-bottom:12px}
  .rk-public .facility-copy{padding-top:12px}
  .rk-public .facility-media{max-height:42vh}
+ .rk-public .flagship-hero{height:auto;min-height:0;overflow:visible}
+ .rk-public .flagship-hero .facility-hero-inner{min-height:0;height:auto}
+ .rk-public .flagship-hero .flagship-stage{position:relative;inset:auto;min-height:180px}
+ .rk-public .flagship-hero .flagship-aperture{position:relative;aspect-ratio:16/9;max-height:42vh}
 }
 /* 16px fields at every width so a wide phone does not zoom the page on focus. */
 .rk-public .form :is(input:not([type=checkbox]):not([type=radio]),select,textarea),

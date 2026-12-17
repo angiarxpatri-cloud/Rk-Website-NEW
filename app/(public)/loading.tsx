@@ -1,1 +1,0 @@
-export default function Loading(){return <section className="wrap public-loading" aria-busy="true" aria-label="Loading website content"><p role="status" className="eyebrow">Loading RK Life Care…</p><div className="loading-editorial" aria-hidden="true"><div><span/><span/><span/></div><div className="loading-picture"/></div></section>}

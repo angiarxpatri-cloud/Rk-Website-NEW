@@ -2,37 +2,32 @@
 
 Date: 2026-12-16. Status: **PARTIAL**.
 
-Scores are a first-screen reading of `docs/screenshots/final/after/`, taken in headless Edge against `next dev`. They are not a Lighthouse score and not an award. The scale is 1–10 for hierarchy, brand fit, and whether the first screen is actually readable. A page can return HTTP 200 and still score low.
+Scores are a first-screen reading, 1–10, for hierarchy, brand fit, and whether the type can be read. They are not Lighthouse scores. Pages that were not reopened keep the earlier score and are marked as unchanged.
 
-The round “N” is the Next.js development mark. It is counted only where it covers content. It is absent from a production build.
+Re-scored pages use `docs/screenshots/targeted-blocker-closure/`, including the production locations frame. The round “N” appears only on shots taken in `next dev`. It is absent from `docs/screenshots/targeted-blocker-closure/production/`.
 
-| Page | First screen | Score | Limit |
+| Page | First screen now | Score | Limit |
 | --- | --- | --- | --- |
-| Homepage hero | Dark field, large serif headline, two actions, facility film with an explicit “not a product” label. | 8 | In `next dev`, the N mark covers “Watch original film”. |
-| Homepage introduction | Editorial split. The “01 / Our story” seal sits clear of the caption. The vials are labeled concept art. | 8 | Still a supplied illustration, not a new photograph. |
-| About | Light identity split. Delhi and Jhajjar sit in a dark panel. Current nav state is clear. | 8 | No photograph, by the story test. |
-| Products | Dark catalog hero, published count 34, human and veterinary links. | 8 | The product grid is below this frame and was not re-scored. |
-| Product, Cefazolin 500 mg | Light editorial header, strength as type, honest “verified photograph unavailable”. | 7 | The left panel is empty of a pack shot. |
-| Manufacturing | Dark hero, distinct from products. The side panel is the word “Precision” over a bar row. | 7.5 | No facility photograph in the hero. |
-| Infrastructure | Light hero, “Jhajjar.” panel, readable dark type. | 7.5 | Same industrial card language as manufacturing. |
-| Services | Dark hero plus a bordered statement. No shared film. | 8 | No service artwork. The test forbids one. |
-| Quality assurance | Dark split. “Quality without compromise” is type, not a certificate. | 7.5 | The right column repeats the quality-evidence pattern used on QC and certificates. |
-| Quality control | Mint field, distinct from QA. A blurred glass image starts at the bottom edge. | 7 | That image is cropped and unlabeled in this frame. |
-| Certificate | Warm paper, disclaimer that dates are not regulatory approval. | 7.5 | No certificate graphic. |
-| Global presence | Dark hero and an India mark naming Delhi and Jhajjar only. | 7.5 | The interactive globe is below the fold and was not opened here. |
-| Pharma exports | Same India panel and action pair as global presence, with its own headline. | 7 | The hero is a close variant of global presence, not a separate art direction. |
-| Gallery | Dark media hero, filters, “2 matching items”. | 6.5 | A large empty band sits before the film. The eyebrow says “MODULE 14”, which is an internal label. |
-| Blog | Dark journal hero, count 09, topic chips. | 8 | Covers were not generated. |
-| Article | Dark title, byline, reading bar, then the summary. | 7.5 | No cover image. The body is only starting in the frame. |
-| Contact | Dark invitation, email, phone, and the two cities. A network drawing starts underneath. | 7.5 | The form itself is below this frame and was not submitted. |
-| Search | Large “Search”, a real field, 74 results with 10 shown. | 7.5 | The first screen is mostly chrome. Result rows are only starting. |
-| Our locations | Address cards for Rohini and Jhajjar are readable. The hero is not. | 4 | Heading, crumb, and eyebrow are `#e5f1df` on `#eef4ec`. This is the only sampled page whose title fails on sight. |
-| Not found | Dark recovery, orbital mark, two ways back. | 8.5 | The screen is right. On `next dev` the HTTP status is still 200. |
-| Admin login | Split green panel and a disabled sign-in. The CMS-disabled note is visible. | 8 | The signed-in dashboard was not opened. |
-| Mobile home, 390 | Headline and actions stack. The film is in view and labeled as a generated cover. | 8 | Emulated width, not a phone. |
-| Mobile products, 390 | Count 34 stacks under the actions. | 7.5 | The N mark covers the start of “Veterinary dry injections”. |
-| Tablet home, products, contact, manufacturing | Overflow 0 at 768. | Not separately scored | These frames confirm fit. They were not given a second creative score. |
+| Our locations | Dark hero, light heading, compact Delhi–Jhajjar diagram labeled as not an export route, then the two published address plates. | 8 | Was 4. No map of other cities. |
+| Gallery | `MEDIA CENTER`, “2 published pieces”, filters, and the film plus one concept still. | 8 | Was 6.5. The film card starts at the bottom of the first screen. No extra items were invented. |
+| Product, Cefazolin 500 mg | Strength as the headline, a line-drawn vial marked “not a product photograph”, specification row, and enquiry actions. | 8 | Was 7. There is still no pack photograph. |
+| Quality control | Mint field, dark type, evidence column. The cropped blurred glass image is gone from this frame. | 8 | Was 7. The conceptual diagram sits below this frame. |
+| Pharma exports | Dark hero and a separate enquiry ledger. The copy says no overseas destination is shown. | 8 | Was 7. This is not the India mark used on global presence. |
+| Manufacturing | Dark hero and the typographic “Precision” panel. | 8 | Was 7.5. Still no facility photograph. |
+| Infrastructure | Light hero and a dark “Jhajjar.” panel. Readable dark heading. | 8 | Was 7.5. The panel is type, not a photograph of the plant. |
+| Homepage hero | Unchanged from the prior card. | 8 | Production frame has no development badge. |
+| Homepage introduction | Unchanged. The intro visual is `precision-studio`, not `studio-glass`. | 8 | Still a supplied illustration. |
+| About | Unchanged. | 8 | Story tests still forbid an editorial photograph. |
+| Products | Unchanged. | 8 | Grid below the frame was not re-scored. |
+| Services | Unchanged. | 8 | Tests still forbid a service image. |
+| Quality assurance | Not given a new first-screen score. The page now has its own diagram in the source. | 7.5 | The new diagram was not the frame that was scored. |
+| Certificate | Unchanged. | 7.5 | Still a document register. No seal was drawn. |
+| Global presence | Unchanged. India mark names Delhi and Jhajjar only. | 7.5 | The globe was opened separately and is not this first screen. |
+| Blog | Unchanged. | 8 | No new covers. |
+| Article | Unchanged. | 7.5 | No cover image. |
+| Contact | Unchanged. | 7.5 | The form was not successfully submitted. |
+| Search | Unchanged. | 7.5 | Not redesigned in this pass. |
+| Not found | Recovery screen unchanged. | 8.5 | Production HTTP status is now 404. |
+| Admin login | Unchanged. | 8 | CMS still disabled without a database. |
 
-No other public route was given a number. Category, service-detail, manufacturing-detail, news, and the rest of the catalog were not opened in this screenshot set. The earlier production crawl found 79 paths with no HTTP error. That crawl did not score their design.
-
-Homepage sections beyond the hero and the introduction were captured (`home-portfolio`, `home-capabilities`, `home-quality`, `home-global`, `home-partnership`, `home-scientific-visualization`) and are not given separate scores here. The page score above is the hero plus the introduction, which were the frames reviewed for this card.
+Widths in `docs/screenshots/targeted-blocker-closure/widths/` are emulated Edge viewports, not phones. They were not given a second creative score.

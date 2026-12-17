@@ -1,0 +1,14 @@
+{
+  "browser": "headless Edge emulation, not a physical device",
+  "widths": [
+    320,
+    360,
+    375,
+    412,
+    430
+  ],
+  "routes": [
+    "/gallery"
+  ],
+  "failures": []
+}

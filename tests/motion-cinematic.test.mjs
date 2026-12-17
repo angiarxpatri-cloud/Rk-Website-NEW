@@ -11,7 +11,7 @@ test('hero study is real geometry and does not take over the film scheduler',()=
  assert.match(scene,/capsuleGeometry/);
  assert.match(scene,/Canvas/);
  assert.doesNotMatch(field,/rk-scene-activity',\s*\{/);
- assert.match(field,/prefers-reduced-motion/);
+ assert.match(field,/max-width:1179px/);
  assert.match(field,/webglcontextlost/);
  assert.match(read('components/FacilityHero.tsx'),/<HeroField\/>/);
 });

@@ -26,13 +26,13 @@ export default function HeroField(){
  const host=useRef<HTMLDivElement>(null);
  const [mode,setMode]=useState<'pending'|'off'|'svg'|'webgl'>('pending');
  const [simplified,setSimplified]=useState(false);
- const [playing,setPlaying]=useState(true);
+ const playing=true;
  const [visible,setVisible]=useState(true);
  const [hidden,setHidden]=useState(false);
  const [yielded,setYielded]=useState(false);
  const [failed,setFailed]=useState(false);
  useEffect(()=>{
-  const reduce=matchMedia('(max-width:1179px), (prefers-reduced-motion: reduce)');
+  const reduce=matchMedia('(max-width:1179px)');
   const assess=()=>{
    const motion=document.querySelector('.rk-public')?.getAttribute('data-motion-mode');
    const connection=(navigator as Navigator&{connection?:{saveData?:boolean}}).connection;
@@ -64,8 +64,6 @@ export default function HeroField(){
  if(mode==='off'||mode==='pending')return null;
  const live=mode==='webgl'&&!failed&&!yielded&&visible&&!hidden;
  return <div className="hero-field" data-hero-field={failed?'fallback':live?'live':'svg'} ref={host}>
-  <p className="hero-field-caption">Conceptual orbital study. Not a chemical structure or a product.</p>
   {live?<FieldBoundary onFail={()=>setFailed(true)}><Scene playing={playing} simplified={simplified}/></FieldBoundary>:<ScientificMark className="hero-field-fallback"/>}
-  {mode==='webgl'&&!failed&&!yielded&&<button type="button" className="hero-field-pause" aria-pressed={!playing} onClick={()=>setPlaying(value=>!value)}>{playing?'Pause study':'Resume study'}</button>}
  </div>;
 }

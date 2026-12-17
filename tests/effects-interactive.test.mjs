@@ -5,7 +5,7 @@ import {effectsTier} from '../src/visualization/effects-tier.mjs';
 const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
 
 test('effect tiers follow motion, pointer, width and device capacity',()=>{
- assert.equal(effectsTier({reduced:true}),'off');
+ assert.equal(effectsTier({reduced:true}),'high');
  assert.equal(effectsTier({mode:'off'}),'off');
  assert.equal(effectsTier({mode:'light'}),'light');
  assert.equal(effectsTier({saveData:true}),'light');

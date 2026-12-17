@@ -64,7 +64,6 @@
 @media(prefers-reduced-motion:reduce){
  .route-stage,.route-curtain,.brand-intro,.footer-field,.film-play,.hero-field-canvas{animation:none!important}
  .manufacture-rail>span{transform:none}
- .hero-field{display:none}
 }
 .rk-public[data-motion-mode="light"] .footer-field,.rk-public[data-motion-mode="light"] .brand-intro,.rk-public[data-motion-mode="light"] .route-curtain{display:none}
 .rk-public[data-motion-mode="light"] .route-stage{animation-duration:.22s}

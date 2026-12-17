@@ -1,0 +1,175 @@
+{
+  "server": "http://127.0.0.1:3050",
+  "mode": "next start",
+  "browser": "headless Edge",
+  "http": [
+    {
+      "path": "/",
+      "status": 200,
+      "robots": "noindex, nofollow",
+      "noindex": false,
+      "devPortal": false,
+      "pageReady": false
+    },
+    {
+      "path": "/our-locations",
+      "status": 200,
+      "robots": "noindex, nofollow",
+      "noindex": false,
+      "devPortal": false,
+      "pageReady": false
+    },
+    {
+      "path": "/gallery",
+      "status": 200,
+      "robots": "noindex, nofollow",
+      "noindex": false,
+      "devPortal": false,
+      "pageReady": false
+    },
+    {
+      "path": "/product/cefazolin-for-injection-500mg",
+      "status": 200,
+      "robots": "noindex, nofollow",
+      "noindex": false,
+      "devPortal": false,
+      "pageReady": false
+    },
+    {
+      "path": "/manufacturing",
+      "status": 200,
+      "robots": "noindex, nofollow",
+      "noindex": false,
+      "devPortal": false,
+      "pageReady": false
+    },
+    {
+      "path": "/infrastructure",
+      "status": 200,
+      "robots": "noindex, nofollow",
+      "noindex": false,
+      "devPortal": false,
+      "pageReady": false
+    },
+    {
+      "path": "/this-page-does-not-exist",
+      "status": 404,
+      "robots": "noindex, nofollow",
+      "noindex": true,
+      "devPortal": false,
+      "pageReady": false
+    },
+    {
+      "path": "/product/not-a-real-product",
+      "status": 404,
+      "robots": "noindex, nofollow",
+      "noindex": true,
+      "devPortal": false,
+      "pageReady": false
+    },
+    {
+      "path": "/blog/not-a-real-article",
+      "status": 404,
+      "robots": "noindex, nofollow",
+      "noindex": true,
+      "devPortal": false,
+      "pageReady": false
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "robots": "noindex, nofollow",
+      "noindex": false,
+      "devPortal": false,
+      "pageReady": false
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "robots": "noindex, nofollow",
+      "noindex": false,
+      "devPortal": false,
+      "pageReady": false
+    },
+    {
+      "path": "/api/ready",
+      "status": 503,
+      "robots": "noindex, nofollow",
+      "noindex": false,
+      "devPortal": false,
+      "pageReady": false
+    },
+    {
+      "path": "/api/health",
+      "status": 200,
+      "robots": "noindex, nofollow",
+      "noindex": false,
+      "devPortal": false,
+      "pageReady": false
+    },
+    {
+      "path": "POST /api/enquiry invalid",
+      "status": 503,
+      "body": "{\"message\":\"Online submissions are not configured. Please use the contact details on our website.\"}"
+    }
+  ],
+  "visual": [
+    {
+      "path": "/our-locations",
+      "status": 200,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "h1": "Our locations",
+      "h1Color": "rgb(244, 250, 242)",
+      "heroBackground": "rgb(7, 20, 15)",
+      "overflow": 0,
+      "devBadge": false,
+      "pageReady": "",
+      "moduleLabel": false,
+      "mediaCenter": false
+    },
+    {
+      "path": "/gallery",
+      "status": 200,
+      "errors": [],
+      "h1": "Gallery and media center.",
+      "h1Color": "rgb(231, 243, 228)",
+      "heroBackground": "",
+      "overflow": 0,
+      "devBadge": false,
+      "pageReady": "",
+      "moduleLabel": false,
+      "mediaCenter": true
+    },
+    {
+      "path": "/infrastructure",
+      "status": 200,
+      "errors": [],
+      "h1": "Infrastructure for pharmaceutical manufacturing.",
+      "h1Color": "rgb(16, 45, 35)",
+      "heroBackground": "",
+      "overflow": 0,
+      "devBadge": false,
+      "pageReady": "",
+      "moduleLabel": false,
+      "mediaCenter": false
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "errors": [],
+      "h1": "Science with precision. Care with purpose.",
+      "h1Color": "rgb(255, 255, 255)",
+      "heroBackground": "rgba(0, 0, 0, 0)",
+      "overflow": 0,
+      "devBadge": false,
+      "pageReady": "",
+      "moduleLabel": false,
+      "mediaCenter": false
+    }
+  ],
+  "vial": {
+    "found": false
+  }
+}

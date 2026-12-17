@@ -1,0 +1,58 @@
+{
+  "browser": "headless Edge emulation, not a physical device",
+  "widths": [
+    320,
+    360,
+    375,
+    412,
+    430,
+    540,
+    768,
+    820,
+    1024,
+    1280,
+    1366,
+    1440,
+    1920,
+    2560
+  ],
+  "routes": [
+    "/",
+    "/our-locations",
+    "/gallery",
+    "/product/cefazolin-for-injection-500mg",
+    "/manufacturing",
+    "/infrastructure",
+    "/quality-control",
+    "/pharma-exports-from-india",
+    "/contact-us",
+    "/search"
+  ],
+  "failures": [
+    {
+      "width": 320,
+      "path": "/gallery",
+      "overflow": 143
+    },
+    {
+      "width": 360,
+      "path": "/gallery",
+      "overflow": 103
+    },
+    {
+      "width": 375,
+      "path": "/gallery",
+      "overflow": 88
+    },
+    {
+      "width": 412,
+      "path": "/gallery",
+      "overflow": 51
+    },
+    {
+      "width": 430,
+      "path": "/gallery",
+      "overflow": 33
+    }
+  ]
+}

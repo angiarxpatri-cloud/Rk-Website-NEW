@@ -1,0 +1,27 @@
+{
+  "browser": "headless Edge",
+  "server": "http://127.0.0.1:3050",
+  "scenes": [
+    {
+      "kind": "vial",
+      "canvas": true,
+      "width": 702,
+      "height": 560,
+      "status": "Interactive visualization"
+    },
+    {
+      "kind": "molecule",
+      "canvas": true,
+      "width": 702,
+      "height": 560,
+      "status": "Interactive visualization"
+    },
+    {
+      "kind": "globe",
+      "canvas": true,
+      "width": 702,
+      "height": 560,
+      "status": "Interactive visualization"
+    }
+  ]
+}

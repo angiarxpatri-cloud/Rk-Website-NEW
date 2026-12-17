@@ -1,34 +1,44 @@
 # Unresolved blockers
 
-Date: 2026-12-16. These are the items that are still open after the production check and the later visual pass. Closed items from earlier the same day (film-button name, globe-note contrast, footer contrast, homepage hydration badge, missing GSAP targets) are not listed again.
+Date: 2026-12-16, after the targeted closure pass. Closed items are listed first so the remaining work is not mixed with defects that were rechecked.
+
+## Closed in this pass
+
+| Item | Status | Evidence |
+| --- | --- | --- |
+| `/our-locations` hero contrast | FIXED AND VERIFIED | Production computed heading `rgb(244, 250, 242)` on `rgb(7, 20, 15)`, ratio 17.74:1. Screenshot: `docs/screenshots/targeted-blocker-closure/production/our-locations-plates.png`. |
+| Gallery internal label and empty band | FIXED AND VERIFIED | Public eyebrow `MEDIA CENTER`. `dialogOpen` 1 then Escape `dialogAfter` 0 in `browser-check.json`. |
+| Unknown URL HTTP 200 | FIXED AND VERIFIED | Production status 404 for an unknown page, an unknown product, and an unknown article. `production-smoke.json`. |
+| Production build after the motion fix | VERIFIED | `npm run build` exit 0. Build id `fIAhtrqYPxoMDvxFMJScT`. |
+| Shared live `studio-glass` placements | FIXED AND VERIFIED | Homepage intro is `precision-studio`. Vial poster is `/visuals/glass-detail.webp`. |
+| Interactive 3D not opened | VERIFIED | Production canvases for vial, molecule, and globe. `production-scenes.json`. |
+
+## Still open
 
 | Item | Status | What is still true |
 | --- | --- | --- |
-| `/our-locations` hero contrast | FAILED | `brand.css` paints `.pagehero-our-locations` headings, paragraphs, and crumbs `#e5f1df` for a dark hero. A later rule changes only the background to `#eef4ec`. The light type stays. The after screenshot shows “Our locations” and the breadcrumb nearly disappearing into the field. The address cards below remain readable. Infrastructure is on the light background and is not in the light-type rule, so it stays readable. |
-| Unknown URL HTTP status | FAILED on `next dev` | `/this-page-does-not-exist` renders the recovery screen and still returns HTTP 200. `notFound()` is called. No middleware was added. Production status was not remeasured. |
-| Production rebuild after the motion fix | NOT IMPLEMENTED | `PageReady` and the GSAP target guard landed while `next dev` was using `.next`. A second build in that directory was not run. The earlier build, before this fix, did exit 0. |
-| Lighthouse after the motion fix | NOT IMPLEMENTED | The last mobile numbers (Performance 100, LCP 1.8 s, SEO 58) predate this fix. One earlier run missed LCP at 2.8 s. INP was never measured. |
-| SEO 95 | FAILED | Score 58 while indexing is off. Turning indexing on was not approved. |
-| Firefox, WebKit, Safari | BLOCKED | Firefox is not installed. Playwright WebKit is not installed. Chrome is installed and was not used for this visual pass. Edge headless was. |
-| Physical phone or tablet | BLOCKED | Nothing was attached. 390 and 768 are emulated Edge widths. |
-| About and services artwork | NOT IMPLEMENTED | Story tests reject `EditorialImage` and generated image paths. No file was added. |
-| Science-study, vial poster, manufacturing band, article lattice, non-map global art | NOT IMPLEMENTED | Prompts are in `docs/FINAL_IMAGE_QUALITY_REPORT.md`. No file was fabricated. |
-| `studio-glass` on two homepage placements | PARTIAL | The hero test still requires that key. The stored audit still counts one reused family. |
-| Product photography | NOT IMPLEMENTED | The Cefazolin detail says a verified photograph is unavailable and shows the strength as text. |
-| Certificate and map art | NOT IMPLEMENTED | The certificate page is a document register. The globe does not draw export routes. |
-| Careers | NOT IMPLEMENTED | `publishedPaths` adds `/careers` only when vacancies exist. The published list is empty. No jobs were invented. |
-| Globe routes and a dated company timeline | NOT IMPLEMENTED | No verified routes or milestone years were on file. |
-| MongoDB | BLOCKED | `/api/ready` returned HTTP 503 `{"status":"unavailable"}`. No `.env.local`. No client connection and no writes. |
-| Signed-in admin | BLOCKED | Login renders and says the CMS is disabled. Create, edit, and publish were not opened. |
-| SMTP and WhatsApp | BLOCKED | SMTP is disabled and empty. No WhatsApp provider call exists. No message was sent. |
-| Newsletter and scheduled publish | BLOCKED | Unit tests pass. A live post cannot store a row without MongoDB and `NEWSLETTER_UNSUBSCRIBE_SECRET`. |
-| npm audit | PARTIAL | 1 critical, 3 high, 10 moderate from the earlier audit. `npm audit fix --force` was not run. Nothing here was exploited. |
-| Lint warnings | PARTIAL | The production build printed unused-symbol and `<img>` warnings. They did not fail the build. |
-| Dev Next mark | PARTIAL | The round “N” sits over the film link on the desktop homepage and over “Veterinary dry injections” on the mobile products shot. It exists only in `next dev`. |
-| Gallery lightbox | PARTIAL | `/gallery` rendered with 2 items. The lightbox was not opened again in this pass. |
-| Contact, quote, and enquiry submit | PARTIAL | The pages render. A submission was not sent, and delivery cannot succeed while SMTP and MongoDB are down. |
-| Full responsive matrix | PARTIAL | 320, 360, 375, 412, 430, 540, 820, 1024, 1280, 1366, 1920, and 2560 were not opened in the later pass. |
-| Public deploy | NOT IMPLEMENTED | Not approved. Indexing stays off. |
-| Modules 19–25 | NOT STARTED | No requirements were written down. |
+| npm audit majors | PARTIAL | mongodb 6.22.0 (critical, fix 7.10.0), nodemailer 7.0.13 (high, fix 10.6.7), zod 3.25.76 (high, fix 4.6.7), Next’s bundled postcss 8.4.31 (high, fix is Next 16). Cheerio and ESLint fixes are also major. `npm audit fix --force` was not run. Details: `docs/FINAL_DEPENDENCY_SECURITY_REPORT.md`. |
+| Lighthouse performance target | PARTIAL | Median mobile Performance 89. Worst run 87, with LCP 2.8 s on the facility hero image. Target was 90 and LCP at or under 2.5 s on the worst run. Accessibility 96 and Best Practices 96 met the 95 target. |
+| SEO score | PARTIAL | Median SEO 58. `is-crawlable` fails because indexing is intentionally off. `meta-description` failed on two of three runs because the tag is streamed after `</head>` (byte 65864 versus head end 1998) even though the full response contains it. |
+| Firefox, WebKit, Safari | BLOCKED | Firefox is not installed. Playwright WebKit is not installed. Chrome and Edge were used. This is not iPhone Safari testing. |
+| Physical phone or tablet | BLOCKED | Widths were emulated in headless Edge. No device was attached. |
+| About and services stills | NOT IMPLEMENTED | `tests` reject `EditorialImage` and generated paths on those stories. The restriction was kept. |
+| Generated stills still absent | NOT IMPLEMENTED | Science-study artwork, a new vial poster, a manufacturing band, an article lattice, non-map global art, about art, service art, article covers, and certificate decoration. No generator was available in this session. Procedural SVG was used only where it is labeled conceptual. |
+| Product photography | NOT IMPLEMENTED | Cefazolin still states that a verified photograph is unavailable. |
+| Certificate evidence and factory photographs | NOT IMPLEMENTED | No seal, accreditation mark, or facility photograph was drawn. |
+| Careers | NOT IMPLEMENTED | No published vacancy. The route stays unpublished. |
+| Dated milestones and export routes | NOT IMPLEMENTED | Only Delhi and Jhajjar are published. |
+| MongoDB | BLOCKED | `/api/ready` is 503. Copy `.env.example` to `.env.local` and supply `MONGODB_URI`, `MONGODB_DB=rklifecare_test`, and `CMS_ENABLED=true` on an isolated database. Do not point this at production data. |
+| Signed-in CMS | BLOCKED | Depends on the database and `RK_ADMIN_EMAIL` / `RK_ADMIN_PASSWORD` supplied as process variables, not committed. |
+| Enquiry storage | BLOCKED | Invalid and unconfigured `POST /api/enquiry` returned 503 and the message that online submissions are not configured. No lead row exists. |
+| SMTP | BLOCKED | `SMTP_ENABLED=false`. Needs `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `SMTP_FROM`, `ENQUIRY_NOTIFICATION_EMAIL`, and `SMTP_TEST_RECIPIENT` for any non-production send. |
+| WhatsApp | BLOCKED | `WHATSAPP_PROVIDER`, `WHATSAPP_TOKEN`, and `WHATSAPP_PHONE_NUMBER_ID` are empty. No provider call was made. |
+| Newsletter and scheduled publish | BLOCKED | Needs MongoDB plus `NEWSLETTER_UNSUBSCRIBE_SECRET`. Unit tests are not a live publish. |
+| Lint warnings | PARTIAL | Build exited 0 with unused-symbol and `<img>` warnings. Honeypot fields and native images that need `srcSet`, posters, or dialog sizing were left. |
+| GSAP timeline recording | PARTIAL | Hydration guard is set. A frame-by-frame timeline, reduced motion, and back/forward navigation were not recorded. |
+| Full production responsive matrix | PARTIAL | Gallery 320–430 was rechecked at overflow 0 on `next dev` after the film-mark fix. The other widths were measured before that fix, on the dev server. |
+| One console 404 on locations | PARTIAL | The first production smoke logged “Failed to load resource: 404” with no URL. A second `networkidle` pass recorded no response at status 400 or above. Not treated as a broken content image. |
+| Public deploy | NOT IMPLEMENTED | Not approved. |
+| Modules 19–25 | NOT STARTED | No specification. |
 
-The locations contrast is a code defect, not a missing asset. The other artwork rows stay open because a new still was not generated and the existing tests forbid placing one on About and Services.
+The Next.js development “N” badge is absent from the production screenshots. It is not a production defect.

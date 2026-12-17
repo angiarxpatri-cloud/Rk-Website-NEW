@@ -1,0 +1,249 @@
+{
+  "browser": "headless Edge",
+  "base": "http://127.0.0.1:3040",
+  "dialogOpen": 1,
+  "dialogAfter": 0,
+  "vial": {
+    "canvas": true,
+    "width": 796,
+    "height": 630,
+    "status": "Interactive visualization"
+  },
+  "rows": [
+    {
+      "path": "/our-locations",
+      "status": 200,
+      "errors": [
+        "Invalid DOM property `%s`. Did you mean `%s`? font-size fontSize",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "title": "Corporate Office & Manufacturing Facility in India | RK Life Care Inc",
+      "overflow": 0,
+      "h1": "Our locations",
+      "h1Color": "rgb(244, 250, 242)",
+      "heroBackground": "rgb(7, 20, 15)",
+      "moduleLabel": false,
+      "mediaCenter": false,
+      "canvases": 0,
+      "broken": 0
+    },
+    {
+      "path": "/gallery",
+      "status": 200,
+      "errors": [
+        "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`."
+      ],
+      "title": "Company Gallery | RK Life Care Inc",
+      "overflow": 0,
+      "h1": "Gallery and media center.",
+      "h1Color": "rgb(231, 243, 228)",
+      "heroBackground": "rgb(7, 20, 15)",
+      "moduleLabel": false,
+      "mediaCenter": true,
+      "canvases": 0,
+      "broken": 0
+    },
+    {
+      "path": "/product/cefazolin-for-injection-500mg",
+      "status": 200,
+      "errors": [],
+      "title": "Cefazolin for Injection 500mg | RK Life Care Inc",
+      "overflow": 0,
+      "h1": "Cefazolin for Injection 500mg",
+      "h1Color": "rgb(20, 47, 34)",
+      "heroBackground": "",
+      "moduleLabel": false,
+      "mediaCenter": false,
+      "canvases": 0,
+      "broken": 0
+    },
+    {
+      "path": "/manufacturing",
+      "status": 200,
+      "errors": [],
+      "title": "Pharmaceutical Manufacturing Capabilities in India | RK Life Care Inc",
+      "overflow": 0,
+      "h1": "Engineered for precision. Committed to excellence.",
+      "h1Color": "rgb(248, 250, 245)",
+      "heroBackground": "rgb(16, 45, 35)",
+      "moduleLabel": false,
+      "mediaCenter": false,
+      "canvases": 0,
+      "broken": 0
+    },
+    {
+      "path": "/infrastructure",
+      "status": 200,
+      "errors": [],
+      "title": "Pharmaceutical Manufacturing Facility in Haryana | RK Life Care Inc",
+      "overflow": 0,
+      "h1": "Infrastructure for pharmaceutical manufacturing.",
+      "h1Color": "rgb(16, 45, 35)",
+      "heroBackground": "rgb(241, 245, 239)",
+      "moduleLabel": false,
+      "mediaCenter": false,
+      "canvases": 0,
+      "broken": 0
+    },
+    {
+      "path": "/quality-assurance",
+      "status": 200,
+      "errors": [],
+      "title": "Quality Assurance | RK Life Care Inc",
+      "overflow": 0,
+      "h1": "Precision in every detail. Commitment in every process.",
+      "h1Color": "rgb(255, 255, 255)",
+      "heroBackground": "rgb(16, 45, 35)",
+      "moduleLabel": false,
+      "mediaCenter": false,
+      "canvases": 0,
+      "broken": 0
+    },
+    {
+      "path": "/quality-control",
+      "status": 200,
+      "errors": [],
+      "title": "Quality Control | RK Life Care Inc",
+      "overflow": 0,
+      "h1": "Quality control in focus.",
+      "h1Color": "rgb(20, 36, 28)",
+      "heroBackground": "rgb(228, 239, 230)",
+      "moduleLabel": false,
+      "mediaCenter": false,
+      "canvases": 0,
+      "broken": 0
+    },
+    {
+      "path": "/certificate",
+      "status": 200,
+      "errors": [],
+      "title": "Quality & Certification Documents | RK Life Care Inc",
+      "overflow": 0,
+      "h1": "Documents, not just claims.",
+      "h1Color": "rgb(20, 36, 28)",
+      "heroBackground": "rgb(246, 241, 232)",
+      "moduleLabel": false,
+      "mediaCenter": false,
+      "canvases": 0,
+      "broken": 0
+    },
+    {
+      "path": "/global-presence",
+      "status": 200,
+      "errors": [],
+      "title": "Global presence & international business | RK Life Care Inc",
+      "overflow": 0,
+      "h1": "Science beyond borders. Built for international collaboration.",
+      "h1Color": "rgb(255, 255, 255)",
+      "heroBackground": "rgb(16, 45, 35)",
+      "moduleLabel": false,
+      "mediaCenter": false,
+      "canvases": 0,
+      "broken": 0
+    },
+    {
+      "path": "/pharma-exports-from-india",
+      "status": 200,
+      "errors": [],
+      "title": "Pharma exports | RK Life Care Inc",
+      "overflow": 0,
+      "h1": "Pharmaceutical exports. Business without borders.",
+      "h1Color": "rgb(255, 255, 255)",
+      "heroBackground": "rgb(20, 53, 38)",
+      "moduleLabel": false,
+      "mediaCenter": false,
+      "canvases": 0,
+      "broken": 0
+    },
+    {
+      "path": "/this-page-does-not-exist",
+      "status": 404,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "title": "",
+      "overflow": 0,
+      "h1": "Let’s get you back on track.",
+      "h1Color": "rgb(244, 250, 242)",
+      "heroBackground": "",
+      "moduleLabel": false,
+      "mediaCenter": false,
+      "canvases": 0,
+      "broken": 0
+    },
+    {
+      "path": "/product/not-a-real-product",
+      "status": 404,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "title": "",
+      "overflow": 0,
+      "h1": "Let’s get you back on track.",
+      "h1Color": "rgb(244, 250, 242)",
+      "heroBackground": "",
+      "moduleLabel": false,
+      "mediaCenter": false,
+      "canvases": 0,
+      "broken": 0
+    },
+    {
+      "path": "/blog/not-a-real-article",
+      "status": 404,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "title": "",
+      "overflow": 0,
+      "h1": "Let’s get you back on track.",
+      "h1Color": "rgb(244, 250, 242)",
+      "heroBackground": "",
+      "moduleLabel": false,
+      "mediaCenter": false,
+      "canvases": 0,
+      "broken": 0
+    },
+    {
+      "path": "/products",
+      "status": 200,
+      "errors": [],
+      "title": "Human & Veterinary Dry Injection Product Portfolio | RK Life Care Inc",
+      "overflow": 0,
+      "h1": "Precision in every product.",
+      "h1Color": "rgb(229, 241, 223)",
+      "heroBackground": "",
+      "moduleLabel": false,
+      "mediaCenter": false,
+      "canvases": 0,
+      "broken": 0
+    },
+    {
+      "path": "/about-us",
+      "status": 200,
+      "errors": [],
+      "title": "About Our Pharmaceutical Manufacturing Company | RK Life Care Inc",
+      "overflow": 0,
+      "h1": "Driven by science. Defined by commitment.",
+      "h1Color": "rgb(16, 45, 35)",
+      "heroBackground": "",
+      "moduleLabel": false,
+      "mediaCenter": false,
+      "canvases": 0,
+      "broken": 0
+    },
+    {
+      "path": "/services",
+      "status": 200,
+      "errors": [],
+      "title": "Pharmaceutical Manufacturing & Export Services | RK Life Care Inc",
+      "overflow": 0,
+      "h1": "Manufacturing excellence. Built around your business.",
+      "h1Color": "rgb(248, 250, 245)",
+      "heroBackground": "",
+      "moduleLabel": false,
+      "mediaCenter": false,
+      "canvases": 0,
+      "broken": 0
+    }
+  ]
+}

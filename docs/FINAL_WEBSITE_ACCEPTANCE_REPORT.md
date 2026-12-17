@@ -2,65 +2,52 @@
 
 Date: 2026-12-16. Overall status: **PARTIAL**. Public launch: **not accepted**.
 
-The public site renders as a coherent pharmaceutical site. Sampled routes return content, the test suite passes, and an earlier production build did start. That is not the same as a finished launch. Database, mail, indexing, unique artwork, one contrast failure, and device coverage are still open.
+The recorded contrast defect, the gallery public label, and the unknown-URL status are fixed and were checked again on a fresh production server. Database, mail, newsletter, signed-in CMS, physical devices, Firefox, and Playwright WebKit remain blocked. Indexing stays off.
 
-Two checks from the same day are kept separate. The later visual pass did not repeat the production build or Lighthouse.
+Recovery checkpoint before these edits: `a37d8f2`. Tests after the edits: `node --test tests/*.test.mjs` — 310 passed, 0 failed. `npm run build` exited 0. Production server: `next start` at `http://127.0.0.1:3050`, build id `fIAhtrqYPxoMDvxFMJScT`. Evidence: `docs/evidence/targeted-blocker-closure/`. Screenshots: `docs/screenshots/targeted-blocker-closure/`.
 
-## Later visual pass
+## Previously unresolved requirements
 
-Server: `next dev` at `http://127.0.0.1:3040`. Browser: headless Edge. Checkpoint before the motion edits: `fa8a4e1`. Evidence: `docs/evidence/final-verification/after-routes.json` and `docs/screenshots/final/after/`.
-
-| Check | Result |
-| --- | --- |
-| Routes opened | 20, including home, about, products, one product, manufacturing, services, quality, certificate, global presence, gallery, blog, one article, contact, search, infrastructure, locations, exports, an unknown URL, and admin login |
-| HTTP on those routes | 200, including the unknown URL |
-| Console errors after the motion fix | None on those routes |
-| Broken images | None on those routes |
-| Horizontal overflow | 0 at 1440 on all 20, and at 768 and 390 on home, products, contact, and manufacturing |
-| TypeScript | `npx tsc --noEmit` exited 0 |
-| Tests | 303 passed, 0 failed |
-| Homepage hydration badge | The red “1 Issue” badge is gone from the after homepage screenshot |
-| Canvases on first paint | 0. The 3D scenes stay opt-in and were not opened in this pass |
-
-## Earlier production pass
-
-This was measured on `http://127.0.0.1:3010` before the later `next dev` session. It was not repeated after the motion fix. Sources: `docs/FINAL_PRODUCTION_ACCEPTANCE_REPORT.md`, `docs/FINAL_VISUAL_ACCEPTANCE_REPORT.md`, `docs/FINAL_DEEP_AUDIT_REPORT.md`.
-
-| Check | Result |
-| --- | --- |
-| `npm run build` | Exit 0. TypeScript and ESLint errors clean. Unused-symbol and `<img>` warnings remain |
-| `npm test` at that point | 291 passed, 0 failed |
-| Public crawl | 79 same-origin paths, no HTTP 4xx or 5xx |
-| Logged-out admin | Redirects to login. The login screen says the CMS is disabled |
-| Corporate film file | Not overwritten |
-| Mobile Lighthouse, one run after the footer contrast fix | Performance 100, Accessibility 100, Best Practices 100, SEO 58, LCP 1.8 s, CLS 0, TBT 60 ms |
-| Earlier mobile run on the same day, before that footer fix | Performance 92, LCP 2.8 s, Accessibility 100 after the film-name and globe-note fixes |
-
-Lighthouse was Headless Chrome, mobile 412×823, simulated slow 4G, 4× CPU. Scores moved between runs. Field Core Web Vitals and INP were not measured.
-
-## Gates
-
-| Gate | Status | Reading |
+| Requirement | Status | Result |
 | --- | --- | --- |
-| Public pages render | VERIFIED for the sampled set | Content, titles, and a main heading are present |
-| No console error on the sampled set | VERIFIED | After motion waits for `data-page-ready` |
-| No broken image on the sampled set | VERIFIED | |
-| Overflow on the sampled widths | VERIFIED | Full width list was not opened |
-| Production build | VERIFIED earlier the same day | Not rebuilt after the motion fix, because `next dev` was using `.next` |
-| Lighthouse performance and accessibility | VERIFIED on one post-fix mobile run | Not remeasured after the motion fix |
-| LCP at or under 2.5 s | Mixed | 2.8 s on one run, 1.8 s on the later run. Not stable enough to close |
-| SEO 95 | FAILED | Score 58. Indexing is off on purpose |
-| Unknown URL returns 404 | FAILED on `next dev` | The not-found screen renders. The HTTP status stayed 200. Production status was not remeasured |
-| Locations hero contrast | FAILED | Light type `#e5f1df` remains on the light field `#eef4ec`. See the blocker list |
-| Unique artwork | PARTIAL | `studio-glass` is still shared. About, services, packaging, certificates, and maps have no new stills |
-| Firefox, WebKit, Safari, physical devices | BLOCKED | Not installed or not attached. Emulated widths are not devices |
-| Signed-in CMS, MongoDB, SMTP, WhatsApp | BLOCKED | `/api/ready` was unavailable. No write and no send |
-| Careers | NOT IMPLEMENTED | No published vacancies. None were invented |
-| Modules 19–25 | NOT STARTED | No specification in the repository |
-| Public deploy | NOT IMPLEMENTED | Not approved |
+| Locations hero contrast | FIXED AND VERIFIED | Heading `rgb(244, 250, 242)` on `rgb(7, 20, 15)`. Contrast 17.74:1. Infrastructure heading stayed dark on the light field, 13.40:1. |
+| Gallery public label, empty band, two-item layout, lightbox | FIXED AND VERIFIED | Eyebrow is `MEDIA CENTER`. Lightbox opened and Escape closed it on `next dev`. Production page shows the public label and overflow 0 at 1440. |
+| Dependency vulnerabilities | PARTIAL | Fresh audit: 1 critical, 3 high, 10 moderate. Every available fix is a semver-major upgrade. None was forced. |
+| Unknown URL HTTP status | FIXED AND VERIFIED | Production `GET` returned 404 for `/this-page-does-not-exist`, `/product/not-a-real-product`, and `/blog/not-a-real-article`. Known routes returned 200. |
+| Product detail composition | FIXED AND VERIFIED | Cefazolin 500 mg uses a labeled conceptual mark and still says a verified photograph is unavailable. |
+| Manufacturing and infrastructure | PARTIAL | The two heroes are different. No factory photograph and no new manufacturing still were created. |
+| QA, QC, certificates | PARTIAL | QC no longer shows the cropped blurred glass. Diagrams are labeled conceptual. The certificate page remains a document register. Private document delivery was not exercised against a database. |
+| Pharma exports versus global presence | FIXED AND VERIFIED | Exports uses an enquiry ledger and states that no overseas destination is shown. Global presence keeps Delhi and Jhajjar only. |
+| Duplicate `studio-glass` | FIXED AND VERIFIED | The live homepage intro uses `precision-studio`. The vial poster uses `glass-detail.webp`. `CinematicHero` is not mounted and still keeps the `studio-glass` key the hero test requires. |
+| About and services artwork | NOT IMPLEMENTED | Story tests reject `EditorialImage` and generated image paths. Those tests were left in place. Procedural viewers already on those pages were kept. |
+| Missing generated stills | NOT IMPLEMENTED | No image generator was called. Procedural SVG on locations, the product mark, and the quality diagrams is not photorealistic artwork. |
+| Interactive 3D | VERIFIED | On the production homepage, vial, molecule, and globe each created a canvas and reported “Interactive visualization”. First paint still has no canvas until Explore 3D is chosen. |
+| GSAP and page transitions | PARTIAL | `data-page-ready` is present after hydration and does not block the 3D viewers. Full timeline, back/forward, and reduced-motion recordings were not captured. |
+| MongoDB | BLOCKED | `/api/ready` returned 503. No `.env.local`. No database process. |
+| Signed-in CMS | BLOCKED | Login renders. No administrator session was created. |
+| Contact, quote, enquiry submit | BLOCKED | `POST /api/enquiry` returned 503: submissions are not configured. No row was stored. |
+| SMTP and WhatsApp | BLOCKED | Both providers are disabled and have no credentials. No message was sent. |
+| Newsletter and scheduled publish | BLOCKED | `NEWSLETTER_UNSUBSCRIBE_SECRET` is unset and MongoDB is unavailable. |
+| Responsive matrix | PARTIAL | The dev matrix covered the requested widths. Gallery overflow at 320–430 was fixed and rechecked at 0. The full matrix was not repeated on the production server. Emulation only. |
+| Cross-browser | PARTIAL | Headless Edge and headless Chrome (Lighthouse). Firefox and Playwright WebKit are not installed. No physical phone or tablet. |
+| Production build | VERIFIED | Fresh `npm run build` exited 0 after the motion and not-found changes. No Next.js development badge on the production pages. |
+| Lighthouse | PARTIAL | Median mobile Performance 89, Accessibility 96, Best Practices 96, SEO 58, LCP 1.8 s, CLS 0. Worst LCP 2.8 s. These are lab numbers, not field INP. |
+| SEO without indexing | PARTIAL | `SEO_INDEXING` stays false. `is-crawlable` fails because of that. The description tag is in the response but streamed after `</head>`, so Lighthouse sometimes scores `meta-description` as missing. |
+| Careers and modules 19–25 | NOT IMPLEMENTED / NOT STARTED | No vacancy was invented. No requirements exist for modules 19–25. |
+| Public deploy | NOT IMPLEMENTED | Not requested. |
 
-## Decision
+## What was preserved
 
-Do not deploy. Keep indexing disabled until a real HTTPS host is explicitly approved. Connect an isolated database before treating the CMS, newsletter, or lead form as verified. Fix the locations hero contrast before calling the visual pass accepted.
+303 earlier tests still pass, and 7 new acceptance tests pass with them (310 total). TypeScript checking is part of the production build, which exited 0. The corporate film file was not replaced. Indexing was not turned on. No credentials were written.
 
-The pages that did render, and how they look, are in `docs/FINAL_PAGE_DESIGN_SCORECARD.md`. What is still open is in `docs/FINAL_UNRESOLVED_BLOCKERS.md`. Module status is in `docs/FINAL_MODULE_COMPLETION_TRACKER.md`.
+## SEO launch checklist
+
+Do this only after the project owner names a real HTTPS host. Leave `SEO_INDEXING=false` until then.
+
+1. Set `SITE_URL` and `ADMIN_ORIGIN` to that exact `https://` origin. `indexingEnabled()` also requires `RK_ENV=production` and `NODE_ENV=production`.
+2. Confirm each public title, description, canonical, and Open Graph tag in the first `<head>`, not only in a later streamed chunk.
+3. Confirm JSON-LD still matches published products and does not add export countries.
+4. Confirm `/robots.txt` changes from `Disallow: /` to the allow rules, and that `/sitemap.xml` omits drafts, search, admin, and unpublished careers.
+5. Confirm `/admin` and certificate file routes stay `noindex`.
+6. Re-run Lighthouse. The current SEO 58 is mostly the intentional `noindex` result (`is-crawlable`). Do not treat a higher score from enabling indexing as a content fix.
+7. Submit the sitemap only after the host, TLS certificate, and robots file match the live origin.

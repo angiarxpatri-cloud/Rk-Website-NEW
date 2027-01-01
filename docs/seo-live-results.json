@@ -1,0 +1,5373 @@
+{
+  "origin": "http://127.0.0.1:3040",
+  "mode": "staging",
+  "pages": 80,
+  "passed": 894,
+  "failed": 0,
+  "checks": [
+    {
+      "path": "/robots.txt",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/robots.txt",
+      "check": "environment policy",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/sitemap.xml",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/sitemap.xml",
+      "check": "sitemap entries",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "path": "/sitemap.xml",
+      "check": "unique entries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040"
+    },
+    {
+      "path": "/",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/about-us",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/about-us",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/about-us",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/about-us",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/about-us"
+    },
+    {
+      "path": "/about-us",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/about-us",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/about-us",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/about-us",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/about-us",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/about-us",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/about-us",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/manufacturing",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/manufacturing",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/manufacturing",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/manufacturing",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/manufacturing"
+    },
+    {
+      "path": "/manufacturing",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/manufacturing",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/manufacturing",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/manufacturing",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/manufacturing",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/manufacturing",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/manufacturing",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/services",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/services",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/services",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/services",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/services"
+    },
+    {
+      "path": "/services",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/services",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/services",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/services",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/services",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/services",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/services",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/products",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/products",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/products",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/products",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/products"
+    },
+    {
+      "path": "/products",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/products",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/products",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/products",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/products",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/products",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/products",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/quality-assurance",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/quality-assurance",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/quality-assurance",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/quality-assurance",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/quality-assurance"
+    },
+    {
+      "path": "/quality-assurance",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/quality-assurance",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/quality-assurance",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/quality-assurance",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/quality-assurance",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/quality-assurance",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/quality-assurance",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/quality-control",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/quality-control",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/quality-control",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/quality-control",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/quality-control"
+    },
+    {
+      "path": "/quality-control",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/quality-control",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/quality-control",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/quality-control",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/quality-control",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/quality-control",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/quality-control",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/certificate",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/certificate",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/certificate",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/certificate",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/certificate"
+    },
+    {
+      "path": "/certificate",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/certificate",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/certificate",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/certificate",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/certificate",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/certificate",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/certificate",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/news",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/news",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/news",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/news",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/news"
+    },
+    {
+      "path": "/news",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/news",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/news",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/news",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/news",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/news",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/news",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/blog",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/blog",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/blog"
+    },
+    {
+      "path": "/blog",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/blog",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/business-enquiry",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/business-enquiry",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/business-enquiry",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/business-enquiry",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/business-enquiry"
+    },
+    {
+      "path": "/business-enquiry",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/business-enquiry",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/business-enquiry",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/business-enquiry",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/business-enquiry",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/business-enquiry",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/business-enquiry",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/request-a-quote",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/request-a-quote",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/request-a-quote",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/request-a-quote",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/request-a-quote"
+    },
+    {
+      "path": "/request-a-quote",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/request-a-quote",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/request-a-quote",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/request-a-quote",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/request-a-quote",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/request-a-quote",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/request-a-quote",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/contact-us",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/contact-us",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/contact-us",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/contact-us",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/contact-us"
+    },
+    {
+      "path": "/contact-us",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/contact-us",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/contact-us",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/contact-us",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/contact-us",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/contact-us",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/contact-us",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/global-presence",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/global-presence",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/global-presence",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/global-presence",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/global-presence"
+    },
+    {
+      "path": "/global-presence",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/global-presence",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/global-presence",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/global-presence",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/global-presence",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/global-presence",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/global-presence",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/our-locations",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/our-locations",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/our-locations",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/our-locations",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/our-locations"
+    },
+    {
+      "path": "/our-locations",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/our-locations",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/our-locations",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/our-locations",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/our-locations",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/our-locations",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/our-locations",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/site-map",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/site-map",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/site-map",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/site-map",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/site-map"
+    },
+    {
+      "path": "/site-map",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/site-map",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/site-map",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/site-map",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/site-map",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/site-map",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/site-map",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/privacy-policy",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/privacy-policy",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/privacy-policy",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/privacy-policy",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/privacy-policy"
+    },
+    {
+      "path": "/privacy-policy",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/privacy-policy",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/privacy-policy",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/privacy-policy",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/privacy-policy",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/privacy-policy",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/privacy-policy",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/terms-and-conditions",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/terms-and-conditions",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/terms-and-conditions",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/terms-and-conditions",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/terms-and-conditions"
+    },
+    {
+      "path": "/terms-and-conditions",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/terms-and-conditions",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/terms-and-conditions",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/terms-and-conditions",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/terms-and-conditions",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/terms-and-conditions",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/terms-and-conditions",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/infrastructure",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/infrastructure",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/infrastructure",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/infrastructure",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/infrastructure"
+    },
+    {
+      "path": "/infrastructure",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/infrastructure",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/infrastructure",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/infrastructure",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/infrastructure",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/infrastructure",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/infrastructure",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/search",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/search",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/search",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/search",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/search"
+    },
+    {
+      "path": "/search",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/search",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/search",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/search",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/search",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/search",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/search",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/human-dry-injection",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/human-dry-injection",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/human-dry-injection",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/human-dry-injection",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/human-dry-injection"
+    },
+    {
+      "path": "/human-dry-injection",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/human-dry-injection",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/human-dry-injection",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/human-dry-injection",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/human-dry-injection",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/human-dry-injection",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/human-dry-injection",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/veterinary-dry-injections",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/veterinary-dry-injections",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/veterinary-dry-injections",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/veterinary-dry-injections",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/veterinary-dry-injections"
+    },
+    {
+      "path": "/veterinary-dry-injections",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/veterinary-dry-injections",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/veterinary-dry-injections",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/veterinary-dry-injections",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/veterinary-dry-injections",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/veterinary-dry-injections",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/veterinary-dry-injections",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/third-party-pharma-manufacturing-in-india",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/third-party-pharma-manufacturing-in-india",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/third-party-pharma-manufacturing-in-india",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/third-party-pharma-manufacturing-in-india",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/third-party-pharma-manufacturing-in-india"
+    },
+    {
+      "path": "/third-party-pharma-manufacturing-in-india",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/third-party-pharma-manufacturing-in-india",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/third-party-pharma-manufacturing-in-india",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/third-party-pharma-manufacturing-in-india",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/third-party-pharma-manufacturing-in-india",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/third-party-pharma-manufacturing-in-india",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/third-party-pharma-manufacturing-in-india",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/private-label-pharmaceutical-manufacturing-in-india",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/private-label-pharmaceutical-manufacturing-in-india",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/private-label-pharmaceutical-manufacturing-in-india",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/private-label-pharmaceutical-manufacturing-in-india",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/private-label-pharmaceutical-manufacturing-in-india"
+    },
+    {
+      "path": "/private-label-pharmaceutical-manufacturing-in-india",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/private-label-pharmaceutical-manufacturing-in-india",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/private-label-pharmaceutical-manufacturing-in-india",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/private-label-pharmaceutical-manufacturing-in-india",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/private-label-pharmaceutical-manufacturing-in-india",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/private-label-pharmaceutical-manufacturing-in-india",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/private-label-pharmaceutical-manufacturing-in-india",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/pharma-contract-manufacturing-in-india",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/pharma-contract-manufacturing-in-india",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pharma-contract-manufacturing-in-india",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pharma-contract-manufacturing-in-india",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/pharma-contract-manufacturing-in-india"
+    },
+    {
+      "path": "/pharma-contract-manufacturing-in-india",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/pharma-contract-manufacturing-in-india",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pharma-contract-manufacturing-in-india",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pharma-contract-manufacturing-in-india",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pharma-contract-manufacturing-in-india",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pharma-contract-manufacturing-in-india",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pharma-contract-manufacturing-in-india",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/pharma-exports-from-india",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/pharma-exports-from-india",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pharma-exports-from-india",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pharma-exports-from-india",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/pharma-exports-from-india"
+    },
+    {
+      "path": "/pharma-exports-from-india",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/pharma-exports-from-india",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pharma-exports-from-india",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pharma-exports-from-india",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pharma-exports-from-india",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pharma-exports-from-india",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pharma-exports-from-india",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/pcd-pharma-franchise-in-india",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/pcd-pharma-franchise-in-india",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pcd-pharma-franchise-in-india",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pcd-pharma-franchise-in-india",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/pcd-pharma-franchise-in-india"
+    },
+    {
+      "path": "/pcd-pharma-franchise-in-india",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/pcd-pharma-franchise-in-india",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pcd-pharma-franchise-in-india",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pcd-pharma-franchise-in-india",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pcd-pharma-franchise-in-india",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pcd-pharma-franchise-in-india",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/pcd-pharma-franchise-in-india",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/dry-injection-manufacturing",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/dry-injection-manufacturing",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/dry-injection-manufacturing",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/dry-injection-manufacturing",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/dry-injection-manufacturing"
+    },
+    {
+      "path": "/dry-injection-manufacturing",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/dry-injection-manufacturing",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/dry-injection-manufacturing",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/dry-injection-manufacturing",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/dry-injection-manufacturing",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/dry-injection-manufacturing",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/dry-injection-manufacturing",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/generic-product-manufacturing",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/generic-product-manufacturing",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/generic-product-manufacturing",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/generic-product-manufacturing",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/generic-product-manufacturing"
+    },
+    {
+      "path": "/generic-product-manufacturing",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/generic-product-manufacturing",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/generic-product-manufacturing",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/generic-product-manufacturing",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/generic-product-manufacturing",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/generic-product-manufacturing",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/generic-product-manufacturing",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/injection-manufacturer-in-india",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/injection-manufacturer-in-india",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/injection-manufacturer-in-india",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/injection-manufacturer-in-india",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/injection-manufacturer-in-india"
+    },
+    {
+      "path": "/injection-manufacturer-in-india",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/injection-manufacturer-in-india",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/injection-manufacturer-in-india",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/injection-manufacturer-in-india",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/injection-manufacturer-in-india",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/injection-manufacturer-in-india",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/injection-manufacturer-in-india",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/veterinary-injection-manufacturing",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/veterinary-injection-manufacturing",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/veterinary-injection-manufacturing",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/veterinary-injection-manufacturing",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/veterinary-injection-manufacturing"
+    },
+    {
+      "path": "/veterinary-injection-manufacturing",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/veterinary-injection-manufacturing",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/veterinary-injection-manufacturing",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/veterinary-injection-manufacturing",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/veterinary-injection-manufacturing",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/veterinary-injection-manufacturing",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/veterinary-injection-manufacturing",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-500mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-500mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-500mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-500mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/cefuroxime-sodium-for-injection-500mg"
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-500mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-500mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-500mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-500mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-500mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-500mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-500mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-250mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-250mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-250mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-250mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/cefuroxime-sodium-for-injection-250mg"
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-250mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-250mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-250mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-250mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-250mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-250mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-250mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1500mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1500mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1500mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1500mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/cefuroxime-sodium-for-injection-1500mg"
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1500mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1500mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1500mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1500mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1500mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1500mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1500mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1000mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1000mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1000mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1000mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/cefuroxime-sodium-for-injection-1000mg"
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1000mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1000mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1000mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1000mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1000mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1000mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefuroxime-sodium-for-injection-1000mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-125mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-125mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-125mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-125mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/ceftriaxone-sodium-for-injection-125mg"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-125mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-125mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-125mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-125mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-125mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-125mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-125mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-tazobactam-sodium-for-injection-281-5mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-750mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-sulbactam-sodium-for-injection-187-5mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-500mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-500mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-500mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-500mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/ceftiofur-sodium-for-injection-500mg"
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-500mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-500mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-500mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-500mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-500mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-500mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-500mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-1000mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-1000mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-1000mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-1000mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/ceftazidime-pentahydrate-for-injection-1000mg"
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-1000mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-1000mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-1000mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-1000mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-1000mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-1000mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-1000mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/cefpirome-sulphate-sulbactam-for-injection-750mg"
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbactam-for-injection-750mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-1000mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-1000mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-1000mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-1000mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/cefotaxime-sodium-for-injection-1000mg"
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-1000mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-1000mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-1000mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-1000mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-1000mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-1000mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-1000mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-500mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-500mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-500mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-500mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/cefotaxime-sodium-for-injection-500mg"
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-500mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-500mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-500mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-500mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-500mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-500mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-for-injection-500mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/cefoperazone-sodium-for-injection-1000mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/cefoperazone-sodium-for-injection-1000mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-for-injection-1000mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-for-injection-1000mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/cefoperazone-sodium-for-injection-1000mg"
+    },
+    {
+      "path": "/product/cefoperazone-sodium-for-injection-1000mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/cefoperazone-sodium-for-injection-1000mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-for-injection-1000mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-for-injection-1000mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-for-injection-1000mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-for-injection-1000mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-for-injection-1000mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg"
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg"
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-tazobactam-sodium-for-injection-281-25mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg"
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefepime-hydrochloride-and-sulbactam-sodium-for-injection-usp-1500mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/cefazolin-for-injection-500mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/cefazolin-for-injection-500mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefazolin-for-injection-500mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefazolin-for-injection-500mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/cefazolin-for-injection-500mg"
+    },
+    {
+      "path": "/product/cefazolin-for-injection-500mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/cefazolin-for-injection-500mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefazolin-for-injection-500mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefazolin-for-injection-500mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefazolin-for-injection-500mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefazolin-for-injection-500mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefazolin-for-injection-500mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/cefpirome-sulphate-sulbacatam-for-injection-750mg"
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-sulbacatam-for-injection-750mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-4000mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-4000mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-4000mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-4000mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/ceftriaxone-sodium-for-injection-4000mg"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-4000mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-4000mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-4000mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-4000mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-4000mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-4000mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-4000mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-3000mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-3000mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-3000mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-3000mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/ceftriaxone-sodium-for-injection-3000mg"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-3000mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-3000mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-3000mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-3000mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-3000mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-3000mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-3000mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-1000mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-1000mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-1000mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-1000mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/ceftriaxone-sodium-for-injection-1000mg"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-1000mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-1000mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-1000mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-1000mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-1000mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-1000mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-for-injection-1000mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-2252mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-1125mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftriaxone-sodium-and-tazobactam-sodium-for-injection-562-5mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-1000mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-1000mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-1000mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-1000mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/ceftiofur-sodium-for-injection-1000mg"
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-1000mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-1000mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-1000mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-1000mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-1000mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-1000mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftiofur-sodium-for-injection-1000mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-2000mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-2000mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-2000mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-2000mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/ceftazidime-pentahydrate-for-injection-2000mg"
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-2000mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-2000mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-2000mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-2000mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-2000mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-2000mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-for-injection-2000mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg"
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/ceftazidime-pentahydrate-and-tazobacatam-for-injection-1125mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg"
+    },
+    {
+      "path": "/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefpirome-sulphate-and-sulbacatam-for-injection-1500mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/cefotaxime-sodium-sulbactam-for-injection-1500mg"
+    },
+    {
+      "path": "/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefotaxime-sodium-sulbactam-for-injection-1500mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg"
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-3000mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg"
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefoperazone-sodium-and-sulbactam-sodium-for-injection-1500mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/product/cefazolin-for-injection-l000mg",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product/cefazolin-for-injection-l000mg",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefazolin-for-injection-l000mg",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefazolin-for-injection-l000mg",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/product/cefazolin-for-injection-l000mg"
+    },
+    {
+      "path": "/product/cefazolin-for-injection-l000mg",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/product/cefazolin-for-injection-l000mg",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefazolin-for-injection-l000mg",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefazolin-for-injection-l000mg",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefazolin-for-injection-l000mg",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefazolin-for-injection-l000mg",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/product/cefazolin-for-injection-l000mg",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/blog/leading-dry-injection-manufacturer-and-exporter"
+    },
+    {
+      "path": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/leading-dry-injection-manufacturer-and-exporter",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling"
+    },
+    {
+      "path": "/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/ensuring-sterility-and-quality-assurance-in-sterile-powder-vial-filling",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/blog/third-party-pharma-manufacturing-vs-contract-manufacturing",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/blog/third-party-pharma-manufacturing-vs-contract-manufacturing",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/third-party-pharma-manufacturing-vs-contract-manufacturing",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/third-party-pharma-manufacturing-vs-contract-manufacturing",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/blog/third-party-pharma-manufacturing-vs-contract-manufacturing"
+    },
+    {
+      "path": "/blog/third-party-pharma-manufacturing-vs-contract-manufacturing",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/blog/third-party-pharma-manufacturing-vs-contract-manufacturing",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/third-party-pharma-manufacturing-vs-contract-manufacturing",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/third-party-pharma-manufacturing-vs-contract-manufacturing",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/third-party-pharma-manufacturing-vs-contract-manufacturing",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/third-party-pharma-manufacturing-vs-contract-manufacturing",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/third-party-pharma-manufacturing-vs-contract-manufacturing",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/blog/the-role-of-lyophilization-in-modern-sterile-injectables",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/blog/the-role-of-lyophilization-in-modern-sterile-injectables",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/the-role-of-lyophilization-in-modern-sterile-injectables",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/the-role-of-lyophilization-in-modern-sterile-injectables",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/blog/the-role-of-lyophilization-in-modern-sterile-injectables"
+    },
+    {
+      "path": "/blog/the-role-of-lyophilization-in-modern-sterile-injectables",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/blog/the-role-of-lyophilization-in-modern-sterile-injectables",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/the-role-of-lyophilization-in-modern-sterile-injectables",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/the-role-of-lyophilization-in-modern-sterile-injectables",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/the-role-of-lyophilization-in-modern-sterile-injectables",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/the-role-of-lyophilization-in-modern-sterile-injectables",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/the-role-of-lyophilization-in-modern-sterile-injectables",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/blog/human-veterinary-dry-injection-manufacturing-solutions",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/blog/human-veterinary-dry-injection-manufacturing-solutions",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/human-veterinary-dry-injection-manufacturing-solutions",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/human-veterinary-dry-injection-manufacturing-solutions",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/blog/human-veterinary-dry-injection-manufacturing-solutions"
+    },
+    {
+      "path": "/blog/human-veterinary-dry-injection-manufacturing-solutions",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/blog/human-veterinary-dry-injection-manufacturing-solutions",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/human-veterinary-dry-injection-manufacturing-solutions",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/human-veterinary-dry-injection-manufacturing-solutions",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/human-veterinary-dry-injection-manufacturing-solutions",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/human-veterinary-dry-injection-manufacturing-solutions",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/human-veterinary-dry-injection-manufacturing-solutions",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference"
+    },
+    {
+      "path": "/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/veterinary-vaccines-vs-veterinary-dry-injections-whats-the-difference",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/blog/common-antibiotics-available-as-dry-injections",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/blog/common-antibiotics-available-as-dry-injections",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/common-antibiotics-available-as-dry-injections",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/common-antibiotics-available-as-dry-injections",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/blog/common-antibiotics-available-as-dry-injections"
+    },
+    {
+      "path": "/blog/common-antibiotics-available-as-dry-injections",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/blog/common-antibiotics-available-as-dry-injections",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/common-antibiotics-available-as-dry-injections",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/common-antibiotics-available-as-dry-injections",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/common-antibiotics-available-as-dry-injections",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/common-antibiotics-available-as-dry-injections",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/common-antibiotics-available-as-dry-injections",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/blog/lyophilization-process-freeze-dried-injection-manufacturing",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/blog/lyophilization-process-freeze-dried-injection-manufacturing",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/lyophilization-process-freeze-dried-injection-manufacturing",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/lyophilization-process-freeze-dried-injection-manufacturing",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/blog/lyophilization-process-freeze-dried-injection-manufacturing"
+    },
+    {
+      "path": "/blog/lyophilization-process-freeze-dried-injection-manufacturing",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/blog/lyophilization-process-freeze-dried-injection-manufacturing",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/lyophilization-process-freeze-dried-injection-manufacturing",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/lyophilization-process-freeze-dried-injection-manufacturing",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/lyophilization-process-freeze-dried-injection-manufacturing",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/lyophilization-process-freeze-dried-injection-manufacturing",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/lyophilization-process-freeze-dried-injection-manufacturing",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know"
+    },
+    {
+      "path": "/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/dry-injection-vs-liquid-injection-key-differences-every-buyer-should-know",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/blog/category/company",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/blog/category/company",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/company",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/company",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/blog/category/company"
+    },
+    {
+      "path": "/blog/category/company",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/blog/category/company",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/company",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/company",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/company",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/company",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/company",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/blog/category/quality",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/blog/category/quality",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/quality",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/quality",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/blog/category/quality"
+    },
+    {
+      "path": "/blog/category/quality",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/blog/category/quality",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/quality",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/quality",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/quality",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/quality",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/quality",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/blog/category/partnerships",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/blog/category/partnerships",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/partnerships",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/partnerships",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/blog/category/partnerships"
+    },
+    {
+      "path": "/blog/category/partnerships",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/blog/category/partnerships",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/partnerships",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/partnerships",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/partnerships",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/partnerships",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/partnerships",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/blog/category/manufacturing",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/blog/category/manufacturing",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/manufacturing",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/manufacturing",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/blog/category/manufacturing"
+    },
+    {
+      "path": "/blog/category/manufacturing",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/blog/category/manufacturing",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/manufacturing",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/manufacturing",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/manufacturing",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/manufacturing",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/manufacturing",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/blog/category/veterinary",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/blog/category/veterinary",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/veterinary",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/veterinary",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/blog/category/veterinary"
+    },
+    {
+      "path": "/blog/category/veterinary",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/blog/category/veterinary",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/veterinary",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/veterinary",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/veterinary",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/veterinary",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/veterinary",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/blog/category/products",
+      "check": "HTTP 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/blog/category/products",
+      "check": "title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/products",
+      "check": "description",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/products",
+      "check": "canonical",
+      "pass": true,
+      "detail": "http://127.0.0.1:3040/blog/category/products"
+    },
+    {
+      "path": "/blog/category/products",
+      "check": "exactly one H1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "path": "/blog/category/products",
+      "check": "H1 text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/products",
+      "check": "main text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/products",
+      "check": "image alt attributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/products",
+      "check": "structured data present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/products",
+      "check": "JSON-LD parses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/blog/category/products",
+      "check": "index policy",
+      "pass": true,
+      "detail": "noindex, nofollow noindex, nofollow"
+    },
+    {
+      "path": "/custom-page",
+      "check": "internal link destination",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/careers",
+      "check": "internal link destination",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/gallery",
+      "check": "internal link destination",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/product-category",
+      "check": "one-hop permanent redirect",
+      "pass": true,
+      "detail": "308 /products"
+    },
+    {
+      "path": "/product-category",
+      "check": "redirect target 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/contact",
+      "check": "one-hop permanent redirect",
+      "pass": true,
+      "detail": "308 /contact-us"
+    },
+    {
+      "path": "/contact",
+      "check": "redirect target 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "path": "/admin/login",
+      "check": "noindex",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "path": "/rk-seo-nonexistent-check-98d4",
+      "check": "404 response",
+      "pass": true,
+      "detail": "404"
+    }
+  ]
+}

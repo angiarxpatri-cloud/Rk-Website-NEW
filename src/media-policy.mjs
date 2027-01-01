@@ -30,6 +30,7 @@ export function cmsMediaWarning(value){
 export const CMS_IMAGE_FIELDS=Object.freeze(["image","facilityImage","seoImage"]);
 export function contentMediaWarning(module,value){
  if(module==='products'&&value?.image&&!productEvidenceImage(value.image))return "image: Select an authorized product photograph; known conceptual, mismatched or retired imagery is not product evidence.";
+ if(module==='products'&&value?.gallery){const views=String(value.gallery).split(/[\s,]+/).filter(Boolean);if(views.length>12||views.some(v=>!productEvidenceImage(v)))return "gallery: List up to 12 authorized product photographs, one path per line.";}
  for(const key of [...CMS_IMAGE_FIELDS,...(module==="certifications"?["url"]:[])]){
   const warning=cmsMediaWarning(value?.[key]);if(warning)return `${key}: ${warning}`;
  }

@@ -1,1 +1,1 @@
-import AdminLogin from '../../../components/admin/AdminLogin';export default function Login(){return <AdminLogin enabled={process.env.CMS_ENABLED==='true'}/>}
+import {redirect} from 'next/navigation';import AdminLogin from '../../../components/admin/AdminLogin';import {identity} from '../../../src/cms/auth';export default async function Login(){const enabled=process.env.CMS_ENABLED==='true';if(enabled&&await identity().catch(()=>null))redirect('/admin/dashboard');return <AdminLogin enabled={enabled}/>}

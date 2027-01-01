@@ -1,5 +1,5 @@
 import {lstat,realpath,open,mkdir} from 'node:fs/promises';
-import {join,resolve,relative,sep,isAbsolute} from 'node:path';
+import {join,relative,sep,isAbsolute} from 'node:path';
 import {storagePath} from '../backend/config.mjs';
 import {UUID} from './policy.mjs';
 export const MAX_UPLOAD=8*1024*1024;

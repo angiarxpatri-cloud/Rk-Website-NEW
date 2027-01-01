@@ -1,17 +1,18 @@
 'use client';
-import {Suspense,useRef,type ReactNode} from 'react';
+import {Suspense,useEffect,useRef,type ReactNode} from 'react';
 import {Canvas,useFrame,useThree} from '@react-three/fiber';
 import {useTexture} from '@react-three/drei';
 import * as THREE from 'three';
 import type {SceneProps} from './SceneFrame';
 import {SceneMotion,FirstFrame} from './SceneMotion';
 
-const point=(lat:number,lon:number,r=1.62)=>{const a=lat*Math.PI/180,b=lon*Math.PI/180;return new THREE.Vector3(r*Math.cos(a)*Math.cos(b),r*Math.sin(a),r*Math.cos(a)*Math.sin(b));};
+const point=(lat:number,lon:number,r=1.62)=>{const a=lat*Math.PI/180,b=lon*Math.PI/180;return new THREE.Vector3(r*Math.cos(a)*Math.cos(b),r*Math.sin(a),-r*Math.cos(a)*Math.sin(b));};
 type Market={id:string;name:string;latitude:number;longitude:number;relationship:string};
 
-function Turntable({playing,children}:{playing:boolean;children:ReactNode}){
+function Turntable({playing,focus,children}:{playing:boolean;focus:string;children:ReactNode}){
  const ref=useRef<THREE.Group>(null);
  const {invalidate}=useThree();
+ useEffect(()=>{if(ref.current&&focus){ref.current.rotation.y=0;invalidate();}},[focus,invalidate]);
  useFrame((_,delta)=>{
   if(!playing||!ref.current)return;
   ref.current.rotation.y+=Math.min(delta,.05)*.16;
@@ -41,7 +42,9 @@ function World({markets,selected,view,quality,onReady,onSlow}:SceneProps&{market
  const g=useRef<THREE.Group>(null);
  const texture=useTexture('/3d/earth-land.webp');
  texture.colorSpace=THREE.SRGBColorSpace;
- return <><color attach="background" args={['#102d23']}/><ambientLight intensity={.85}/><directionalLight position={[3,4,4]} intensity={2}/><directionalLight position={[-4,0,-3]} color="#93d6ae" intensity={.8}/><group ref={g}><Turntable playing={view.playing&&!view.story}><mesh><sphereGeometry args={[1.6,quality.segments,quality.segments/2]}/><meshStandardMaterial map={texture} roughness={.58} metalness={.06}/></mesh>{markets.map(market=><Marker key={market.id} market={market} selected={market.id===selected}/>)}<mesh rotation={[Math.PI/2.15,.4,0]}><torusGeometry args={[1.92,.01,8,64]}/><meshBasicMaterial color="#b7e7c4" transparent opacity={.45}/></mesh></Turntable><mesh><sphereGeometry args={[1.68,quality.segments,quality.segments/2]}/><meshBasicMaterial color="#80c79d" transparent opacity={.09} side={THREE.BackSide} depthWrite={false}/></mesh></group><SceneMotion view={view} group={g} distance={5.55} baseYaw={0} radius={1.75} spin={false} onSlow={onSlow}/><FirstFrame onReady={onReady}/></>;
+ // The stored land mask runs east to west; mirror it so the globe reads west to east.
+ texture.wrapS=THREE.RepeatWrapping;texture.repeat.x=-1;texture.offset.x=1;
+ return <><color attach="background" args={['#102d23']}/><ambientLight intensity={.85}/><directionalLight position={[3,4,4]} intensity={2}/><directionalLight position={[-4,0,-3]} color="#93d6ae" intensity={.8}/><group ref={g}><Turntable playing={view.playing&&!view.story} focus={selected}><mesh><sphereGeometry args={[1.6,quality.segments,quality.segments/2]}/><meshStandardMaterial map={texture} roughness={.58} metalness={.06}/></mesh>{markets.map(market=><Marker key={market.id} market={market} selected={market.id===selected}/>)}<mesh rotation={[Math.PI/2.15,.4,0]}><torusGeometry args={[1.92,.01,8,64]}/><meshBasicMaterial color="#b7e7c4" transparent opacity={.45}/></mesh></Turntable><mesh><sphereGeometry args={[1.68,quality.segments,quality.segments/2]}/><meshBasicMaterial color="#80c79d" transparent opacity={.09} side={THREE.BackSide} depthWrite={false}/></mesh></group><SceneMotion view={view} group={g} distance={5.55} baseYaw={0} radius={1.75} spin={false} onSlow={onSlow}/><FirstFrame onReady={onReady}/></>;
 }
 
 export default function GlobeScene(props:SceneProps&{markets:Market[];selected:string}){

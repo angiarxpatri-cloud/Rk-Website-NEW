@@ -6,7 +6,7 @@ export function mailFor(lead,job,env=process.env){
  const destination=env.RK_ENV==='production'?to:env.SMTP_TEST_RECIPIENT;
  if(!destination)throw Error('Non-production SMTP requires a test recipient');
  const ref=lead.reference||lead.id;
- if(job.kind==='sales')return brandedMail({to:destination,subject:`RK Life Care | New business enquiry ${ref}`,text:`A new business enquiry has been saved.\nReference: ${ref}\nOpen the authorized administration dashboard to review details.\n${env.SITE_URL}/admin/${lead.type==='Request a quote'?'quotes':'enquiries'}`});
+ if(job.kind==='sales')return brandedMail({to:destination,subject:`RK Life Care | New business enquiry ${ref}`,text:`A new business enquiry has been saved.\nReference: ${ref}\nOpen the authorized administration dashboard to review details.\n${String(env.SITE_URL||'').replace(/\/+$/,'')}/admin/${lead.type==='Request a quote'?'quotes':'enquiries'}`});
  if(job.kind==='customer')return brandedMail({to:destination,subject:`RK Life Care | Enquiry received ${ref}`,text:`Thank you for contacting RK Life Care Inc.\nYour business enquiry has been recorded.\nReference: ${ref}\nOur team will review your requirements. This acknowledgement is not a commercial commitment.`});
  if(job.kind==='quote'&&lead.quotation?.state==='approved'&&lead.quotation.version===job.quoteVersion&&lead.quotation.expiry>=new Date().toISOString().slice(0,10))return brandedMail({to:destination,subject:`RK Life Care | Approved quotation ${lead.quotation.reference}`,text:`Please find the approved business quotation attached.\nReference: ${lead.quotation.reference}\nPlease contact our sales team for clarification.`});
  throw Error('Unsupported or superseded notification');

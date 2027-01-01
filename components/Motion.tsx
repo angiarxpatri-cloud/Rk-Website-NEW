@@ -43,11 +43,11 @@ export default function Motion({mode="auto"}:{mode?:string}){
   gsap.registerPlugin(ScrollTrigger);
   const root=document.querySelector<HTMLElement>('.rk-public');if(!root)return;
   const mm=gsap.matchMedia();
-  let started=false;
+  let started=false,timer=0;
   const boot=()=>{
   if(started||!document.documentElement.hasAttribute('data-page-ready'))return;
   started=true;
-  window.setTimeout(()=>{
+  timer=window.setTimeout(()=>{
   mm.add({motion:'(prefers-reduced-motion: no-preference)',desktop:'(min-width:1051px) and (pointer:fine)'},({conditions})=>{
    if(!conditions?.motion)return;
    const tier=motionTier({mode,desktop:!!conditions.desktop,saveData:!!(navigator as Navigator&{connection?:{saveData?:boolean}}).connection?.saveData,cores:navigator.hardwareConcurrency||4});
@@ -94,7 +94,7 @@ export default function Motion({mode="auto"}:{mode?:string}){
   };
   boot();
   document.addEventListener('rk-page-ready',boot);
-  return()=>{document.removeEventListener('rk-page-ready',boot);mm.revert()};
+  return()=>{clearTimeout(timer);document.removeEventListener('rk-page-ready',boot);mm.revert()};
  },[path,mode]);
  return <><div className="progress" aria-hidden="true"/><div key={path} className="route-motion-accent" aria-hidden="true"/><CinematicShell/></>;
 }

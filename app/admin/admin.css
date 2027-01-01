@@ -25,3 +25,46 @@
 .rk-admin :where(td,th){overflow-wrap:anywhere;}
 @media(max-width:999px){.rk-admin :where(input:not([type=checkbox]):not([type=radio]),select,textarea){font-size:16px;min-height:44px;scroll-margin-block:90px 24px;}.rk-admin .ad-top :where(button,a){min-width:44px;min-height:44px;}.rk-admin .ad-mobile-drawer{padding-inline:max(18px,env(safe-area-inset-left)) max(18px,env(safe-area-inset-right));}.rk-admin .ad-main{padding-bottom:max(20px,env(safe-area-inset-bottom));}.rk-admin .ad-panel button{min-height:44px;}}
 @media(max-height:500px) and (orientation:landscape){.rk-admin .ad-top{position:relative;top:auto;}}
+.rk-admin .ad-table-scroll th,.rk-admin .ad-records-table td:nth-child(2),.rk-admin .ad-records-table td:nth-child(3),.rk-admin .ad-records-table td:nth-child(4),.rk-admin .ad-records-table td:last-child,.rk-admin .ad-table-scroll button,.rk-admin .ad-table-scroll a{white-space:nowrap}
+.rk-admin .ad-audit-table td:nth-child(2),.rk-admin .ad-audit-table td:last-child{white-space:normal;overflow-wrap:break-word}
+.rk-admin .ad-audit-table td:nth-child(3),.rk-admin .ad-audit-table td:nth-child(4){white-space:nowrap}
+.rk-admin .ad-audit-table{width:100%;table-layout:fixed}
+.rk-admin .ad-audit-table th:nth-child(1),.rk-admin .ad-audit-table td:nth-child(1){width:11.2rem}
+.rk-admin .ad-audit-table th:nth-child(3),.rk-admin .ad-audit-table td:nth-child(3){width:8.6rem}
+.rk-admin .ad-audit-table th:nth-child(4),.rk-admin .ad-audit-table td:nth-child(4){width:7.2rem}
+.rk-admin .ad-audit-table th:nth-child(5),.rk-admin .ad-audit-table td:nth-child(5){width:12rem}
+.rk-admin .ad-seo-table td:nth-child(2),.rk-admin .ad-seo-table td:nth-child(4){white-space:normal;overflow-wrap:break-word}
+.rk-admin .ad-seo-table table{min-width:0}
+.rk-admin .ad-card span{overflow-wrap:anywhere}
+
+/* Admin audit: keep toolbars, timestamps and permission tables readable. */
+.rk-admin .ad-toolbar{flex-wrap:wrap;align-items:center}
+.rk-admin .ad-toolbar input{flex:1 1 220px;max-width:360px}
+.rk-admin .ad-toolbar select{flex:1 1 180px;max-width:260px}
+.rk-admin .ad-toolbar span,.rk-admin .ad-toolbar a{flex:0 0 auto;white-space:nowrap;overflow-wrap:normal}
+.rk-admin .ad-table-scroll td:first-child,.rk-admin .ad-table-scroll th:first-child{overflow-wrap:break-word;word-break:normal}
+.rk-admin .ad-table-scroll td.ad-nowrap,.rk-admin .ad-table-scroll time{white-space:nowrap;overflow-wrap:normal}
+.rk-admin .ad-table-scroll td:last-child{overflow-wrap:break-word;word-break:normal;min-width:7.5rem}
+.rk-admin .ad-lead-summary{margin:8px 0 16px}
+.rk-admin .ad-lead-summary>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px}
+.rk-admin .ad-lead-summary button{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-height:72px;padding:12px}
+.rk-admin .ad-lead-summary button span{text-transform:capitalize;font-size:12px;opacity:.75}
+.rk-admin .ad-lead-summary button strong{font-size:22px}
+.rk-admin .ad-seo-table td small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rk-admin .ad-health-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.rk-admin .ad-health-grid div{padding:12px;border:1px solid var(--ad-line);border-radius:10px}
+.rk-admin .ad-health-grid small{display:block;opacity:.7;margin-bottom:4px}
+.ad-dark .ad-coordinate-preview,.ad-dark .ad-market-summary{background:var(--ad-surface);color:inherit;border-color:var(--ad-line)}
+.ad-dark .ad-alert{background:#16324a;color:#d6ebff!important}
+.ad-dark .ad-card small{color:#8ec4ff}
+.ad-dark .ad-pill{background:#1d3d5c;color:#d6ebff}
+.ad-dark .ad-editor{border-top-color:#3d8f5a}
+.ad-dark .ad-health-grid div{border-color:var(--ad-line)}
+.rk-admin .ad-live-checks{display:grid;gap:10px}
+.rk-admin .ad-live-check{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:12px;align-items:start;padding:12px 14px;border:1px solid var(--ad-line);border-radius:10px}
+.rk-admin .ad-live-check b{font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.rk-admin .ad-live-check.is-ok b{color:#0f6b32}
+.rk-admin .ad-live-check.is-warn b{color:#9a4b00}
+.ad-dark .ad-live-check.is-ok b{color:#8ee0a8}
+.ad-dark .ad-live-check.is-warn b{color:#ffc48a}
+@media(max-width:620px){.rk-admin .ad-live-check{grid-template-columns:1fr}}

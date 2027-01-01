@@ -2,7 +2,8 @@ import {createHmac,timingSafeEqual} from 'node:crypto';
 const emailPattern=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 export function newsletterIssue(input){
  if(!input||input.consent!==true)return 'Consent is required before a newsletter subscription can be saved.';
- const email=String(input.email||'').trim().toLowerCase();
+ if(typeof input.email!=='string')return 'Enter a valid email address.';
+ const email=input.email.trim().toLowerCase();
  if(!emailPattern.test(email)||email.length>180)return 'Enter a valid email address.';
  return null;
 }

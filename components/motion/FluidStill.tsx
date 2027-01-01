@@ -21,6 +21,8 @@ export default function FluidStill({visual}:{visual:Visual}){
   let frame=0;
   let running=false;
   let disposed=false;
+  let failed=false;
+  let seen=false;
   const resources:{gl?:WebGLRenderingContext;canvas?:HTMLCanvasElement;destroy?:()=>void}={};
   const destroy=()=>{
    cancelAnimationFrame(frame);
@@ -32,7 +34,7 @@ export default function FluidStill({visual}:{visual:Visual}){
    resources.gl=undefined;
   };
   const start=()=>{
-   if(disposed||running)return;
+   if(disposed||running||failed||!seen||document.hidden)return;
    const level=tier();
    if(level==='off'||level==='light'||document.querySelector('[data-hero-field="live"] canvas')){setState('static');return;}
    const img=root.querySelector('img');
@@ -45,7 +47,7 @@ export default function FluidStill({visual}:{visual:Visual}){
    canvas.width=width;
    canvas.height=height;
    const gl=canvas.getContext('webgl',{alpha:true,antialias:false,powerPreference:'low-power'});
-   if(!gl){setState('fallback');return;}
+   if(!gl){failed=true;setState('fallback');return;}
    const compile=(type:number,source:string)=>{
     const shader=gl.createShader(type);
     if(!shader)throw new Error('shader');
@@ -82,6 +84,14 @@ export default function FluidStill({visual}:{visual:Visual}){
     const pointer={x:.5,y:.5};
     const move=(e:PointerEvent)=>{const r=canvas.getBoundingClientRect();pointer.x=(e.clientX-r.left)/Math.max(r.width,1);pointer.y=1-(e.clientY-r.top)/Math.max(r.height,1);};
     canvas.addEventListener('pointermove',move);
+    const fit=()=>{
+     const box=img.getBoundingClientRect(),outer=root.getBoundingClientRect();
+     const scale=Math.min(box.width/img.naturalWidth,box.height/img.naturalHeight);
+     const w=img.naturalWidth*scale,h=img.naturalHeight*scale;
+     Object.assign(canvas.style,{inset:'auto',width:w+'px',height:h+'px',left:(box.left-outer.left+(box.width-w)/2)+'px',top:(box.top-outer.top+(box.height-h)/2)+'px'});
+    };
+    fit();
+    window.addEventListener('resize',fit);
     root.appendChild(canvas);
     resources.canvas=canvas;
     resources.gl=gl;
@@ -100,24 +110,27 @@ export default function FluidStill({visual}:{visual:Visual}){
     resources.destroy=()=>{
      running=false;
      canvas.removeEventListener('pointermove',move);
+     window.removeEventListener('resize',fit);
      gl.deleteTexture(texture);
      gl.deleteBuffer(buffer);
      gl.deleteProgram(program);
      gl.getExtension('WEBGL_lose_context')?.loseContext();
     };
    }catch{
+    failed=true;
+    resources.destroy?.();
+    resources.destroy=undefined;
     canvas.remove();
     gl.getExtension('WEBGL_lose_context')?.loseContext();
     setState('fallback');
    }
   };
-  const stop=()=>{destroy();if(!disposed)setState('static');};
-  let seen=false;
+  const stop=()=>{destroy();if(!disposed&&!failed)setState('static');};
   const io=new IntersectionObserver(([entry])=>{seen=entry.isIntersecting;if(seen&&!document.hidden)start();else stop();},{threshold:.4});
   io.observe(root);
   const retry=()=>{if(seen&&!document.hidden)start();};
   window.addEventListener('scroll',retry,{passive:true});
-  const onVis=()=>{if(document.hidden)stop();};
+  const onVis=()=>{if(document.hidden)stop();else retry();};
   document.addEventListener('visibilitychange',onVis);
   return()=>{disposed=true;io.disconnect();window.removeEventListener('scroll',retry);document.removeEventListener('visibilitychange',onVis);destroy();};
  },[]);

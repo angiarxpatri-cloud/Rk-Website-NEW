@@ -14,6 +14,29 @@ export function strengthOptions(products,category){return [...new Set(products.f
 export function filterStrength(products,strength){return strength?products.filter(p=>p.strength===strength):products;}
 export function publicProductOrder(products){return [...products].sort((a,b)=>{const order=p=>/^\d{1,4}$/.test(p.displayOrder||'')?Number(p.displayOrder):10000;return order(a)-order(b)});}
 export function productDisplayIssue(value){return value?.displayOrder&&!/^\d{1,4}$/.test(value.displayOrder)?'Display order must be a number from 0 to 9999.':undefined;}
+// Gallery holds additional product views, one image path per line.
+export function productGallery(value){return typeof value==='string'?[...new Set(value.split(/[\s,]+/).filter(Boolean))].slice(0,12):[];}
+// Description text: blank lines separate blocks, "## " starts a heading and "• " starts a list item.
+export function productDescriptionBlocks(value){
+ if(typeof value!=='string')return [];
+ const blocks=[];
+ for(const chunk of value.replace(/\r\n?/g,'\n').split(/\n\s*\n/)){
+  let current;
+  for(const raw of chunk.split('\n')){
+   const line=raw.trim();if(!line)continue;
+   if(line.startsWith('## ')){blocks.push({type:'heading',text:line.slice(3).trim()});current=undefined;continue;}
+   const item=/^(?:•|-)\s+(.+)$/.exec(line);
+   if(item){if(current?.type!=='list'){current={type:'list',items:[]};blocks.push(current);}current.items.push(item[1]);continue;}
+   if(current?.type==='paragraph')current.text+='\n'+line;else{current={type:'paragraph',text:line};blocks.push(current);}
+  }
+ }
+ return blocks;
+}
+export function productExcerpt(value,max=160){
+ const first=productDescriptionBlocks(value).find(b=>b.type==='paragraph')?.text.replace(/\s+/g,' ')||'';
+ if(first.length<=max)return first;
+ const cut=first.slice(0,max);return cut.slice(0,cut.lastIndexOf(' ')>0?cut.lastIndexOf(' '):max).replace(/[\s,;:.]+$/,'')+'…';
+}
 // One filter draft policy for mobile and desktop; no separate product dataset.
 export function catalogFilterDraft(state,categories,products,category='all',patch={}){
  const draft={cat:state.cat,sort:state.sort,strength:state.strength,...patch};

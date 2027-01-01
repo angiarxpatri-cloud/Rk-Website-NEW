@@ -32,3 +32,19 @@
  .rk-public .footer .footline{margin-top:14px;padding-top:10px}
  .footer-field{width:min(148px,36vw);right:-16px;bottom:-28px}
 }
+
+/* Keep the original green wordmark legible over dark and moving scenes. */
+.header.home-header:not(.scrolled) .brand .rk-company-logo {
+  background: #f7fbf5;
+  border-radius: 5px;
+  padding: 4px 8px;
+  box-sizing: border-box;
+}
+@media (max-width: 767px) {
+  .header.home-header:not(.scrolled) {
+    background: #f7fbf5;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-stage .hero-row { scroll-behavior: auto; }
+}

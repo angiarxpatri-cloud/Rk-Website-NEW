@@ -31,7 +31,7 @@ export default function CinematicShell(){
  },[intro]);
  useEffect(()=>{
   if(!opened.current){opened.current=true;return;}
-  if(motionBlocked())return;
+  if(motionBlocked()){setCurtain(false);return;}
   setCurtain(true);
   const timer=window.setTimeout(()=>setCurtain(false),520);
   return()=>clearTimeout(timer);
@@ -49,11 +49,10 @@ export default function CinematicShell(){
   const light=root.getAttribute('data-motion-mode')==='light';
   gsap.registerPlugin(ScrollTrigger);
   let ctx:gsap.Context|null=null;
-  let queued=false;
+  let queued=0;
   const boot=()=>{
    if(ctx||queued||!document.documentElement.hasAttribute('data-page-ready'))return;
-   queued=true;
-   window.setTimeout(()=>{
+   queued=window.setTimeout(()=>{
    if(ctx)return;
    ctx=gsap.context(()=>{
    if(desktop&&!light){
@@ -116,7 +115,7 @@ export default function CinematicShell(){
   };
   const leave=()=>{clearCard();clearButton();};
   if(desktop){root.addEventListener('pointermove',move);root.addEventListener('pointerleave',leave);}
-  return()=>{document.removeEventListener('rk-page-ready',boot);tierMedia.removeEventListener('change',publish);window.removeEventListener('resize',publish);ctx?.revert();root.removeEventListener('pointermove',move);root.removeEventListener('pointerleave',leave);clearCard();clearButton();};
+  return()=>{clearTimeout(queued);const bar=root.querySelector<HTMLElement>('.read-progress');if(bar)bar.hidden=true;document.removeEventListener('rk-page-ready',boot);tierMedia.removeEventListener('change',publish);window.removeEventListener('resize',publish);ctx?.revert();root.removeEventListener('pointermove',move);root.removeEventListener('pointerleave',leave);clearCard();clearButton();};
  },[path]);
  return <><div className="read-progress" aria-hidden="true" hidden/><div className={'route-curtain'+(curtain?' is-on':'')} aria-hidden="true"/>{intro&&<div className="brand-intro" aria-hidden="true"><ScientificMark className="brand-intro-mark"/></div>}</>;
 }

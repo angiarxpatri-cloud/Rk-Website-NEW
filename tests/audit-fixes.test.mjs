@@ -89,4 +89,6 @@ test('admin labels timestamps and permission matrix stay readable',async()=>{
  assert.match(read('app/admin/(secure)/dashboard/page.tsx'),/Live readiness/);
  assert.match(read('components/admin/ContentEditor.tsx'),/different reviewer/);
  assert.match(read('components/admin/Operations.tsx'),/separate Compliance reviewer/);
+ assert.match(read('app/api/ready/route.ts'),/privateRoot\(process\.env\.CMS_MEDIA_DIR,true\)/);
+ assert.match(read('instrumentation.ts'),/privateRoot\(process\.env\.CMS_MEDIA_DIR,true\)/);
 });

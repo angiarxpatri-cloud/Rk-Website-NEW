@@ -1,1 +1,1 @@
-export async function register(){if(process.env.NEXT_RUNTIME==='nodejs'){const {validateRuntime}=await import('./src/backend/config.mjs');validateRuntime()}}
+export async function register(){if(process.env.NEXT_RUNTIME==='nodejs'){const {validateRuntime}=await import('./src/backend/config.mjs');validateRuntime();if(process.env.CMS_ENABLED==='true'&&process.env.CMS_MEDIA_DIR){const {privateRoot}=await import('./src/security/media.mjs');await privateRoot(process.env.CMS_MEDIA_DIR,true)}}}

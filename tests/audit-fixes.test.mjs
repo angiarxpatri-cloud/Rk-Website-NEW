@@ -91,4 +91,7 @@ test('admin labels timestamps and permission matrix stay readable',async()=>{
  assert.match(read('components/admin/Operations.tsx'),/separate Compliance reviewer/);
  assert.match(read('app/api/ready/route.ts'),/privateRoot\(process\.env\.CMS_MEDIA_DIR,true\)/);
  assert.match(read('instrumentation.ts'),/privateRoot\(process\.env\.CMS_MEDIA_DIR,true\)/);
+ assert.match(read('components/admin/AdminLogin.tsx'),/PasswordField/);
+ assert.match(read('components/admin/PasswordField.tsx'),/Show password/);
+ assert.match(read('components/admin/PasswordField.tsx'),/Hide password/);
 });
